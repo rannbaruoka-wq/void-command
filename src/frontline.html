@@ -1,0 +1,38 @@
+<style>
+#boardingFlight{position:absolute;z-index:4;left:50%;top:27%;transform:translateX(-50%);width:min(90%,410px);text-align:center;pointer-events:none}
+#boardingFlight[hidden],#boardingMark[hidden],#boardingRoom[hidden]{display:none}
+#boardingFlight p{margin:4px;color:#c6f6ff;text-shadow:0 1px 5px #000;background:#071522df;padding:6px;border-radius:5px;font-size:12px}
+#boardingFlight button{pointer-events:auto;background:#17475a;border-color:#70d5f0;min-height:39px}
+#boardingMark{position:absolute;z-index:3;pointer-events:none;transform:translate(-50%,-50%);color:#b7fbff;font-size:26px;text-shadow:0 0 9px #33e6ff}
+#boardingRoom{position:fixed;inset:0;z-index:250;background:#040810;overflow:hidden;touch-action:none;color:#e4f5ff;font-family:system-ui,sans-serif}
+#boardingView{width:100%;height:100%;display:block}
+#boardingHud{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+#boardingRoom button{pointer-events:auto;touch-action:none;min-height:44px;background:#102536e8}
+.br-card{align-self:flex-start;background:#06111ded;border:1px solid #355b70;padding:9px 12px;border-radius:7px;font-size:12px;line-height:1.6}
+.br-tag{color:#89d5ec;letter-spacing:.12em;font-size:10px}
+#brTopActions{display:flex;gap:4px;position:absolute;right:max(12px,env(safe-area-inset-right));top:max(8px,env(safe-area-inset-top));pointer-events:auto}.br-mode-hint{font-size:10px;color:#93b9cf}
+#brTrack{width:110px;height:4px;background:#25475b;margin-top:4px}#brTrack i{display:block;height:100%;background:#74e6ff}
+#brFoot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+#brPad{display:grid;grid-template-columns:repeat(3,45px);gap:4px}
+#brPad button{min-width:0;padding:0;font-size:17px}#brPad button:first-child{grid-column:2}#brPad button:nth-child(2){grid-column:1}
+#brRight{display:flex;gap:4px;align-items:flex-end}#brRight button{min-width:44px}
+#brResult{position:absolute;inset:0;display:grid;place-items:center;background:#06101ab8;padding:16px}#brResult[hidden]{display:none}
+#brResult .dialog{overflow:visible}#brResult button{margin-inline:3px}
+@media (pointer:fine){#brPad,#brRight{opacity:.73}}@media(max-width:600px){#brHelp{display:none}#boardingFlight{top:30%;width:min(90%,260px)}}
+#brRadar{position:absolute;top:54px;right:max(12px,env(safe-area-inset-right));width:108px;height:78px;background:#081722e8;border:1px solid #45657c;border-radius:6px}
+#brPosts{display:flex;gap:4px;padding:2px 0;flex-wrap:wrap}#brPosts span{padding:0 4px;border:1px solid #74899d;border-radius:4px;font-size:10px;color:#d4dde2}
+#brPosts .brBlue{color:#98eaff;border-color:#65adca}#brPosts .brRed{color:#ffb3a1;border-color:#bd736d}
+#brLoadout,#brSpawn{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:7px 0}
+#brLoadout button,#brSpawn button{padding:6px;min-height:39px;margin:0;font-size:12px}#brLoadout button.active{border-color:#8ce8ff}
+#brResult .dialog{max-height:95dvh;overflow:auto;touch-action:pan-y}
+@media(max-width:600px){.br-card{padding:6px 8px;font-size:10px}#brRadar{width:81px;height:58px}#brPosts span{font-size:9px}#brTopActions button{font-size:10px;padding:5px;min-height:38px}#brRadar{top:48px}}
+</style>
+<section id="boardingRoom" hidden aria-label="NEXUS 基地内">
+<canvas id="boardingView" tabindex="0" aria-label="基地内の操作画面"></canvas>
+<div id="boardingHud"><div class="br-card"><div class="br-tag">NEXUS / COMMAND POST ASSAULT</div><strong id="brGoal">管制室へ進む</strong><div id="brStatus" role="status"></div><div id="brPosts" aria-label="拠点の支配状況"></div><div id="brTrack"><i id="brBar"></i></div></div>
+<canvas id="brRadar" width="152" height="106" aria-label="戦況マップ"></canvas><div id="brTopActions"><button id="brMute">音 OFF</button><button id="boardingExit">作戦終了</button></div><div id="brFoot">
+<div id="brPad"><button data-br="w" aria-label="前進">↑</button><button data-br="a" aria-label="左移動">←</button><button data-br="s" aria-label="後退">↓</button><button data-br="d" aria-label="右移動">→</button></div>
+<div id="brHelp" class="br-card">WASD 移動 / Q・E 旋回 / Space 射撃<br>画面ドラッグでも旋回</div>
+<div id="brRight"><button data-br="q" aria-label="左旋回">↶</button><button data-br="e" aria-label="右旋回">↷</button><button data-br=" " aria-label="射撃">射撃</button></div>
+</div></div><div id="brResult" hidden><div class="dialog"><h1 id="brEnd"></h1><p id="brEndText"></p><div id="brLoadout"></div><div id="brSpawn"></div><button id="brRetry">再戦</button><button id="brGalaxy">銀河マップへ</button></div></div>
+</section>
