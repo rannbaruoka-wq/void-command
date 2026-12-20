@@ -1,3 +1,4 @@
+<!-- Generated with node scripts/build.mjs. Edit src/, not this file. -->
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>VOID COMMAND | 宇宙艦隊戦</title><style>
 :root{color-scheme:dark;--bg:#070c16;--line:#283b51;--muted:#8da4bc;--blue:#73e7ff;--red:#ff777a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#d8e7f4;font-family:system-ui,-apple-system,'Yu Gothic',sans-serif;overflow:hidden;touch-action:none}button{font:inherit;font-size:12px;color:#dceeff;background:#142539;border:1px solid #385269;border-radius:5px;padding:8px 10px;cursor:pointer;white-space:nowrap;touch-action:manipulation}button:hover,button.active{border-color:var(--blue);color:var(--blue);background:#18394b}button:disabled{opacity:.4;cursor:default}button.danger{border-color:#84444e;color:#ffc0bc}.app{height:100vh;height:100dvh;display:grid;grid-template-rows:56px 1fr 34px}.top{display:flex;align-items:center;gap:16px;padding:0 16px;background:#0b1422;border-bottom:1px solid var(--line);z-index:4}.brand{font-weight:850;font-size:18px;letter-spacing:.15em;color:#e4f4ff;white-space:nowrap}.sub{font-size:10px;letter-spacing:.17em;color:var(--muted)}.modes{display:flex;gap:5px}.top .spacer{flex:1}.main{min-height:0;display:grid;grid-template-columns:230px minmax(0,1fr) 220px}.side{background:#0b1422;overflow-y:auto;padding:12px;border-right:1px solid var(--line);touch-action:pan-y}.side.right{border-right:0;border-left:1px solid var(--line)}.heading{font-size:10px;color:#91abc5;letter-spacing:.16em;font-weight:750;margin:4px 0 9px}.unit{display:block;width:100%;text-align:left;white-space:normal;margin-bottom:6px;padding:8px}.unit b{display:block;font-size:12px}.unit small{font-size:10px;color:#9bb2c5}.bar{height:3px;border-radius:3px;background:#243244;overflow:hidden;margin-top:5px}.bar i{display:block;height:100%;background:#67c8ed}.bar.hp i{background:#83d7ad}.unit.dead{opacity:.35}.stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 20%,#213450 0,transparent 45%),radial-gradient(ellipse at 8% 82%,#211d3d 0,transparent 55%),#04070e}.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}#gl{pointer-events:none}#fx{touch-action:none;cursor:crosshair}.battlehead{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}.pill{background:#07121bdc;border:1px solid #33465b;padding:6px 9px;border-radius:4px;font-size:11px;letter-spacing:.04em}.friendly{color:var(--blue)}.hostile{color:var(--red)}.controls{position:absolute;bottom:12px;left:10px;right:10px;display:flex;justify-content:center;flex-wrap:wrap;gap:5px;pointer-events:none}.controls button{pointer-events:auto;background:#102132ed}.status{font-size:11px;color:#aac0d3;display:flex;align-items:center;justify-content:space-between;padding:0 12px;border-top:1px solid var(--line);background:#0b1422;gap:10px}.status span:last-child{text-align:right}.stats{font-size:12px;line-height:1.6;margin:0 0 12px}.statrow{display:flex;justify-content:space-between;margin:4px 0}.sep{height:1px;background:var(--line);margin:13px 0}.log{font-size:11px;line-height:1.55;color:#a4b9cc}.log div{padding:6px 0;border-bottom:1px solid #1d2b39}.help{font-size:11px;line-height:1.65;color:#9eb0c1}.map{width:100%;height:116px;background:#060e19;border:1px solid var(--line);border-radius:5px}.overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:5;background:#040914a6;backdrop-filter:blur(3px);padding:14px}.overlay.hidden{display:none}.dialog{background:#0d1928f2;border:1px solid #45657c;border-radius:9px;max-width:430px;padding:24px;box-shadow:0 0 60px #0009;text-align:center}.dialog h1{font-size:25px;letter-spacing:.12em;margin:0 0 10px;color:#a7edff}.dialog p{font-size:13px;line-height:1.7;color:#b8cad8}.dialog button{font-size:14px;padding:12px 22px;margin-top:8px}.mobile{display:none}.pilotpad{position:absolute;left:12px;bottom:62px;display:none;grid-template-columns:repeat(3,42px);gap:4px}.pilotpad button,.firepad button{height:42px;padding:0;background:#132b42b8;user-select:none;-webkit-user-select:none;touch-action:none}.firepad{position:absolute;bottom:62px;right:12px;display:none;gap:4px;flex-direction:column}.firepad button{width:66px}.hint{position:absolute;bottom:54px;left:12px;right:12px;text-align:center;color:#acc2d6;font-size:10px;pointer-events:none;text-shadow:0 1px 4px #000}.toast{position:absolute;top:54px;left:50%;transform:translateX(-50%);background:#091624e8;border:1px solid #3e6179;padding:7px 12px;border-radius:5px;font-size:12px;pointer-events:none;opacity:0;transition:opacity .15s;z-index:2;white-space:nowrap}.toast.show{opacity:1}.error{position:absolute;inset:0;background:#0b1422;display:grid;place-content:center;padding:30px;z-index:10}.error[hidden]{display:none}
 @media(max-width:850px){.main{grid-template-columns:162px minmax(0,1fr)}.side.right{display:none}.brand{font-size:15px}.sub{display:none}.top{gap:8px;padding:0 8px}.side{padding:7px}.app{grid-template-rows:48px 1fr 28px}.top button{padding:7px}.status{font-size:10px}.desktoponly{display:none}}@media(max-width:600px){.main{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) 83px}.side{grid-row:2;display:flex;gap:5px;align-items:center;padding:5px;overflow-x:auto;overflow-y:hidden;border-top:1px solid var(--line);border-right:0;touch-action:pan-x}.side .heading,.side .sep,.side .help,.side>.sideactions{display:none}.side #fleet{display:flex;gap:5px}.unit{min-width:112px;width:112px;max-height:71px;margin:0;padding:6px}.stage{grid-row:1}.brand{font-size:12px;letter-spacing:.05em}.top{gap:5px}.top button{font-size:10px;padding:7px 6px}.top .spacer{display:none}.mobile{display:inline-block}.controls{bottom:6px;gap:3px}.controls button{font-size:10px;padding:7px 6px}.hint{bottom:44px;font-size:9px}.battlehead{top:6px;left:6px;right:6px}.pill{font-size:10px;padding:5px}.status span:last-child{display:none}.dialog{padding:16px}.dialog h1{font-size:20px}.pilotpad.visible{display:grid}.firepad.visible{display:flex}.stage.piloting .hint{display:none}}@media(pointer:coarse) and (min-width:601px){.pilotpad.visible{display:grid}.firepad.visible{display:flex}.stage.piloting .hint{display:none}}
@@ -40,7 +41,36 @@
 #partInfo{position:absolute;top:128px;left:50%;transform:translateX(-50%);padding:3px 6px;background:#101820dd;color:#dfc18f;font:10px system-ui;pointer-events:none;white-space:nowrap}
 @media(max-width:600px){#partInfo{top:105px;font-size:8px}#objectivePanel{bottom:145px;font-size:9px;width:60%}}
 @media(max-height:500px) and (orientation:landscape){#partInfo{top:94px;font-size:8px}#objectivePanel{bottom:39px;font-size:9px;width:46%}}
-</style></head><body><div class="app"><header class="top"><div><div class="brand">VOID COMMAND</div><div class="sub">FLEET COMBAT / VERSION 2.1 CINEMATIC RC</div></div><div class="modes"><button id="tactical" class="active">艦隊指揮</button><button id="pilot">戦艦操縦</button></div><div class="spacer"></div><button id="soundToggle" aria-pressed="false">音 OFF</button><button id="saveOpen">保存</button><button id="galaxyBtn">銀河</button><button id="pause">一時停止</button><button id="reset" class="danger">再戦</button><button id="intelToggle" aria-expanded="false">戦況</button></header><main class="main"><aside class="side"><div class="heading">01 / IMPERIAL FLEET</div><div id="fleet"></div><div class="sideactions"><button id="all" style="width:100%">全艦選択</button></div><div class="sep"></div><div class="help">艦を選択 → 敵をクリックで攻撃<br>空間をクリックで移動<br>Shift＋クリックで複数選択<br>ドラッグで視点回転<br>ホイールでズーム</div></aside><section id="stage" class="stage"><canvas id="stars"></canvas><canvas id="gl"></canvas><canvas id="softGl" style="display:none"></canvas><canvas id="fx"></canvas><div id="bridgeFrame" aria-hidden="true">
+
+#boardingFlight{position:absolute;z-index:4;left:50%;top:27%;transform:translateX(-50%);width:min(90%,410px);text-align:center;pointer-events:none}
+#boardingFlight[hidden],#boardingMark[hidden],#boardingRoom[hidden]{display:none}
+#boardingFlight p{margin:4px;color:#c6f6ff;text-shadow:0 1px 5px #000;background:#071522df;padding:6px;border-radius:5px;font-size:12px}
+#boardingFlight button{pointer-events:auto;background:#17475a;border-color:#70d5f0;min-height:39px}
+#boardingMark{position:absolute;z-index:3;pointer-events:none;transform:translate(-50%,-50%);color:#b7fbff;font-size:26px;text-shadow:0 0 9px #33e6ff}
+#boardingRoom{position:fixed;inset:0;z-index:250;background:#040810;overflow:hidden;touch-action:none;color:#e4f5ff;font-family:system-ui,sans-serif}
+#boardingView{width:100%;height:100%;display:block}
+#boardingHud{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+#boardingRoom button{pointer-events:auto;touch-action:none;min-height:44px;background:#102536e8}
+.br-card{align-self:flex-start;background:#06111ded;border:1px solid #355b70;padding:9px 12px;border-radius:7px;font-size:12px;line-height:1.6}
+.br-tag{color:#89d5ec;letter-spacing:.12em;font-size:10px}
+#brTopActions{display:flex;gap:4px;position:absolute;right:max(12px,env(safe-area-inset-right));top:max(8px,env(safe-area-inset-top));pointer-events:auto}.br-mode-hint{font-size:10px;color:#93b9cf}
+#brTrack{width:110px;height:4px;background:#25475b;margin-top:4px}#brTrack i{display:block;height:100%;background:#74e6ff}
+#brFoot{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+#brPad{display:grid;grid-template-columns:repeat(3,45px);gap:4px}
+#brPad button{min-width:0;padding:0;font-size:17px}#brPad button:first-child{grid-column:2}#brPad button:nth-child(2){grid-column:1}
+#brRight{display:flex;gap:4px;align-items:flex-end}#brRight button{min-width:44px}
+#brResult{position:absolute;inset:0;display:grid;place-items:center;background:#06101ab8;padding:16px}#brResult[hidden]{display:none}
+#brResult .dialog{overflow:visible}#brResult button{margin-inline:3px}
+@media (pointer:fine){#brPad,#brRight{opacity:.73}}@media(max-width:600px){#brHelp{display:none}#boardingFlight{top:30%;width:min(90%,260px)}}
+#brRadar{position:absolute;top:54px;right:max(12px,env(safe-area-inset-right));width:108px;height:78px;background:#081722e8;border:1px solid #45657c;border-radius:6px}
+#brPosts{display:flex;gap:4px;padding:2px 0;flex-wrap:wrap}#brPosts span{padding:0 4px;border:1px solid #74899d;border-radius:4px;font-size:10px;color:#d4dde2}
+#brPosts .brBlue{color:#98eaff;border-color:#65adca}#brPosts .brRed{color:#ffb3a1;border-color:#bd736d}
+#brLoadout,#brSpawn{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:7px 0}
+#brLoadout button,#brSpawn button{padding:6px;min-height:39px;margin:0;font-size:12px}#brLoadout button.active{border-color:#8ce8ff}
+#brResult .dialog{max-height:95dvh;overflow:auto;touch-action:pan-y}
+@media(max-width:600px){.br-card{padding:6px 8px;font-size:10px}#brRadar{width:81px;height:58px}#brPosts span{font-size:9px}#brTopActions button{font-size:10px;padding:5px;min-height:38px}#brRadar{top:48px}}
+
+</style></head><body><div class="app"><header class="top"><div><div class="brand">VOID COMMAND</div><div class="sub">FLEET COMBAT / VERSION 2.3 INTEGRATED ASSAULT RC</div></div><div class="modes"><button id="tactical" class="active">艦隊指揮</button><button id="pilot">戦艦操縦</button></div><div class="spacer"></div><button id="soundToggle" aria-pressed="false">音 OFF</button><button id="saveOpen">保存</button><button id="galaxyBtn">銀河</button><button id="pause">一時停止</button><button id="reset" class="danger">再戦</button><button id="intelToggle" aria-expanded="false">戦況</button></header><main class="main"><aside class="side"><div class="heading">01 / IMPERIAL FLEET</div><div id="fleet"></div><div class="sideactions"><button id="all" style="width:100%">全艦選択</button></div><div class="sep"></div><div class="help">艦を選択 → 敵をクリックで攻撃<br>空間をクリックで移動<br>Shift＋クリックで複数選択<br>ドラッグで視点回転<br>ホイールでズーム</div></aside><section id="stage" class="stage"><canvas id="stars"></canvas><canvas id="gl"></canvas><canvas id="softGl" style="display:none"></canvas><canvas id="fx"></canvas><div id="bridgeFrame" aria-hidden="true">
 <svg class="bridgeInterior" viewBox="0 0 1000 600" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="vcSteel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c12"/><stop offset=".35" stop-color="#344453"/><stop offset=".53" stop-color="#111c26"/><stop offset="1" stop-color="#03070c"/></linearGradient><linearGradient id="vcDeck" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#42545f"/><stop offset=".07" stop-color="#16232d"/><stop offset=".6" stop-color="#0a141e"/><stop offset="1" stop-color="#050a10"/></linearGradient><linearGradient id="vcGlass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#90ddff" stop-opacity=".08"/><stop offset=".45" stop-color="#90ddff" stop-opacity="0"/><stop offset="1" stop-color="#90ddff" stop-opacity="0"/></linearGradient></defs>
 <path d="M0 0H1000V600H0Z M38 44L962 44L930 455L785 507H215L70 455Z" fill="url(#vcSteel)" fill-rule="evenodd"/>
@@ -61,8 +91,18 @@
 <div class="bridgeInstrument bridgeRadarPanel"><div class="bridgePanelTitle">TACTICAL RADAR</div><canvas id="bridgeRadar" width="220" height="220"></canvas><div class="bridgeLegend">味方 ● / 敵 ●</div></div>
 <div class="bridgeInstrument bridgeStatusPanel"><div class="bridgePanelTitle">SHIP SYSTEMS</div><div class="bridgeMeterLabel"><span>船体</span><b id="bridgeHullText">100%</b></div><div class="bridgeMeter"><i id="bridgeHullBar"></i></div><div class="bridgeMeterLabel"><span>シールド</span><b id="bridgeShieldText">100%</b></div><div class="bridgeMeter shield"><i id="bridgeShieldBar"></i></div><div id="bridgeTargetText">目標なし</div><div id="bridgeWeaponText">主砲 待機</div></div>
 <div id="bridgeRadio"><span>艦内通信</span> <b id="bridgeRadioText">司令部との通信確立</b></div>
-</div><div class="battlehead"><div class="pill friendly" id="friendlyCount">帝国艦隊</div><div class="pill" id="time">00:00</div><div class="pill hostile" id="enemyCount">反乱艦隊</div></div><div class="reserve"><span id="reserveFriendly">味方予備 0</span><span id="reserveEnemy">敵予備 0</span></div><div id="pilotReadout" hidden></div><div id="fighterReadout" hidden></div><div id="partInfo" hidden></div><div id="objectivePanel" hidden><b id="objectiveText"></b><span id="objectivePercent"></span><div class="objectiveTrack"><i id="objectiveProgress"></i></div></div><div class="toast" id="toast"></div><div class="hint" id="hint">味方艦を選択し、敵艦をクリックすると集中攻撃できます</div><div class="pilotpad" id="pilotpad"><span></span><button data-key="w">▲</button><span></span><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div><div class="firepad" id="firepad"><button data-key="q">上昇</button><button data-key="e">下降</button><button data-key=" ">射撃</button><button data-key="b" class="fighterOnly">加速</button><button data-key="x" class="fighterOnly">回避</button></div><div class="controls" id="tacticalControls"><button id="allMobile" class="mobile">全艦</button><button id="multiSelect" aria-pressed="false">複数選択 OFF</button><button id="hold">停止</button><button id="attack">全力攻撃</button><button id="launch">戦闘機発進</button><button id="launchAll" class="allLaunch" title="全味方艦の残り戦闘機小隊を一斉発進">全機発進</button><select id="formation" aria-label="艦隊陣形"><option value="wedge">楔形</option><option value="line">横隊</option><option value="column">縦隊</option><option value="screen">護衛陣</option></select><button id="form">陣形集合</button><button id="reinforce">増援</button><button id="zin">＋</button><button id="zout">−</button><button id="center">全景</button><button id="focusShip">選択艦を見る</button><button id="cinema">映画視点</button><button id="fighterEnter" class="allLaunch">戦闘機に搭乗</button></div><div class="controls" id="pilotControls" hidden style="display:none"><button id="pilotReinforce">増援</button><button id="pilotLaunch">戦闘機発進</button><button id="pilotLaunchAll" class="allLaunch" title="全味方艦の残り戦闘機小隊を一斉発進">全機発進</button><button id="lock">目標切替</button><button id="partAim">部位照準</button><button id="pilotAuto">自動射撃 ON</button><button id="pilotFighter" class="allLaunch">戦闘機に搭乗</button><button id="returnCapital" class="fighterOnly">戦艦へ戻る</button><button id="pilotView" aria-pressed="false" title="艦橋一人称と後方視点を切り替え (F)">艦橋視点</button></div><div id="overlay" class="overlay"><div class="dialog"><div class="sub">OPERATION 01 / OUTER RIM</div><h1>VOID COMMAND</h1><p>帝国の艦隊司令官として敵艦隊を撃破せよ。<br>戦術画面で全艦を指揮し、旗艦に乗り込んで自ら操縦できる。</p><p>PC：マウス・キーボード<br>スマホ：タップ・ドラッグ・画面ボタン</p><button id="start" disabled>読み込み中…</button><p>このままの場合はHTMLのプレビューではなく、Safariなどのブラウザで公開サイトを開いてください。</p></div></div><div class="error" id="err" hidden>描画を初期化できません。<br>Safariなどで互換描画版を開いてください。</div></section><aside class="side right"><div class="heading">02 / TACTICAL DATA</div><label class="qualityLabel" for="quality">描画設定</label><select id="quality" aria-label="描画設定"><option value="auto">自動</option><option value="low">軽量</option><option value="balanced">標準</option><option value="high">高画質</option></select><div id="perfInfo" class="help" role="status">計測中</div><button id="rendererSwitch" style="width:100%;margin-bottom:8px">描画方式</button><div id="rendererInfo" class="help" style="margin-bottom:8px"></div><canvas id="map" class="map" width="196" height="116"></canvas><div class="sep"></div><div class="heading">選択中の艦船</div><div id="detail" class="stats"></div><div class="sep"></div><div class="heading">03 / COMBAT LOG</div><div id="log" class="log"></div><div class="sep"></div><div class="help">旗艦操縦：W/S 前後、A/D 旋回、Q/E 上下、Space 射撃、Tab 目標切替。V でモード切替。</div></aside></main><footer class="status"><span id="status">待機中</span><span>V2.1 CINEMATIC RC • ORIGINAL PROCEDURAL MODELS</span></footer></div>
-<section id="galaxy" hidden><div class="ghead"><div><div class="muted">STRATEGIC COMMAND / 2.1 CINEMATIC RC</div><h1>銀河征服</h1></div><div class="gactions"><button id="gSaveOpen">セーブ管理</button><button id="gskirmish">自由戦闘へ</button><button id="gassault" class="primary">宇宙基地攻略</button><button id="gnew">新規キャンペーン</button></div></div><details id="quickGuide" style="margin:10px 0;padding:10px 12px;border:1px solid #385269;border-radius:6px;touch-action:pan-y"><summary style="cursor:pointer;touch-action:manipulation;color:#9ee8ff;font-weight:700">初めての司令官へ｜遊び方・操作ガイド</summary><p>銀河征服：青い帝国領を選択し、出撃元に設定。航路でつながる惑星を選び、艦数を指定して派遣します。中立惑星は占領、敵の守備艦がいる惑星は3D戦闘になります。</p><p>ターン進行で資源を生産し、敵軍も行動します。建造・修理を使い、司令部の任務報酬を受け取って全9惑星を統一しましょう。</p><p>艦隊指揮：味方艦を選択して敵をタップで攻撃、空間をタップで移動。ドラッグで視点回転、ホイールまたは2本指でズーム。複数選択はShiftまたは画面ボタン。</p><p>直接操縦：W/S前後、A/D旋回、Q/E上下、Space射撃、Tab目標変更、Vモード変更。スマホは画面ボタンを使用。旗艦以外も艦隊リストから操縦できます。</p><p>保存：セーブ管理の3枠に保存。別端末に移す場合はJSON書き出し・読み込み。ブラウザの保存データ消去に備えてバックアップを推奨します。</p><p style="color:#9eafc5">2.1 CINEMATIC RC / 個人向けオリジナルSFゲーム。生成AI未接続。実機での互換性は未確認。</p></details><div class="gstats" id="gstats"></div><div class="ggrid"><div class="gpanel"><h2>銀河航路マップ</h2><div id="gmap"></div><div class="glegend">青：帝国　赤：反乱軍　灰：中立　黄枠：選択中　破線枠：出撃元</div><p class="muted">味方惑星を出撃元に指定し、航路で隣接する惑星を選択。敵惑星では3D戦闘へ移行します。</p></div><div class="gpanel"><h2 id="gname"></h2><div class="gdetails" id="gdetails"></div><div class="gactions"><button id="gsource">出撃元に指定</button><button id="gbuild">主力艦建造</button></div><div class="gactions"><select id="gcount" aria-label="出撃艦数"></select><button class="primary" id="gmove">艦隊派遣</button></div><div id="gnotice" class="gnotice" role="status"></div><div id="defensePanel" hidden style="border:1px solid #bb5555;padding:10px;margin:8px 0;background:#301922;border-radius:6px"><b style="color:#ffc1ae">緊急防衛作戦</b><p id="defenseBrief"></p><div class="gactions"><button id="defend" class="primary">直接指揮</button><button id="autoDefend">自動解決</button></div></div><div id="rosterBrief" class="gnotice"></div><button id="repairFleet">船体修理</button><button class="primary" id="gturn">ターン終了 / 資源生産</button><h2 style="margin-top:18px">作戦記録</h2><div id="glog" class="glog"></div></div><div class="gpanel" id="story"><div class="shead"><div><div class="stagebadge" id="storyChapter"></div><h2 id="storyTitle">作戦会議</h2></div><button id="storyToggle" aria-expanded="true">任務を折りたたむ</button></div><div id="storyBody" class="sgrid"><div class="sbox"><div class="muted" id="storySpeaker"></div><p id="storyBrief" class="svoice"></p><div id="storyGoal"></div><div class="sbar"><div id="storyProgress"></div></div><div id="storyStatus" class="gnotice"></div><div class="schoices" id="storyChoices"></div></div><div class="sbox"><h2>司令部通信 / 戦歴</h2><p id="storyStats" class="muted"></p><p id="storyIntel" class="svoice"></p><div id="storyLog" class="slog"></div></div></div></div><div class="gpanel" id="commander"><h2>司令官補佐 / 作戦指示</h2><p class="muted">内蔵ルールAI・API不要。文章から作戦を提案し、承認後に実行します。敵もターン終了時に行動します。</p><textarea id="cmd" maxlength="180" placeholder="例：アストラからオリオンへ3隻派遣"></textarea><div class="samples gactions"><button data-command="作戦提案">作戦提案</button><button data-command="戦況報告">戦況報告</button><button data-command="アストラで2隻建造">建造例</button><button data-command="ヴェガからノヴァへ4隻攻撃">攻撃例</button><button data-command="ターン終了">ターン終了</button></div><div class="gactions"><button id="cmdAnalyze" class="primary">指示を解析</button><button id="cmdExecute" disabled>作戦を承認・実行</button><button id="cmdCancel">取消</button></div><div class="brief" id="cmdBrief" role="status">指示を入力してください。</div></div></div></section><section id="savePanel" hidden role="dialog" aria-modal="true" aria-label="セーブ管理"><div class="saveCard"><h2>セーブ管理 / ARCHIVE</h2><p>戦略・戦闘途中の状態を3枠に保存できます。別の端末へはJSONを使って移行してください。</p><div id="saveSlots"></div><div class="saveButtons"><button id="saveExport">JSON書き出し</button><label for="saveImport">JSON読み込み</label><input type="file" id="saveImport" accept=".json,application/json" hidden><button id="saveClose">閉じる</button></div><p id="saveStatus" role="status"></p><p>戦闘を読み込むと一時停止状態で再開します。射撃光・爆発等の短時間演出は再生成されません。自由戦闘の開始前・終了後は銀河マップを保存します。</p></div></section><noscript><div style="position:fixed;inset:0;z-index:9999;padding:32px;background:#0b1422;color:white">JavaScriptが無効です。HTMLプレビューではなく、公開URLをSafariまたはChromeで開いてください。</div></noscript><script>
+</div><div class="battlehead"><div class="pill friendly" id="friendlyCount">帝国艦隊</div><div class="pill" id="time">00:00</div><div class="pill hostile" id="enemyCount">反乱艦隊</div></div><div class="reserve"><span id="reserveFriendly">味方予備 0</span><span id="reserveEnemy">敵予備 0</span></div><div id="pilotReadout" hidden></div><div id="fighterReadout" hidden></div><div id="partInfo" hidden></div><div id="objectivePanel" hidden><b id="objectiveText"></b><span id="objectivePercent"></span><div class="objectiveTrack"><i id="objectiveProgress"></i></div></div><div class="toast" id="toast"></div><div class="hint" id="hint">味方艦を選択し、敵艦をクリックすると集中攻撃できます</div><div class="pilotpad" id="pilotpad"><span></span><button data-key="w">▲</button><span></span><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div><div class="firepad" id="firepad"><button data-key="q">上昇</button><button data-key="e">下降</button><button data-key=" ">射撃</button><button data-key="b" class="fighterOnly">加速</button><button data-key="x" class="fighterOnly">回避</button></div><div class="controls" id="tacticalControls"><button id="allMobile" class="mobile">全艦</button><button id="multiSelect" aria-pressed="false">複数選択 OFF</button><button id="hold">停止</button><button id="attack">全力攻撃</button><button id="launch">戦闘機発進</button><button id="launchAll" class="allLaunch" title="全味方艦の残り戦闘機小隊を一斉発進">全機発進</button><select id="formation" aria-label="艦隊陣形"><option value="wedge">楔形</option><option value="line">横隊</option><option value="column">縦隊</option><option value="screen">護衛陣</option></select><button id="form">陣形集合</button><button id="reinforce">増援</button><button id="zin">＋</button><button id="zout">−</button><button id="center">全景</button><button id="focusShip">選択艦を見る</button><button id="cinema">映画視点</button><button id="fighterEnter" class="allLaunch">戦闘機に搭乗</button></div><div class="controls" id="pilotControls" hidden style="display:none"><button id="pilotReinforce">増援</button><button id="pilotLaunch">戦闘機発進</button><button id="pilotLaunchAll" class="allLaunch" title="全味方艦の残り戦闘機小隊を一斉発進">全機発進</button><button id="lock">目標切替</button><button id="partAim">部位照準</button><button id="pilotAuto">自動射撃 ON</button><button id="pilotFighter" class="allLaunch">戦闘機に搭乗</button><button id="returnCapital" class="fighterOnly">戦艦へ戻る</button><button id="pilotView" aria-pressed="false" title="艦橋一人称と後方視点を切り替え (F)">艦橋視点</button></div><div id="overlay" class="overlay"><div class="dialog"><div class="sub">OPERATION 01 / OUTER RIM</div><h1>VOID COMMAND</h1><p>帝国の艦隊司令官として敵艦隊を撃破せよ。<br>戦術画面で全艦を指揮し、旗艦に乗り込んで自ら操縦できる。</p><p>PC：マウス・キーボード<br>スマホ：タップ・ドラッグ・画面ボタン</p><button id="start" disabled>読み込み中…</button><p>このままの場合はHTMLのプレビューではなく、Safariなどのブラウザで公開サイトを開いてください。</p></div></div><div class="error" id="err" hidden>描画を初期化できません。<br>Safariなどで互換描画版を開いてください。</div></section><aside class="side right"><div class="heading">02 / TACTICAL DATA</div><label class="qualityLabel" for="quality">描画設定</label><select id="quality" aria-label="描画設定"><option value="auto">自動</option><option value="low">軽量</option><option value="balanced">標準</option><option value="high">高画質</option></select><div id="perfInfo" class="help" role="status">計測中</div><button id="rendererSwitch" style="width:100%;margin-bottom:8px">描画方式</button><div id="rendererInfo" class="help" style="margin-bottom:8px"></div><canvas id="map" class="map" width="196" height="116"></canvas><div class="sep"></div><div class="heading">選択中の艦船</div><div id="detail" class="stats"></div><div class="sep"></div><div class="heading">03 / COMBAT LOG</div><div id="log" class="log"></div><div class="sep"></div><div class="help">旗艦操縦：W/S 前後、A/D 旋回、Q/E 上下、Space 射撃、Tab 目標切替。V でモード切替。</div></aside></main><footer class="status"><span id="status">待機中</span><span>V2.3 INTEGRATED ASSAULT RC • ORIGINAL PROCEDURAL MODELS</span></footer></div>
+<section id="galaxy" hidden><div class="ghead"><div><div class="muted">STRATEGIC COMMAND / 2.3 INTEGRATED ASSAULT RC</div><h1>銀河征服</h1></div><div class="gactions"><button id="gSaveOpen">セーブ管理</button><button id="gskirmish">自由戦闘へ</button><button id="gassault" class="primary">宇宙基地攻略</button><button id="gnew">新規キャンペーン</button></div></div><details id="quickGuide" style="margin:10px 0;padding:10px 12px;border:1px solid #385269;border-radius:6px;touch-action:pan-y"><summary style="cursor:pointer;touch-action:manipulation;color:#9ee8ff;font-weight:700">初めての司令官へ｜遊び方・操作ガイド</summary><p>銀河征服：青い帝国領を選択し、出撃元に設定。航路でつながる惑星を選び、艦数を指定して派遣します。中立惑星は占領、敵の守備艦がいる惑星は3D戦闘になります。</p><p>ターン進行で資源を生産し、敵軍も行動します。建造・修理を使い、司令部の任務報酬を受け取って全9惑星を統一しましょう。</p><p>艦隊指揮：味方艦を選択して敵をタップで攻撃、空間をタップで移動。ドラッグで視点回転、ホイールまたは2本指でズーム。複数選択はShiftまたは画面ボタン。</p><p>直接操縦：W/S前後、A/D旋回、Q/E上下、Space射撃、Tab目標変更、Vモード変更。スマホは画面ボタンを使用。旗艦以外も艦隊リストから操縦できます。</p><p>保存：セーブ管理の3枠に保存。別端末に移す場合はJSON書き出し・読み込み。ブラウザの保存データ消去に備えてバックアップを推奨します。</p><p style="color:#9eafc5">2.3 INTEGRATED ASSAULT RC / 個人向けオリジナルSFゲーム。生成AI未接続。実機での互換性は未確認。</p></details><div class="gstats" id="gstats"></div><div class="ggrid"><div class="gpanel"><h2>銀河航路マップ</h2><div id="gmap"></div><div class="glegend">青：帝国　赤：反乱軍　灰：中立　黄枠：選択中　破線枠：出撃元</div><p class="muted">味方惑星を出撃元に指定し、航路で隣接する惑星を選択。敵惑星では3D戦闘へ移行します。</p></div><div class="gpanel"><h2 id="gname"></h2><div class="gdetails" id="gdetails"></div><div class="gactions"><button id="gsource">出撃元に指定</button><button id="gbuild">主力艦建造</button></div><div class="gactions"><select id="gcount" aria-label="出撃艦数"></select><button class="primary" id="gmove">艦隊派遣</button></div><div id="gnotice" class="gnotice" role="status"></div><div id="defensePanel" hidden style="border:1px solid #bb5555;padding:10px;margin:8px 0;background:#301922;border-radius:6px"><b style="color:#ffc1ae">緊急防衛作戦</b><p id="defenseBrief"></p><div class="gactions"><button id="defend" class="primary">直接指揮</button><button id="autoDefend">自動解決</button></div></div><div id="rosterBrief" class="gnotice"></div><button id="repairFleet">船体修理</button><button class="primary" id="gturn">ターン終了 / 資源生産</button><h2 style="margin-top:18px">作戦記録</h2><div id="glog" class="glog"></div></div><div class="gpanel" id="story"><div class="shead"><div><div class="stagebadge" id="storyChapter"></div><h2 id="storyTitle">作戦会議</h2></div><button id="storyToggle" aria-expanded="true">任務を折りたたむ</button></div><div id="storyBody" class="sgrid"><div class="sbox"><div class="muted" id="storySpeaker"></div><p id="storyBrief" class="svoice"></p><div id="storyGoal"></div><div class="sbar"><div id="storyProgress"></div></div><div id="storyStatus" class="gnotice"></div><div class="schoices" id="storyChoices"></div></div><div class="sbox"><h2>司令部通信 / 戦歴</h2><p id="storyStats" class="muted"></p><p id="storyIntel" class="svoice"></p><div id="storyLog" class="slog"></div></div></div></div><div class="gpanel" id="commander"><h2>司令官補佐 / 作戦指示</h2><p class="muted">内蔵ルールAI・API不要。文章から作戦を提案し、承認後に実行します。敵もターン終了時に行動します。</p><textarea id="cmd" maxlength="180" placeholder="例：アストラからオリオンへ3隻派遣"></textarea><div class="samples gactions"><button data-command="作戦提案">作戦提案</button><button data-command="戦況報告">戦況報告</button><button data-command="アストラで2隻建造">建造例</button><button data-command="ヴェガからノヴァへ4隻攻撃">攻撃例</button><button data-command="ターン終了">ターン終了</button></div><div class="gactions"><button id="cmdAnalyze" class="primary">指示を解析</button><button id="cmdExecute" disabled>作戦を承認・実行</button><button id="cmdCancel">取消</button></div><div class="brief" id="cmdBrief" role="status">指示を入力してください。</div></div></div></section><section id="savePanel" hidden role="dialog" aria-modal="true" aria-label="セーブ管理"><div class="saveCard"><h2>セーブ管理 / ARCHIVE</h2><p>戦略・戦闘途中の状態を3枠に保存できます。別の端末へはJSONを使って移行してください。</p><div id="saveSlots"></div><div class="saveButtons"><button id="saveExport">JSON書き出し</button><label for="saveImport">JSON読み込み</label><input type="file" id="saveImport" accept=".json,application/json" hidden><button id="saveClose">閉じる</button></div><p id="saveStatus" role="status"></p><p>戦闘を読み込むと一時停止状態で再開します。射撃光・爆発等の短時間演出は再生成されません。自由戦闘の開始前・終了後は銀河マップを保存します。</p></div></section><noscript><div style="position:fixed;inset:0;z-index:9999;padding:32px;background:#0b1422;color:white">JavaScriptが無効です。HTMLプレビューではなく、公開URLをSafariまたはChromeで開いてください。</div></noscript>
+<section id="boardingRoom" hidden aria-label="NEXUS 基地内">
+<canvas id="boardingView" tabindex="0" aria-label="基地内の操作画面"></canvas>
+<div id="boardingHud"><div class="br-card"><div class="br-tag">NEXUS / COMMAND POST ASSAULT</div><strong id="brGoal">管制室へ進む</strong><div id="brStatus" role="status"></div><div id="brPosts" aria-label="拠点の支配状況"></div><div id="brTrack"><i id="brBar"></i></div></div>
+<canvas id="brRadar" width="152" height="106" aria-label="戦況マップ"></canvas><div id="brTopActions"><button id="brMute">音 OFF</button><button id="boardingExit">作戦終了</button></div><div id="brFoot">
+<div id="brPad"><button data-br="w" aria-label="前進">↑</button><button data-br="a" aria-label="左移動">←</button><button data-br="s" aria-label="後退">↓</button><button data-br="d" aria-label="右移動">→</button></div>
+<div id="brHelp" class="br-card">WASD 移動 / Q・E 旋回 / Space 射撃<br>画面ドラッグでも旋回</div>
+<div id="brRight"><button data-br="q" aria-label="左旋回">↶</button><button data-br="e" aria-label="右旋回">↷</button><button data-br=" " aria-label="射撃">射撃</button></div>
+</div></div><div id="brResult" hidden><div class="dialog"><h1 id="brEnd"></h1><p id="brEndText"></p><div id="brLoadout"></div><div id="brSpawn"></div><button id="brRetry">再戦</button><button id="brGalaxy">銀河マップへ</button></div></div>
+</section>
+<script>
 'use strict';
 const $=id=>document.getElementById(id),stage=$('stage'),cv=$('gl'),fx=$('fx'),st=$('stars'),ctx=fx.getContext('2d'),bg=st.getContext('2d'),mc=$('map').getContext('2d');
 const mobileDevice=matchMedia('(pointer:coarse)').matches||/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
@@ -123,31 +163,70 @@ function fleetCapital(type,detail=true){
  }
  return m.finish()
 }
+// Original procedural silhouettes: SKYLARK interceptors, VANGUARD raiders, and the NEXUS aperture.
 function fleetFighter(enemy,detail=true){
- const m=mesh(),steel=[.53,.61,.69],dark=[.12,.18,.25];
+ const m=mesh(),body=enemy?[.63,.47,.40]:[.67,.75,.82],panel=enemy?[.34,.29,.30]:[.24,.36,.47];
+ const stripe=enemy?[.84,.28,.16]:[.21,.62,.80],glass=enemy?[.33,.51,.61]:[.16,.37,.49];
  if(!enemy){
-  m.ell(0,0,0,.14,.145,.16,steel,detail?12:6,detail?7:4);
-  m.ell(0,0,.139,.098,.097,.025,[.15,.31,.44],detail?10:6,detail?5:3);
+  hullLoft(m,[[-.48,.10,.066],[-.29,.155,.081],[-.06,.12,.085],[.16,.085,.061],[.42,.036,.030],[.53,.010,.012]],body);
+  m.ell(0,.086,.075,.077,.050,.142,glass,detail?12:6,detail?6:3);
   for(const k of [-1,1]){
-   m.box(k*.23,0,0,.25,.046,.068,steel);
-   const outline=[[-.25,-.18],[-.25,.18],[0,.28],[.25,.18],[.25,-.18],[0,-.28]].map(([y,z])=>V(k*.37,y,z));
-   for(let i=0;i<6;i++){let j=(i+1)%6;const a=outline[i],b=outline[j],c=V(k*.387,0,0),d=V(k*.353,0,0);m.tri(c,a,b,dark);m.tri(d,b,a,mul(dark,.84));if(detail){let p=mul(add(a,b),.5);m.box(k*.379,p[1]*.88,p[2]*.88,.02,.026,.027,steel);m.tri(c,mul(add(a,c),.5),mul(add(b,c),.5),[.22,.31,.38])}}
-   m.box(k*.075,-.064,.126,.024,.023,.09,dark);
+   const a=V(k*.065,.012,.19),b=V(k*.46,.025,-.14),c=V(k*.55,-.025,-.37),d=V(k*.13,-.015,-.31);
+   m.quad(d,c,b,a,body);m.quad(a,b,c,d,panel);
+   m.box(k*.34,-.013,-.22,.093,.064,.28,panel);
+   m.box(k*.37,.018,-.108,.027,.015,.26,stripe);
+   m.box(k*.13,.018,-.28,.095,.082,.31,body);nozzle(m,k*.13,.014,-.46,.048,false,detail);
+   m.tri(V(k*.27,.018,-.19),V(k*.36,.13,-.31),V(k*.30,.026,-.38),panel);
+   if(detail)for(let i=0;i<5;i++){m.box(k*(.15+i*.047),.020,-.21-i*.018,.029,.012,.061,mul(body,.84+i*.025));m.box(k*.103,.053,-.18-i*.038,.008,.008,.024,i%2?stripe:panel)}
   }
-  nozzle(m,0,0,-.167,.034,false,detail);
  }else{
-  hullLoft(m,[[-.35,.052,.052],[-.12,.076,.067],[.18,.054,.052],[.38,.012,.015]],[.71,.72,.70]);m.ell(0,.058,-.01,.044,.035,.10,[.19,.37,.49],detail?10:6,detail?5:3);
-  for(const k of [-1,1])for(const t of [-1,1]){let a=V(0,0,.06),b=V(k*.44,t*.18,-.12),c=V(k*.44,t*.18,-.32),d=V(0,0,-.30);m.quad(a,b,c,d,[.72,.68,.62]);m.quad(d,c,b,a,[.55,.51,.47]);m.box(k*.44,t*.18,-.15,.025,.025,.40,steel);if(detail)m.box(k*.25,t*.10,-.23,.065,.027,.11,[.65,.21,.19]);nozzle(m,k*.14,t*.06,-.34,.031,true,detail)}
+  hullLoft(m,[[-.43,.105,.051],[-.28,.165,.082],[-.05,.143,.088],[.22,.063,.057],[.43,.012,.017]],body);
+  m.ell(0,.073,.065,.065,.041,.138,glass,detail?11:6,detail?5:3);
+  for(const k of [-1,1]){
+   const a=V(k*.06,.011,.13),b=V(k*.48,.045,.17),c=V(k*.56,.015,-.02),d=V(k*.26,-.012,-.36),e=V(k*.13,-.008,-.29);
+   m.quad(e,c,b,a,body);m.tri(e,d,c,panel);m.quad(a,b,c,e,panel);m.tri(c,d,e,body);
+   m.box(k*.25,.015,-.10,.086,.065,.29,stripe);m.box(k*.40,.034,.034,.054,.038,.14,panel);
+   nozzle(m,k*.115,0,-.428,.046,true,detail);
+   if(detail)for(let i=0;i<5;i++){m.box(k*(.20+i*.045),.035,.05-i*.032,.032,.012,.067,mul(body,.80+i*.04));m.box(k*.085,.059,-.13-i*.032,.013,.009,.014,stripe)}
+  }
  }
- return m.finish()
+ return m.finish();
 }
-
-function stationMesh(detail=true){const m=mesh(),c=[.46,.54,.61],dark=[.17,.22,.28],blue=[.24,.71,.96];m.ell(0,0,0,.34,.15,.34,c,detail?16:8,detail?8:4);m.ell(0,.12,0,.20,.11,.20,c,detail?12:8,detail?6:4);m.box(0,.20,0,.13,.14,.13,dark);m.box(0,.28,0,.23,.035,.23,c);m.box(0,.302,0,.15,.007,.15,blue);for(let i=0;i<4;i++){const x=i%2?0:(i===0?1:-1),z=i%2?(i===1?1:-1):0;m.box(x*.26,0,z*.26,x?.29:.085,.065,z?.29:.085,dark);m.box(x*.43,0,z*.43,.14,.13,.14,c);m.box(x*.43,.071,z*.43,.105,.018,.105,blue);m.box(x*.43,-.078,z*.43,.085,.016,.085,blue);if(detail)for(let j=0;j<4;j++)m.box(x*.43+(j-1.5)*.027,.086,z*.43,.013,.01,.10,dark)}return m.finish()}
+function stationMesh(detail=true){
+ const m=mesh(),c=[.47,.55,.65],dark=[.14,.22,.31],blue=[.26,.73,.94],rust=[.67,.47,.25];
+ const n=detail?18:10,R=(r,h,i)=>V(Math.sin(i/n*2*Math.PI)*r,h,Math.cos(i/n*2*Math.PI)*r);
+ for(let i=0;i<n;i++){
+  const j=i+1,key=i%3===0,top=key?.094:.067,low=-top*.86;
+  m.quad(R(.42,top,i),R(.42,top,j),R(.29,top,j),R(.29,top,i),mul(c,key?.98:.78));
+  m.quad(R(.42,low,i),R(.42,low,j),R(.42,top,j),R(.42,top,i),dark);
+  m.quad(R(.29,top,i),R(.29,top,j),R(.29,low,j),R(.29,low,i),mul(c,.62));
+  m.quad(R(.29,low,i),R(.29,low,j),R(.42,low,j),R(.42,low,i),mul(c,.48));
+  if(detail){
+   const p=R(.377,top+.012,i+.5);m.box(...p,.039,.016,.078,key?blue:mul(c,.64));
+   const q=R(.407,top+.007,i+.72);m.box(...q,.016,.01,.036,key?rust:dark);
+  }
+ }
+ m.ell(0,0,0,.23,.13,.23,c,detail?16:8,detail?8:4);
+ for(const k of [-1,1]){
+  m.box(k*.19,.035,-.18,.26,.071,.17,dark);m.box(k*.235,.065,-.207,.17,.03,.14,c);
+  m.box(k*.123,.015,-.39,.07,.115,.15,c);m.box(k*.09,.016,-.435,.016,.073,.028,blue);
+  if(detail)for(let j=0;j<6;j++)m.box(k*.14,.07,-.12+j*.045,.019,.012,.026,j%3?dark:blue);
+ }
+ // Aperture edges are geometry; the glowing frame shows where to approach.
+ m.box(0,.080,-.416,.25,.032,.137,dark);m.box(0,-.066,-.416,.24,.029,.161,c);
+ m.box(0,.055,-.469,.174,.009,.023,blue);m.box(0,-.047,-.478,.177,.009,.022,blue);
+ m.box(0,.19,.045,.088,.14,.075,c);m.box(0,.258,.044,.17,.025,.125,dark);m.box(0,.278,.044,.103,.016,.077,blue);
+ return m.finish();
+}
 const mids={station:stationMesh(false),flag:fleetCapital('flag',false),wedge:fleetCapital('wedge',false),escort:fleetCapital('escort',false),carrier:fleetCapital('carrier',false),cruiser:fleetCapital('cruiser',false),fighter:fleetFighter(false,false),efighter:fleetFighter(true,false)};
 const models={station:stationMesh(true),flag:fleetCapital('flag'),wedge:fleetCapital('wedge'),escort:fleetCapital('escort'),carrier:fleetCapital('carrier'),cruiser:fleetCapital('cruiser'),fighter:fleetFighter(false),efighter:fleetFighter(true)};
 if(!fallback&&(gl.isContextLost()||gl.getError()!==gl.NO_ERROR)){if(!enableCanvas('GPUモデル準備エラーのため互換描画'))throw Error('GPU initialization failed')}
-function modelMatrix(p,yaw,s,pitch=0){let c=Math.cos(yaw)*s,d=Math.sin(yaw)*s,a=Math.cos(pitch),b=Math.sin(pitch);return new Float32Array([c,0,-d,0,-d*b,s*a,-c*b,0,d*a,s*b,c*a,0,...p,1])}
-const QUALITY={low:{dpr:1.25,rate:24,particles:90,lod:40},balanced:{dpr:1.8,rate:30,particles:180,lod:28},high:{dpr:2.5,rate:45,particles:400,lod:18}};let qualityChoice='auto';try{let q=localStorage.getItem('void-command-quality');if(q==='auto'||Object.prototype.hasOwnProperty.call(QUALITY,q))qualityChoice=q}catch(e){}const qualityName=()=>qualityChoice==='auto'?'balanced':qualityChoice;const quality=()=>QUALITY[qualityName()];let multiSelect=false,drawCount=0,drawSince=0,lastDraw=-Infinity,shownFPS=0;let W=1,H=1,DPR=1;function resize(){const r=stage.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);DPR=Math.min(quality().dpr,devicePixelRatio||1,Math.sqrt((mobileDevice?2400000:5000000)/(W*H)));for(const c of [fallback?softCanvas:cv,fx,st]){c.width=Math.round(W*DPR);c.height=Math.round(H*DPR)}ctx.setTransform(DPR,0,0,DPR,0,0);bg.setTransform(DPR,0,0,DPR,0,0);gl.viewport(0,0,cv.width,cv.height);if(fallback&&soft)soft.setTransform(DPR,0,0,DPR,0,0)}if(typeof ResizeObserver==='function')new ResizeObserver(resize).observe(stage);window.addEventListener('resize',resize);resize();
+function modelMatrix(p,yaw,s,pitch=0,roll=0){
+ const f=V(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch));
+ const r=V(Math.cos(yaw),0,-Math.sin(yaw)),u=cross(f,r),a=Math.cos(roll),b=Math.sin(roll);
+ return new Float32Array([...mul(add(mul(r,a),mul(u,b)),s),0,...mul(add(mul(u,a),mul(r,-b)),s),0,...mul(f,s),0,...p,1]);
+}
+const QUALITY={low:{dpr:1.25,rate:24,particles:90,lod:40},balanced:{dpr:1.8,rate:30,particles:180,lod:28},high:{dpr:2.5,rate:45,particles:400,lod:18}};let qualityChoice='auto';try{let q=localStorage.getItem('void-command-quality');if(q==='auto'||Object.prototype.hasOwnProperty.call(QUALITY,q))qualityChoice=q}catch(e){}const qualityName=()=>qualityChoice==='auto'?(mobileDevice&&fallback?'low':'balanced'):qualityChoice;const quality=()=>QUALITY[qualityName()];let multiSelect=false,drawCount=0,drawSince=0,lastDraw=-Infinity,shownFPS=0;let W=1,H=1,DPR=1;function resize(){const r=stage.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);DPR=Math.min(quality().dpr,devicePixelRatio||1,Math.sqrt((mobileDevice?2400000:5000000)/(W*H)));for(const c of [fallback?softCanvas:cv,fx,st]){c.width=Math.round(W*DPR);c.height=Math.round(H*DPR)}ctx.setTransform(DPR,0,0,DPR,0,0);bg.setTransform(DPR,0,0,DPR,0,0);gl.viewport(0,0,cv.width,cv.height);if(fallback&&soft)soft.setTransform(DPR,0,0,DPR,0,0)}if(typeof ResizeObserver==='function')new ResizeObserver(resize).observe(stage);window.addEventListener('resize',resize);resize();
 let cinematic=false;let cam={eye:V(),look:V(),r:V(),u:V(),f:V(),near:1,far:8000,fov:Math.PI/3.1},orbit=3.65,elev=.68,radius=1200,focus=V(0,0,30),mode='tactical',pilotShip=null,locked=null,manualAuto=true;
 let bridgeView=false;try{bridgeView=localStorage.getItem('void-command-bridge-view')==='1'}catch(e){}
 
@@ -169,25 +248,16 @@ function fighterForward(s){const p=s.pitch||0,c=Math.cos(p);return V(Math.sin(s.
 function approachSpeed(current,target,dt){return current+(target-current)*(1-Math.exp(-Math.max(0,dt)*4.8))}
 function aimScore(s,t){const d=sub(t.p,s.p),r=len(d);return dot(fighterForward(s),norm(d))*2-Math.min(r,2500)/2500}
 function fighterTarget(s,contacts){let best=null,score=-Infinity;for(const t of contacts){if(!t.alive||t.team===s.team)continue;const v=aimScore(s,t);if(v>score){score=v;best=t}}return best}
-function dragFighter(s,dx,dy,width,height){s.yaw+=dx/Math.max(1,width)*2.6;s.pitch=clamp((s.pitch||0)-dy/Math.max(1,height)*1.8,-1.04,1.04)}
+function dragFighter(s,dx,dy,width,height){accumulateFlightDrag(s,dx,dy,width,height)}
 function clipSegmentNear(a,b,eye,forward,near=1.01){const za=dot(sub(a,eye),forward),zb=dot(sub(b,eye),forward);if(za<near&&zb<near)return null;if(za<near)a=add(a,mul(sub(b,a),(near-za)/(zb-za)));else if(zb<near)b=add(b,mul(sub(a,b),(near-zb)/(za-zb)));return [a,b]}
 function clipPolyNear(points,eye,forward,near=1.01){const result=[];for(let i=0;i<points.length;i++){const a=points[i],b=points[(i+1)%points.length],za=dot(sub(a,eye),forward),zb=dot(sub(b,eye),forward),inside=za>=near,next=zb>=near;if(inside)result.push(a);if(inside!==next)result.push(add(a,mul(sub(b,a),(near-za)/(zb-za))))}return result}
 function targetIndicator(s,t,eye,forward,right,up,w,h){const v=sub(t.p,eye),z=dot(v,forward),x=dot(v,right),y=-dot(v,up),scale=Math.max(Math.abs(x)/(Math.max(24,w*.5-36)),Math.abs(y)/(Math.max(24,h*.5-42)),.0001);return {x:w/2+x/scale,y:h/2+y/scale,angle:Math.atan2(y,x),behind:z<=0}}
 
-function fighterStep(s,dt,k,field){
- const left=k.has('a')||k.has('arrowleft'),right=k.has('d')||k.has('arrowright'),turn=Number(right)-Number(left),up=Number(k.has('q'))-Number(k.has('e'));
- s.pitch=clamp((s.pitch||0)+up*dt*1.1,-1.04,1.04);s.yaw+=turn*dt*(k.has('s')?2.7:1.85);
- s.boost=clamp(Number.isFinite(s.boost)?s.boost:100,0,100);s.evadeCool=Math.max(0,(s.evadeCool||0)-dt);s.evadeTime=Math.max(0,(s.evadeTime||0)-dt);
- const boosting=k.has('b')&&s.boost>1&&!k.has('s');s.boost=clamp(s.boost+dt*(boosting?-32:18),0,100);
- if(k.has('x')&&s.evadeCool<=0){s.evadeCool=2.4;s.evadeTime=.35;s.evadeDir=turn||1}
- const targetSpeed=s.speed*(boosting?2.65:k.has('s')?.36:k.has('w')||k.has('arrowup')?1.45:.82),speed=approachSpeed(s.flightSpeed||s.speed*.82,targetSpeed,dt);
- s.flightSpeed=speed;let f=fighterForward(s);s.p=add(s.p,mul(f,speed*dt));if(s.evadeTime>0)s.p=add(s.p,mul(V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),(s.evadeDir||1)*s.speed*2.2*dt));
- for(let i=0;i<3;i++)s.p[i]=clamp(s.p[i],i===1?-380:-field,i===1?380:field)
-}
-function fighterCanFire(s,t){const d=sub(t.p,s.p),range=len(d);return range<=s.range*1.65&&range>0&&dot(fighterForward(s),norm(d))>=.78}
+function fighterStep(s,dt,k,field){updateFlight(s,dt,k,field)}
+function fighterCanFire(s,t){return fighterEligibility(s,t)}
 function fighterPilot(){return mode==='pilot'&&!!pilotShip?.alive&&pilotShip.wing}
 let previousCapital=null;
-function boardShip(s){if(!s?.alive||s.team!==0)return;if(pilotShip?.alive&&!pilotShip.wing)previousCapital=pilotShip.id;pilotShip=s;if(!s.wing)previousCapital=s.id;locked=s.wing?fighterTarget(s,ships):nearest(s);setMode('pilot');lastDraw=-Infinity}
+function boardShip(s){if(!s?.alive||s.team!==0)return;flightView=null;if(s.wing){const state=flightState(s);state.v=null;state.dragYaw=state.dragPitch=0;}if(pilotShip?.alive&&!pilotShip.wing)previousCapital=pilotShip.id;pilotShip=s;if(!s.wing)previousCapital=s.id;locked=s.wing?fighterTarget(s,ships):nearest(s);setMode('pilot');lastDraw=-Infinity}
 function boardFighter(){if(!started||paused||finished||galaxyOpen||saveModal)return;let origin=pilotShip?.alive?pilotShip:null,available=ships.filter(s=>s.alive&&!s.team&&s.wing);
  if(!available.length){const source=[origin,...picked(),...ships].find(s=>s?.alive&&!s.team&&!s.wing&&s.launched<s.capacity);if(source&&launch(source))available=ships.filter(s=>s.alive&&!s.team&&s.wing)}
  if(!available.length){toast('発進可能な戦闘機がありません');return}const chosen=picked().find(s=>s.wing&&s!==origin&&available.includes(s))||(origin?.wing?available[(available.indexOf(origin)+1)%available.length]:available.sort((a,b)=>origin?dist(a.p,origin.p)-dist(b.p,origin.p):a.id-b.id)[0]);boardShip(chosen);toast('戦闘機に搭乗：'+chosen.name)
@@ -195,7 +265,7 @@ function boardFighter(){if(!started||paused||finished||galaxyOpen||saveModal)ret
 function returnCapitalShip(){const s=ships.find(s=>s.id===previousCapital&&s.alive&&!s.team&&!s.wing)||ships.find(s=>s.alive&&!s.team&&!s.wing);if(s)boardShip(s);else toast('帰還可能な主力艦がありません')}
 function syncFighterUI(){const active=fighterPilot(),canBoard=started&&!paused&&!finished&&!galaxyOpen&&!saveModal&&(ships.some(s=>s.alive&&!s.team&&s.wing)||remainingWings()>0);stage.classList.toggle('fighter-pilot',active);
  $('fighterEnter').disabled=!canBoard;$('pilotFighter').disabled=!canBoard;$('pilotFighter').textContent=active?'別の戦闘機':'戦闘機に搭乗';$('returnCapital').disabled=!ships.some(s=>s.alive&&!s.team&&!s.wing);
- const read=$('fighterReadout');read.hidden=!active;if(active){const s=pilotShip;read.textContent='速度 '+Math.round(s.flightSpeed||0)+' / BOOST '+Math.round(s.boost??100)+'% / '+((s.evadeCool||0)>0?'回避 '+(s.evadeCool||0).toFixed(1)+'秒':'回避可能');$('hint').textContent='ドラッグで旋回・機首上下 / B 加速・X 回避・S 減速';}
+ const read=$('fighterReadout');read.hidden=!active;if(active){const s=pilotShip;read.textContent='速度 '+Math.round(s.flightSpeed||0)+' / BOOST '+Math.round(s.boost??100)+'% / '+((s.evadeCool||0)>0?'回避 '+(s.evadeCool||0).toFixed(1)+'秒':'回避可能');$('hint').textContent='ドラッグで旋回・機首上下 / B 加速・X 回避・Z/C ロール・S 減速';}
 }
 
 
@@ -216,7 +286,7 @@ function cyclePartAim(){const keys=Object.keys(PART_NAMES);partAim=keys[(keys.in
 function stationTarget(){return ships.find(s=>s.type==='station'&&s.team===1)}
 function assaultPhase(base){return !base?'none':!base.alive?'complete':(base.parts?.shield??100)>0?'shield':'core'}
 function battleOutcome(a,b,ra,rb,base){if(!a&&!ra)return 'loss';if(base)return base.alive?'ongoing':'win';return !b&&!rb?'win':'ongoing'}
-function updateObjectiveUI(){const base=stationTarget(),panel=$('objectivePanel');panel.hidden=!base;if(base){const phase=assaultPhase(base),pct=phase==='shield'?(base.parts?.shield??100):Math.max(0,base.hp/base.maxHP*100);$('objectiveText').textContent=phase==='shield'?'01 シールド発生装置を破壊':phase==='core'?'02 基地本体を破壊':'作戦目標達成';$('objectiveProgress').style.width=Math.round(pct)+'%';$('objectivePercent').textContent=Math.round(pct)+'%'}
+function updateObjectiveUI(){const base=stationTarget(),panel=$('objectivePanel');panel.hidden=!base||brFlying;if(base&&!brFlying){const phase=assaultPhase(base),pct=phase==='shield'?(base.parts?.shield??100):Math.max(0,base.hp/base.maxHP*100);$('objectiveText').textContent=phase==='shield'?'01 シールド発生装置を破壊':phase==='core'?'02 基地本体を破壊':'作戦目標達成';$('objectiveProgress').style.width=Math.round(pct)+'%';$('objectivePercent').textContent=Math.round(pct)+'%'}
  $('partAim').textContent='部位：'+PART_NAMES[partAim];$('partAim').disabled=!locked?.alive||locked.wing;const t=locked?.alive&&!locked.wing?locked:null;const info=$('partInfo');info.hidden=mode!=='pilot'||!t;if(t)info.textContent=Object.keys(PART_NAMES).map(k=>PART_NAMES[k]+' '+Math.round(t.parts?.[k]??100)+'%').join(' / ');
 }
 
@@ -230,7 +300,22 @@ function updateAudio(){if(!audioCtx||!engineGain)return;const active=soundEnable
 function bridgeActive(){return mode==='pilot'&&bridgeView&&!!pilotShip?.alive}
 function syncPilotView(){const active=bridgeActive();stage.classList.toggle('bridge-view',active);const b=$('pilotView');b.textContent=bridgeView?'後方視点':fighterPilot()?'操縦席視点':'艦橋視点';b.setAttribute('aria-pressed',String(active));b.disabled=mode!=='pilot'||!pilotShip?.alive}
 function togglePilotView(){if(mode!=='pilot'||!pilotShip?.alive||galaxyOpen||saveModal)return;bridgeView=!bridgeView;try{localStorage.setItem('void-command-bridge-view',bridgeView?'1':'0')}catch(e){}syncPilotView();lastDraw=-Infinity;toast(bridgeView?'艦橋一人称視点':'後方視点');updateUI()}
-function camera(){cam.fov=W/H<.85?Math.PI/2.25:Math.PI/3.1;if(mode==='pilot'&&pilotShip?.alive){let s=pilotShip,f=V(Math.sin(s.yaw),0,Math.cos(s.yaw));if(s.wing){f=fighterForward(s);if(bridgeActive()){cam.eye=add(add(s.p,mul(f,s.size*.19)),V(0,s.size*.07,0));cam.look=add(cam.eye,mul(f,s.size*6));cam.fov=(W/H<.85?Math.PI/2.35:Math.PI/2.65)+(reduceBridgeMotion()?0:Math.max(0,(s.flightSpeed||0)/Math.max(1,s.speed)-1.45)*.09)}else{cam.eye=add(add(s.p,mul(f,-s.size*3.1)),V(0,s.size*1.1,0));cam.look=add(s.p,mul(f,s.size*5.5))}}else if(bridgeActive()){const motion=bridgeMotion(s);cam.eye=add(add(s.p,mul(f,-s.size*.30+motion.shift)),V(0,s.size*.29,0));cam.look=add(cam.eye,add(mul(f,s.size*4),V(0,s.size*(-.16+motion.pitch*4),0)));cam.fov=W/H<.85?Math.PI/2.35:Math.PI/2.9}else{cam.eye=add(add(s.p,mul(f,-s.size*1.55)),V(0,s.size*.66,0));cam.look=add(add(s.p,mul(f,s.size*2.7)),V(0,4,0))}}else{cam.eye=add(focus,V(Math.sin(orbit)*Math.cos(elev)*radius,Math.sin(elev)*radius,Math.cos(orbit)*Math.cos(elev)*radius));cam.look=focus}cam.f=norm(sub(cam.look,cam.eye));cam.r=norm(cross(cam.f,V(0,1,0)));cam.u=cross(cam.r,cam.f);if(bridgeActive()||fighterPilot()){const a=fighterPilot()?(reduceBridgeMotion()?0:((keys.has('d')?1:0)-(keys.has('a')?1:0))*.12+(pilotShip.evadeTime||0)*.35*(pilotShip.evadeDir||1)):bridgeMotion(pilotShip).roll,r=cam.r,u=cam.u;cam.r=add(mul(r,Math.cos(a)),mul(u,Math.sin(a)));cam.u=add(mul(u,Math.cos(a)),mul(r,-Math.sin(a)))}let f=1/Math.tan(cam.fov/2),a=W/H,n=cam.near,F=cam.far;const P=[f/a,0,0,0,0,f,0,0,0,0,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0];let r=cam.r,u=cam.u,z=mul(cam.f,-1),e=cam.eye;const B=[r[0],u[0],z[0],0,r[1],u[1],z[1],0,r[2],u[2],z[2],0,-dot(r,e),-dot(u,e),-dot(z,e),1];let C=new Float32Array(16);for(let j=0;j<4;j++)for(let i=0;i<4;i++)for(let k=0;k<4;k++)C[j*4+i]+=P[k*4+i]*B[j*4+k];gl.uniformMatrix4fv(uni.uVP,false,C);gl.uniform3fv(uni.uEye,e)}
+function camera(){cam.fov=W/H<.85?Math.PI/2.25:Math.PI/3.1;if(mode==='pilot'&&pilotShip?.alive){let s=pilotShip,f=V(Math.sin(s.yaw),0,Math.cos(s.yaw));if(s.wing){
+ const reduced=reduceBridgeMotion(),state=flightState(s),basis=fighterBasis(s,reduced?0:state.bank*.55);f=basis.f;
+ const rate=clamp((s.flightSpeed||0)/Math.max(1,s.speed)-.8,0,2);
+ if(bridgeActive()){
+  const recoil=bridgeMotion(s);
+  cam.eye=add(add(s.p,mul(f,s.size*.21+recoil.shift)),mul(basis.u,s.size*.085));
+  cam.look=add(cam.eye,add(mul(f,s.size*9),mul(basis.u,recoil.pitch*s.size*4)));
+  cam.fov=(W/H<.85?Math.PI/2.31:Math.PI/2.66)+(reduced?0:rate*.07);
+ }else{
+  const target=add(add(s.p,mul(f,-s.size*(3.75+rate*.36))),mul(basis.u,s.size*1.18));
+  const now=performance.now(),snap=!flightView||flightView.id!==s.id||now-flightView.time>180||dist(flightView.eye,target)>115||reduced;
+  const eye=snap?target:flightView.eye.map((v,i)=>smoothResponse(v,target[i],clamp((now-flightView.time)/1000,.012,.06),10.2));
+  flightView={id:s.id,eye,time:now};cam.eye=eye;cam.look=add(s.p,mul(f,s.size*7));
+  cam.fov=(W/H<.85?Math.PI/2.14:Math.PI/2.85)+(reduced?0:rate*.068);
+ }
+}else if(bridgeActive()){const motion=bridgeMotion(s);cam.eye=add(add(s.p,mul(f,-s.size*.30+motion.shift)),V(0,s.size*.29,0));cam.look=add(cam.eye,add(mul(f,s.size*4),V(0,s.size*(-.16+motion.pitch*4),0)));cam.fov=W/H<.85?Math.PI/2.35:Math.PI/2.9}else{cam.eye=add(add(s.p,mul(f,-s.size*1.55)),V(0,s.size*.66,0));cam.look=add(add(s.p,mul(f,s.size*2.7)),V(0,4,0))}}else{cam.eye=add(focus,V(Math.sin(orbit)*Math.cos(elev)*radius,Math.sin(elev)*radius,Math.cos(orbit)*Math.cos(elev)*radius));cam.look=focus}cam.f=norm(sub(cam.look,cam.eye));cam.r=norm(cross(cam.f,V(0,1,0)));cam.u=cross(cam.r,cam.f);if(bridgeActive()||fighterPilot()){const a=fighterPilot()?(reduceBridgeMotion()?0:flightState(pilotShip).bank*.38):bridgeMotion(pilotShip).roll,r=cam.r,u=cam.u;cam.r=add(mul(r,Math.cos(a)),mul(u,Math.sin(a)));cam.u=add(mul(u,Math.cos(a)),mul(r,-Math.sin(a)))}let f=1/Math.tan(cam.fov/2),a=W/H,n=cam.near,F=cam.far;const P=[f/a,0,0,0,0,f,0,0,0,0,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0];let r=cam.r,u=cam.u,z=mul(cam.f,-1),e=cam.eye;const B=[r[0],u[0],z[0],0,r[1],u[1],z[1],0,r[2],u[2],z[2],0,-dot(r,e),-dot(u,e),-dot(z,e),1];let C=new Float32Array(16);for(let j=0;j<4;j++)for(let i=0;i<4;i++)for(let k=0;k<4;k++)C[j*4+i]+=P[k*4+i]*B[j*4+k];gl.uniformMatrix4fv(uni.uVP,false,C);gl.uniform3fv(uni.uEye,e)}
 function project(p){let d=sub(p,cam.eye),z=dot(d,cam.f);if(z<1)return null;let f=H/2/Math.tan(cam.fov/2);return{x:W/2+dot(d,cam.r)*f/z,y:H/2-dot(d,cam.u)*f/z,z,k:f/z}}
 function ground(x,y,alt=0){let k=H/2/Math.tan(cam.fov/2),d=add(cam.f,add(mul(cam.r,(x-W/2)/k),mul(cam.u,-(y-H/2)/k)));let t=(alt-cam.eye[1])/d[1];return t>0?add(cam.eye,mul(d,t)):null}
 const stars=Array.from({length:1000},()=>{let a=rand(0,Math.PI*2),y=rand(-1,1),r=Math.sqrt(1-y*y);return{d:V(r*Math.cos(a),y,r*Math.sin(a)),size:rand(.35,1.7),a:rand(.18,.9)}});
@@ -243,27 +328,46 @@ function spawn(team,type,p,name){const t=TYPES[type];let s={id:++serial,team,typ
 function log(t){logs.unshift(`${clock(elapsed)}  ${t}`);logs=logs.slice(0,9);$('log').replaceChildren(...logs.map(l=>{let d=document.createElement('div');d.textContent=l;return d}))}
 function toast(t){$('toast').textContent=t;$('toast').classList.add('show');toastTimer=2.1}
 function clock(t){return `${String(Math.floor(t/60)).padStart(2,'0')}:${String(Math.floor(t%60)).padStart(2,'0')}`}
-function fleetPoint(team,i,n,type){let width=n<=5?Math.min(n,3):n<=15?5:7,row=Math.floor(i/width),count=Math.min(width,n-row*width),col=i%width-(count-1)/2;let rear=type==='flag'?150:type==='carrier'?85:type==='escort'?-55:0;return V(col*205,((i%3)-1)*42,(team?1:-1)*(575+row*195+rear+Math.abs(col)*22))}function overviewRadius(n){return (n<=5?1250:n<=15?1830:2440)*(W/H<.85?1.13:1)}function overviewOrbit(){return W/H<.85?3.2:4.65}function reset(){partAim='shield';previousCapital=null;bridgeImpact=null;bridgeShot=null;$('fleet').replaceChildren();cinematic=false;$('cinema').classList.remove('active');ships=[];beams=[];particles=[];rings=[];logs=[];selected.clear();serial=0;elapsed=0;uiClock=0;finished=false;paused=false;started=false;keys.clear();orbit=overviewOrbit();elev=.68;radius=730;focus=V(0,0,30);reserves=[scenario===5?0:scenario===15?3:5,scenario===5?0:scenario===15?3:5];reinforceReady=[12,18];$('formation').value='wedge';radius=overviewRadius(scenario);pilotShip=spawn(0,'flag',fleetPoint(0,0,scenario,'flag'),'旗艦 DOMINION');for(let team=0;team<2;team++){let count=scenario-(team===0?1:0);for(let i=0;i<count;i++){let col=i%7-3,row=Math.floor(i/7),x=col*102,y=((i%3)-1)*18,z=(team?1:-1)*(320+row*112+Math.abs(col)*19);let type=team?'cruiser':i%5===0?'carrier':i%3===0?'escort':'wedge';if(team&&i%5===1)type='escort';spawn(team,type,fleetPoint(team,i+(team===0?1:0),scenario,type),`${TYPES[type].name} ${team?'R':'I'}-${String(i+1).padStart(2,'0')}`)}}selected.add(pilotShip.id);locked=null;manualAuto=true;mode='tactical';$('pilotAuto').textContent='自動射撃 ON';setMode('tactical');$('pause').textContent='一時停止';$('overlay').classList.remove('hidden');$('overlay').innerHTML='<div class="dialog"><div class="sub">OPERATION 01 / OUTER RIM</div><h1>VOID COMMAND</h1><p>敵の巡洋艦隊を撃破せよ。<br>艦隊指揮と旗艦の直接操縦を切り替えて戦闘できます。</p><div class="scenario"><button data-size="5">小規模<br>5対5</button><button data-size="15">標準<br>15対15</button><button data-size="25">大規模<br>25対25</button></div><p id="scenarioInfo"></p><button id="start">戦闘開始</button></div>';for(const b of $('overlay').querySelectorAll('[data-size]')){b.classList.toggle('active',+b.dataset.size===scenario);b.onclick=()=>{scenario=+b.dataset.size;reset()}}$('scenarioInfo').textContent=`主力艦 ${scenario*2}隻 / 予備艦 ${reserves[0]+reserves[1]}隻`; $('start').onclick=start;log('艦隊配置完了。攻撃命令を待機。');updateUI()}
+function fleetPoint(team,i,n,type){let width=n<=5?Math.min(n,3):n<=15?5:7,row=Math.floor(i/width),count=Math.min(width,n-row*width),col=i%width-(count-1)/2;let rear=type==='flag'?150:type==='carrier'?85:type==='escort'?-55:0;return V(col*205,((i%3)-1)*42,(team?1:-1)*(575+row*195+rear+Math.abs(col)*22))}function overviewRadius(n){return (n<=5?1250:n<=15?1830:2440)*(W/H<.85?1.13:1)}function overviewOrbit(){return W/H<.85?3.2:4.65}function reset(){closeIntegratedMode();flightAux=new WeakMap();flightView=null;partAim='shield';previousCapital=null;bridgeImpact=null;bridgeShot=null;$('fleet').replaceChildren();cinematic=false;$('cinema').classList.remove('active');ships=[];beams=[];particles=[];rings=[];logs=[];selected.clear();serial=0;elapsed=0;uiClock=0;finished=false;paused=false;started=false;keys.clear();orbit=overviewOrbit();elev=.68;radius=730;focus=V(0,0,30);reserves=[scenario===5?0:scenario===15?3:5,scenario===5?0:scenario===15?3:5];reinforceReady=[12,18];$('formation').value='wedge';radius=overviewRadius(scenario);pilotShip=spawn(0,'flag',fleetPoint(0,0,scenario,'flag'),'旗艦 DOMINION');for(let team=0;team<2;team++){let count=scenario-(team===0?1:0);for(let i=0;i<count;i++){let col=i%7-3,row=Math.floor(i/7),x=col*102,y=((i%3)-1)*18,z=(team?1:-1)*(320+row*112+Math.abs(col)*19);let type=team?'cruiser':i%5===0?'carrier':i%3===0?'escort':'wedge';if(team&&i%5===1)type='escort';spawn(team,type,fleetPoint(team,i+(team===0?1:0),scenario,type),`${TYPES[type].name} ${team?'R':'I'}-${String(i+1).padStart(2,'0')}`)}}selected.add(pilotShip.id);locked=null;manualAuto=true;mode='tactical';$('pilotAuto').textContent='自動射撃 ON';setMode('tactical');$('pause').textContent='一時停止';$('overlay').classList.remove('hidden');$('overlay').innerHTML='<div class="dialog"><div class="sub">OPERATION 01 / OUTER RIM</div><h1>VOID COMMAND</h1><p>敵の巡洋艦隊を撃破せよ。<br>艦隊指揮と旗艦の直接操縦を切り替えて戦闘できます。</p><div class="scenario"><button data-size="5">小規模<br>5対5</button><button data-size="15">標準<br>15対15</button><button data-size="25">大規模<br>25対25</button></div><p id="scenarioInfo"></p><button id="start">戦闘開始</button></div>';for(const b of $('overlay').querySelectorAll('[data-size]')){b.classList.toggle('active',+b.dataset.size===scenario);b.onclick=()=>{scenario=+b.dataset.size;reset()}}$('scenarioInfo').textContent=`主力艦 ${scenario*2}隻 / 予備艦 ${reserves[0]+reserves[1]}隻`; $('start').onclick=start;log('艦隊配置完了。攻撃命令を待機。');updateUI()}
 function start(){if(galaxyOpen||saveModal||finished)return;started=true;paused=false;visibilityPaused=false;last=performance.now();$('pause').textContent='一時停止';$('overlay').classList.add('hidden');log('戦闘開始。敵艦隊接近中。');toast('敵の主力艦を撃破せよ');updateUI()}
-function setMode(m){const previous=mode;if(m==='pilot'&&!pilotShip?.alive){pilotShip=ships.find(s=>s.alive&&!s.team&&!s.wing);if(!pilotShip){toast('操縦可能な艦がありません');return}}mode=m;keys.clear();$('tactical').classList.toggle('active',m==='tactical');$('pilot').classList.toggle('active',m==='pilot');$('tacticalControls').style.display=m==='tactical'?'flex':'none';$('pilotControls').style.display=m==='pilot'?'flex':'none';$('pilotpad').classList.toggle('visible',m==='pilot');$('firepad').classList.toggle('visible',m==='pilot');stage.classList.toggle('piloting',m==='pilot');$('hint').textContent=m==='pilot'?'W/S 前後・A/D 旋回・Q/E 上下・Space 射撃・Tab 目標切替':'味方艦を選択 → 敵艦を攻撃 / 空間へ移動 / ドラッグで視点回転';if(m==='pilot'){selected=new Set([pilotShip.id]);if(!locked?.alive||locked.team===pilotShip.team)locked=nearest(pilotShip);toast('直接操縦：'+pilotShip.name)}else{if(pilotShip&&previous==='pilot')focus=mul(pilotShip.p,.4);toast('艦隊指揮モード')}updateUI()}
+function setMode(m){const previous=mode;flightView=null;clearFlightInput();if(m==='pilot'&&!pilotShip?.alive){pilotShip=ships.find(s=>s.alive&&!s.team&&!s.wing);if(!pilotShip){toast('操縦可能な艦がありません');return}}mode=m;keys.clear();$('tactical').classList.toggle('active',m==='tactical');$('pilot').classList.toggle('active',m==='pilot');$('tacticalControls').style.display=m==='tactical'?'flex':'none';$('pilotControls').style.display=m==='pilot'?'flex':'none';$('pilotpad').classList.toggle('visible',m==='pilot');$('firepad').classList.toggle('visible',m==='pilot');stage.classList.toggle('piloting',m==='pilot');$('hint').textContent=m==='pilot'?'W/S 前後・A/D 旋回・Q/E 上下・Space 射撃・Tab 目標切替':'味方艦を選択 → 敵艦を攻撃 / 空間へ移動 / ドラッグで視点回転';if(m==='pilot'){selected=new Set([pilotShip.id]);if(!locked?.alive||locked.team===pilotShip.team)locked=nearest(pilotShip);toast('直接操縦：'+pilotShip.name)}else{if(pilotShip&&previous==='pilot')focus=mul(pilotShip.p,.4);toast('艦隊指揮モード')}updateUI()}
 function nearest(s,capOnly=false){let best=null,d=Infinity;for(const t of ships)if(t.alive&&t.team!==s.team&&(!capOnly||!t.wing)){let v=dist(s.p,t.p);if(v<d){d=v;best=t}}return best}
 function picked(){return ships.filter(s=>s.alive&&!s.team&&selected.has(s.id))}
 function select(s,additive=false){if(!additive)selected.clear();if(additive&&selected.has(s.id))selected.delete(s.id);else selected.add(s.id);updateUI()}
 function orderAttack(t){let a=picked();for(const s of a){s.target=t;s.order='attack'}if(a.length){log(`${a.length}隻に ${t.name} 攻撃命令`);toast('集中攻撃：'+t.name)}}
 function orderMove(p){let a=picked();if(!a.length)return;let kind=$('formation').value,heading=a[0].yaw,forward=V(Math.sin(heading),0,Math.cos(heading)),right=V(Math.cos(heading),0,-Math.sin(heading));a.sort((x,y)=>y.size-x.size);let width=Math.min(7,Math.ceil(Math.sqrt(a.length))),spacing=175;p[0]=clamp(p[0],-FIELD+250,FIELD-250);p[2]=clamp(p[2],-FIELD+250,FIELD-250);a.forEach((s,i)=>{let x=0,z=0;if(kind==='line'){x=(i%width-(Math.min(width,a.length)-1)/2)*spacing;z=-Math.floor(i/width)*spacing}else if(kind==='column'){x=(Math.floor(i/7)-(Math.ceil(a.length/7)-1)/2)*spacing;z=-(i%7)*spacing}else if(kind==='screen'){let t=(i-1)/Math.max(1,a.length-1)*Math.PI*2,rad=spacing*Math.max(1,(a.length-1)/6);if(i){x=Math.sin(t)*rad;z=Math.cos(t)*rad}}else if(i){let rank=Math.ceil(i/2);x=(i%2?1:-1)*((rank-1)%5+1)*spacing*.85;z=-((rank-1)%5+1)*spacing*.65-Math.floor((rank-1)/5)*spacing*2}let dest=add(add(p,mul(right,x)),mul(forward,z));s.dest=V(clamp(dest[0],-FIELD,FIELD),dest[1],clamp(dest[2],-FIELD,FIELD));s.target=null;s.order='move'});rings.push({p:[...p],life:1.5});toast('陣形移動：'+a.length+'隻')}
 function reinforce(team,emergency=false){if(!started||paused||finished||!reserves[team]||(!emergency&&elapsed<reinforceReady[team]))return false;let n=Math.min(3,reserves[team]);for(let i=0;i<n;i++){let type=team?'cruiser':i===1?'carrier':'wedge';let s=spawn(team,type,V((i-(n-1)/2)*205,35,(team?1:-1)*1850),`${TYPES[type].name} 増援-${serial+1}`);rings.push({p:[...s.p],life:1.5});}reserves[team]-=n;reinforceReady[team]=elapsed+25;log(`${team?'敵':'味方'}増援 ${n}隻 到着`);if(!team)toast(`増援 ${n}隻 到着`);updateUI();return true}
-function launch(s){if(!started||finished||!s?.alive||s.launched>=s.capacity)return false;let i=++s.launched,forward=V(Math.sin(s.yaw),0,Math.cos(s.yaw)),right=V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),offset=add(add(mul(right,(i%2?1:-1)*s.size*(.39+.12*Math.floor((i-1)/2))),mul(forward,s.size*.23)),V(0,-s.size*.06,0)),f=spawn(s.team,s.team?'efighter':'fighter',add(s.p,offset),`${s.team?'反乱':'TIE型'} 小隊 ${s.id}-${i}`);f.yaw=s.yaw;f.target=s.target?.alive?s.target:nearest(f);log(s.name+'：戦闘機小隊発進');if(!s.team)audioEffect('launch',.22);return true}
+function launch(s){if(!started||finished||!s?.alive||s.launched>=s.capacity)return false;let i=++s.launched,forward=V(Math.sin(s.yaw),0,Math.cos(s.yaw)),right=V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),offset=add(add(mul(right,(i%2?1:-1)*s.size*(.39+.12*Math.floor((i-1)/2))),mul(forward,s.size*.23)),V(0,-s.size*.06,0)),f=spawn(s.team,s.team?'efighter':'fighter',add(s.p,offset),`${s.team?'ヴァンガード':'スカイラーク'} 小隊 ${s.id}-${i}`);f.yaw=s.yaw;f.target=s.target?.alive?s.target:nearest(f);log(s.name+'：戦闘機小隊発進');if(!s.team)audioEffect('launch',.22);return true}
 function remainingWings(){return ships.reduce((n,s)=>n+(s.alive&&!s.team&&!s.wing?Math.max(0,s.capacity-s.launched):0),0)}
 function launchAll(){if(!started||paused||finished||galaxyOpen||saveModal)return;let n=0,carriers=0;for(const s of ships.filter(s=>s.alive&&!s.team&&!s.wing&&s.launched<s.capacity)){let count=0;while(s.launched<s.capacity){if(!launch(s))break;count++;n++}if(count)carriers++}toast(n?`全機発進：${carriers}艦から${n}個小隊`:'発進可能な小隊がありません');updateUI()}
 function launchSelected(){let a=mode==='pilot'?[pilotShip]:picked();let n=0;for(const s of a)if(launch(s))n++;toast(n?`${n}個小隊を発進`:'発進可能な小隊がありません');updateUI()}
-function fire(s,t){if(!started||paused||!s?.alive||!t?.alive||s.team===t.team||s.cool>0)return;const d=dist(s.p,t.p);if(s===pilotShip&&fighterPilot()? !fighterCanFire(s,t):d>s.range)return;if(s===pilotShip){bridgeShot={id:s.id,at:performance.now()};audioEffect('shot',.7)}else if(pilotShip?.alive&&dist(pilotShip.p,s.p)<240)audioEffect('shot',.17);if(t===pilotShip)bridgeImpact={id:t.id,at:performance.now(),direction:bridgeBearing(t,s)};s.cool=s.rate;let f=V(Math.sin(s.yaw),0,Math.cos(s.yaw));const col=s.team?'#ff6253':'#77ff9a';for(let i=0;i<(s.wing?1:2);i++){let a=add(add(s.p,mul(f,s.size*.25)),V((i-.5)*s.size*.16,s.size*.04,0)),b=add(t.p,V(rand(-t.size*.18,t.size*.18),rand(-t.size*.06,t.size*.12),rand(-t.size*.23,t.size*.23)));beams.push({a,b,col,life:.38,max:.38})}let dmg=s.damage*partMultiplier(s,'weapons')*rand(.8,1.2)*.72*((t===pilotShip&&fighterPilot()&&(t.evadeTime||0)>0)?.28:1);const hit=resolveHit(s,t,dmg,s===pilotShip&&mode==='pilot'?partAim:null),used=hit.used;if(hit.destroyed){log(t.name+'：'+PART_NAMES[hit.part]+' 破壊');audioEffect('alert',.6)}t.flash=.18;t.hitTime=0;if(used>0)rings.push({p:[...t.p],life:.32,shield:true,size:t.size});if(!used||t.shield<=0){for(let i=0;i<4;i++)particles.push({p:add(t.p,V(rand(-t.size*.18,t.size*.18),rand(-t.size*.1,t.size*.1),rand(-t.size*.2,t.size*.2))),v:V(rand(-22,22),rand(-22,22),rand(-22,22)),life:rand(.15,.5),max:.5,size:rand(1,3)})}if(t.hp<=0)kill(t)}
-function kill(s){if(!s.alive)return;audioEffect('explosion',pilotShip?.alive&&dist(s.p,pilotShip.p)<350?.9:.24);s.alive=false;s.hp=0;selected.delete(s.id);log(`${s.team?'敵':'味方'} ${s.name} 撃沈`);for(let i=0;i<(s.wing?18:65);i++)particles.push({p:[...s.p],v:V(rand(-65,65),rand(-65,65),rand(-65,65)),life:rand(.5,2.5),max:2.5,size:rand(2,12)});rings.push({p:[...s.p],life:1.2,boom:true,size:s.size});if(s===pilotShip&&mode==='pilot'){pilotShip=ships.find(t=>t.id===previousCapital&&t.alive&&!t.team&&!t.wing)||ships.find(t=>t.alive&&!t.team&&!t.wing);if(pilotShip)setMode('pilot');else setMode('tactical')}if(locked===s)locked=null}
+function fire(s,t){if(!started||paused||!s?.alive||!t?.alive||s.team===t.team||s.cool>0)return;const d=dist(s.p,t.p);if(s.wing?!fighterCanFire(s,t):d>s.range)return;if(t===brBaseHull&&(t.parts?.shield??100)<=0)return;if(s===pilotShip){bridgeShot={id:s.id,at:performance.now()};audioEffect('shot',.7)}else if(pilotShip?.alive&&dist(pilotShip.p,s.p)<240)audioEffect('shot',.17);if(t===pilotShip)bridgeImpact={id:t.id,at:performance.now(),direction:bridgeBearing(t,s)};s.cool=s.rate;const axis=s.wing?fighterBasis(s):{f:V(Math.sin(s.yaw),0,Math.cos(s.yaw)),r:V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),u:V(0,1,0)};
+ const col=s.team?'#ff765d':'#79ffab',duration=s.wing?.24:.40;
+ for(let i=0;i<2;i++){const root=add(add(s.p,mul(axis.f,s.size*(s.wing?.34:.26))),mul(axis.u,s.size*.055));
+ const a=add(root,mul(axis.r,(i?1:-1)*s.size*(s.wing?.19:.13)));
+ const b=add(t.p,V(rand(-t.size*.18,t.size*.18),rand(-t.size*.06,t.size*.12),rand(-t.size*.23,t.size*.23)));
+ beams.push({a,b,col,life:duration,max:duration,heavy:!s.wing});}let dmg=s.damage*partMultiplier(s,'weapons')*rand(.8,1.2)*.72*((t===pilotShip&&fighterPilot()&&(t.evadeTime||0)>0)?.28:1);const hit=resolveHit(s,t,dmg,s===pilotShip&&mode==='pilot'?partAim:null),used=hit.used;if(hit.destroyed){log(t.name+'：'+PART_NAMES[hit.part]+' 破壊');audioEffect('alert',.6);if(t===brBaseHull)toast('格納庫シールド停止：着艦可能')}t.flash=.18;t.hitTime=0;if(used>0)rings.push({p:[...t.p],life:.32,shield:true,size:t.size});if(!used||t.shield<=0){for(let i=0;i<4;i++)particles.push({p:add(t.p,V(rand(-t.size*.18,t.size*.18),rand(-t.size*.1,t.size*.1),rand(-t.size*.2,t.size*.2))),v:V(rand(-22,22),rand(-22,22),rand(-22,22)),life:rand(.15,.5),max:.5,size:rand(1,3)})}if(t.hp<=0)kill(t)}
+function kill(s){if(!s.alive)return;audioEffect('explosion',pilotShip?.alive&&dist(s.p,pilotShip.p)<350?.9:.24);s.alive=false;s.hp=0;selected.delete(s.id);log(`${s.team?'敵':'味方'} ${s.name} 撃沈`);for(let i=0;i<(s.wing?18:65);i++)particles.push({p:[...s.p],v:V(rand(-65,65),rand(-65,65),rand(-65,65)),life:rand(.5,2.5),max:2.5,size:rand(2,12)});rings.push({p:[...s.p],life:1.38,boom:true,size:s.size});addExplosionFlash(s);if(s===pilotShip&&mode==='pilot'){pilotShip=ships.find(t=>t.id===previousCapital&&t.alive&&!t.team&&!t.wing)||ships.find(t=>t.alive&&!t.team&&!t.wing);if(pilotShip)setMode('pilot');else setMode('tactical')}if(locked===s)locked=null}
 function steer(s,p,dt,stop=8){let d=sub(p,s.p),l=len(d);if(l<=stop)return true;let y=Math.atan2(d[0],d[2]);s.yaw+=clamp(angle(s.yaw,y),-1.3*dt,1.3*dt);let step=Math.min(s.speed*dt,l-stop);s.p=add(s.p,mul(norm(d),step));return false}
-function ai(s,dt){if(!s.alive)return;s.cool-=dt;s.flash=Math.max(0,s.flash-dt);s.hitTime+=dt;s.speed=TYPES[s.type].speed*partMultiplier(s,'engine');if(s.hitTime>8&&(s.wing||(s.parts?.shield??100)>0))s.shield=Math.min(s.maxShield,s.shield+dt*s.maxShield*.013*partMultiplier(s,'shield'));if(s.type==='station'){s.target=nearest(s);if(s.target)fire(s,s.target);if(s.launched<s.capacity&&elapsed>10+s.launched*18)launch(s);return}if(mode==='pilot'&&s===pilotShip){if(s.wing){fighterStep(s,dt,keys,FIELD);if(!locked?.alive||locked.team===s.team)locked=fighterTarget(s,ships);if((manualAuto||keys.has(' '))&&locked)fire(s,locked);return}let turn=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);s.yaw+=turn*dt*.8;let thrust=(keys.has('w')||keys.has('arrowup')?1:0)-(keys.has('s')||keys.has('arrowdown')?.65:0);s.p=add(s.p,mul(V(Math.sin(s.yaw),0,Math.cos(s.yaw)),thrust*s.speed*dt*1.8));s.p[1]+=((keys.has('q')?1:0)-(keys.has('e')?1:0))*s.speed*dt;for(let i=0;i<3;i++)s.p[i]=clamp(s.p[i],i===1?-180:-FIELD,i===1?180:FIELD);if(!locked?.alive||locked.team===s.team)locked=nearest(s);if((manualAuto||keys.has(' '))&&locked)fire(s,locked);return}
-if(!s.target?.alive)s.target=nearest(s,!s.wing);let t=s.target;if(s.order==='move'&&s.dest){if(steer(s,s.dest,dt)){s.order='hold';s.dest=null}}else if(s.order!=='hold'&&t){let d=dist(s.p,t.p);if(d>s.range*(s.wing?.7:.91)){if(s.wing)steer(s,t.p,dt,s.range*.65);else{let away=norm(V(s.p[0]-t.p[0],0,s.p[2]-t.p[2])),side=((s.id%5)-2)*s.range*.10,anchor=add(add(t.p,mul(away,s.range*.73)),V(-away[2]*side,((s.id%3)-1)*s.range*.07,away[0]*side));steer(s,anchor,dt,12)}}else{s.yaw+=clamp(angle(s.yaw,Math.atan2(t.p[0]-s.p[0],t.p[2]-s.p[2])),-1.4*dt,1.4*dt);if(s.wing){let off=V(Math.cos(elapsed*1.5+s.id)*50,Math.sin(elapsed+s.id)*22,Math.sin(elapsed*1.5+s.id)*50);steer(s,add(t.p,off),dt,12)}}}if(t)fire(s,t);if(s.team&&s.capacity&&s.launched<s.capacity&&elapsed>8+s.id*.4+s.launched*16)launch(s);
+function ai(s,dt){if(!s.alive)return;s.cool-=dt;s.flash=Math.max(0,s.flash-dt);s.hitTime+=dt;s.speed=TYPES[s.type].speed*partMultiplier(s,'engine');if(s.hitTime>8&&(s.wing||(s.parts?.shield??100)>0))s.shield=Math.min(s.maxShield,s.shield+dt*s.maxShield*.013*partMultiplier(s,'shield'));if(s.type==='station'){s.target=nearest(s,s===brBaseHull);if(s.target)fire(s,s.target);if(s.launched<s.capacity&&elapsed>10+s.launched*18)launch(s);return}if(mode==='pilot'&&s===pilotShip){if(s.wing){fighterStep(s,dt,keys,FIELD);if(!locked?.alive||locked.team===s.team)locked=fighterTarget(s,ships);if((manualAuto||keys.has(' '))&&locked)fire(s,locked);return}let turn=(keys.has('d')||keys.has('arrowright')?1:0)-(keys.has('a')||keys.has('arrowleft')?1:0);s.yaw+=turn*dt*.8;let thrust=(keys.has('w')||keys.has('arrowup')?1:0)-(keys.has('s')||keys.has('arrowdown')?.65:0);s.p=add(s.p,mul(V(Math.sin(s.yaw),0,Math.cos(s.yaw)),thrust*s.speed*dt*1.8));s.p[1]+=((keys.has('q')?1:0)-(keys.has('e')?1:0))*s.speed*dt;for(let i=0;i<3;i++)s.p[i]=clamp(s.p[i],i===1?-180:-FIELD,i===1?180:FIELD);if(!locked?.alive||locked.team===s.team)locked=nearest(s);if((manualAuto||keys.has(' '))&&locked)fire(s,locked);return}
+if(s.wing){flyNPC(s,dt);return}
+ if(!s.target?.alive)s.target=nearest(s,true);
+ const t=s.target;
+ if(s.order==='move'&&s.dest){if(steer(s,s.dest,dt)){s.order='hold';s.dest=null}}
+ else if(s.order!=='hold'&&t){const d=dist(s.p,t.p);
+  if(d>s.range*.91){
+   const away=norm(V(s.p[0]-t.p[0],0,s.p[2]-t.p[2])),side=((s.id%5)-2)*s.range*.10;
+   const anchor=add(add(t.p,mul(away,s.range*.73)),V(-away[2]*side,((s.id%3)-1)*s.range*.07,away[0]*side));
+   steer(s,anchor,dt,12);
+  }else{s.yaw+=clamp(angle(s.yaw,Math.atan2(t.p[0]-s.p[0],t.p[2]-s.p[2])),-1.4*dt,1.4*dt)}
+ }
+ if(t)fire(s,t);
+ if(s.team&&s.capacity&&s.launched<s.capacity&&elapsed>8+s.id*.4+s.launched*16)launch(s);
 }
-function update(dt){elapsed+=dt;if(reserves[1]&&elapsed>=reinforceReady[1]&&elapsed>=35)reinforce(1);for(const t of [0,1])if(reserves[t]&&!ships.some(s=>s.alive&&s.team===t&&!s.wing))reinforce(t,true);for(const s of [...ships])ai(s,dt);for(const s of ships)if(s.alive&&!s.wing){for(const t of ships)if(t.alive&&!t.wing&&t.id>s.id){let d=sub(s.p,t.p),l=len(d),min=(s.size+t.size)*.67+32;if(l<min&&l>.01){let off=mul(norm(d),Math.min(45,(min-l)*1.3)*dt);if(s.type!=='station')s.p=add(s.p,off);if(t.type!=='station')t.p=sub(t.p,off)}}}for(const b of beams)b.life-=dt;beams=beams.filter(b=>b.life>0);for(const p of particles){p.life-=dt;p.p=add(p.p,mul(p.v,dt))}particles=particles.filter(p=>p.life>0).slice(-650);for(const r of rings)r.life-=dt;rings=rings.filter(r=>r.life>0);let a=ships.some(s=>s.alive&&!s.team&&!s.wing),b=ships.some(s=>s.alive&&s.team&&!s.wing);const base=stationTarget(),outcome=battleOutcome(a,b,reserves[0],reserves[1],base);if(outcome!=='ongoing'){finished=true;paused=true;let win=outcome==='win';log(win?'作戦成功：敵主力艦隊撃破':'作戦終了：味方主力艦喪失');$('overlay').innerHTML=`<div class="dialog"><h1>${win?'MISSION COMPLETE':'MISSION FAILED'}</h1><p>${win?(base?'宇宙要塞の攻略に成功しました。':'敵主力艦隊を撃破しました。'):'味方主力艦隊が壊滅しました。'}</p><p>戦闘時間 ${clock(elapsed)}</p><button id="again">再戦する</button></div>`;$('overlay').classList.remove('hidden');$('again').onclick=base?setupAssault:reset;if(campaignBattle){settleCampaign(win);$('again').textContent='銀河マップへ戻る';$('again').onclick=openGalaxy}}}
-function drawShip(s,p=s.p,scale=s.size){let apparent=(project(p)?.k||0)*scale;let count=visibleCapitalCount;let close=apparent>Math.max(quality().lod*(fallback?1.7:.85),fallback?(s===pilotShip||selected.has(s.id)?42:85):16);let m=s.wing?(apparent>(fallback?38:18)?models[s.type]:mids[s.type]):close&&(!fallback||count<=18||s===pilotShip)?models[s.type]:mids[s.type];if(fallback){let a=m.verts,c=Math.cos(s.yaw),d=Math.sin(s.yaw);const pitch=s.wing&&s===pilotShip&&mode==='pilot'?(s.pitch||0):0,aP=Math.cos(pitch),bP=Math.sin(pitch);const rot=(x,y,z)=>{const yy=y*aP+z*bP,zz=z*aP-y*bP;return [x*c+zz*d,yy,-x*d+zz*c]};for(let i=0;i<a.length;i+=27){let n=rot(a[i+3],a[i+4],a[i+5]),v=add(p,mul(rot(a[i],a[i+1],a[i+2]),scale));if(dot(n,sub(cam.eye,v))<=0)continue;let world=[v];for(let j=9;j<=18;j+=9)world.push(add(p,mul(rot(a[i+j],a[i+j+1],a[i+j+2]),scale)));let pts=clipPolyNear(world,cam.eye,cam.f).map(project);if(pts.length<3||pts.some(q=>!q))continue;let light=.35+.85*Math.max(0,dot(n,[-.44,.83,-.37]))+.25*Math.max(0,dot(n,[.7,.35,.6]));let col=[0,1,2].map(k=>Math.round(clamp(a[i+6+k]*light+s.flash*(k===0?1.5:.3),0,1)*255));polygons.push({pts,z:pts.reduce((z,q)=>z+q.z,0)/3,col:'rgb('+col.join(',')+')'})}return}gl.bindBuffer(gl.ARRAY_BUFFER,m.b);attrs.forEach((a,i)=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,36,i*12)});gl.uniformMatrix4fv(uni.uModel,false,modelMatrix(p,s.yaw,scale,s.wing&&s===pilotShip&&mode==='pilot'?(s.pitch||0):0));gl.uniform1f(uni.uFlash,s.flash/.18);gl.drawArrays(gl.TRIANGLES,0,m.n)}
+function update(dt){elapsed+=dt;if(reserves[1]&&elapsed>=reinforceReady[1]&&elapsed>=35)reinforce(1);for(const t of [0,1])if(reserves[t]&&!ships.some(s=>s.alive&&s.team===t&&!s.wing))reinforce(t,true);for(const s of [...ships])ai(s,dt);separateCapitals(dt);sampleFlightTrails();updateExplosionFlash(dt);for(const b of beams)b.life-=dt;beams=beams.filter(b=>b.life>0);for(const p of particles){p.life-=dt;p.p=add(p.p,mul(p.v,dt))}particles=particles.filter(p=>p.life>0).slice(-650);for(const r of rings)r.life-=dt;rings=rings.filter(r=>r.life>0);let a=ships.some(s=>s.alive&&!s.team&&!s.wing),b=ships.some(s=>s.alive&&s.team&&!s.wing);const base=stationTarget(),outcome=battleOutcome(a,b,reserves[0],reserves[1],base);if(outcome!=='ongoing'){finished=true;paused=true;let win=outcome==='win';log(win?'作戦成功：敵主力艦隊撃破':'作戦終了：味方主力艦喪失');$('overlay').innerHTML=`<div class="dialog"><h1>${win?'MISSION COMPLETE':'MISSION FAILED'}</h1><p>${win?(base?'宇宙要塞の攻略に成功しました。':'敵主力艦隊を撃破しました。'):'味方主力艦隊が壊滅しました。'}</p><p>戦闘時間 ${clock(elapsed)}</p><button id="again">再戦する</button></div>`;$('overlay').classList.remove('hidden');$('again').onclick=brFlying?brLaunch:base?setupAssault:reset;if(campaignBattle){settleCampaign(win);$('again').textContent='銀河マップへ戻る';$('again').onclick=openGalaxy}}}
+function drawShip(s,p=s.p,scale=s.size){let apparent=(project(p)?.k||0)*scale;let count=visibleCapitalCount;let close=apparent>Math.max(quality().lod*(fallback?1.7:.85),fallback?(s===pilotShip||selected.has(s.id)?42:85):16);let m=s.wing?(apparent>(fallback?38:18)?models[s.type]:mids[s.type]):close&&(!fallback||count<=18||s===pilotShip)?models[s.type]:mids[s.type];if(fallback){let a=m.verts;
+ const basis=s.wing?fighterBasis(s):{f:V(Math.sin(s.yaw),0,Math.cos(s.yaw)),r:V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),u:V(0,1,0)};
+ const rot=(x,y,z)=>[x*basis.r[0]+y*basis.u[0]+z*basis.f[0],x*basis.r[1]+y*basis.u[1]+z*basis.f[1],x*basis.r[2]+y*basis.u[2]+z*basis.f[2]];for(let i=0;i<a.length;i+=27){let n=rot(a[i+3],a[i+4],a[i+5]),v=add(p,mul(rot(a[i],a[i+1],a[i+2]),scale));if(dot(n,sub(cam.eye,v))<=0)continue;let world=[v];for(let j=9;j<=18;j+=9)world.push(add(p,mul(rot(a[i+j],a[i+j+1],a[i+j+2]),scale)));let pts=clipPolyNear(world,cam.eye,cam.f).map(project);if(pts.length<3||pts.some(q=>!q))continue;let light=.35+.85*Math.max(0,dot(n,[-.44,.83,-.37]))+.25*Math.max(0,dot(n,[.7,.35,.6]));let col=[0,1,2].map(k=>Math.round(clamp(a[i+6+k]*light+s.flash*(k===0?1.5:.3),0,1)*255));polygons.push({pts,z:pts.reduce((z,q)=>z+q.z,0)/pts.length,col:'rgb('+col.join(',')+')'})}return}gl.bindBuffer(gl.ARRAY_BUFFER,m.b);attrs.forEach((a,i)=>{gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,3,gl.FLOAT,false,36,i*12)});gl.uniformMatrix4fv(uni.uModel,false,modelMatrix(p,s.yaw,scale,s.wing?(s.pitch||0):0,s.wing?flightState(s).bank:0));gl.uniform1f(uni.uFlash,s.flash/.18);gl.drawArrays(gl.TRIANGLES,0,m.n)}
 function line(a,b,c,width=1){ctx.strokeStyle=c;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}
 
 function drawSubsystemMarkers(){const t=mode==='pilot'&&locked?.alive&&!locked.wing?locked:stationTarget();if(!t?.alive||cinematic&&mode==='tactical')return;const q=project(t.p);if(!q||q.x<0||q.x>W||q.y<0||q.y>H)return;const part=t.type==='station'&&assaultPhase(t)==='shield'?'shield':mode==='pilot'?partAim:null;if(!part)return;const yaw=t.yaw,f=V(Math.sin(yaw),0,Math.cos(yaw)),p=part==='engine'?add(t.p,mul(f,-t.size*.48)):part==='weapons'?add(t.p,V(0,t.size*.13,0)):add(t.p,V(0,t.size*.26,0)),z=project(p);if(!z)return;const hp=Math.round(t.parts?.[part]??100),color=hp>0?'#ffd57b':'#e97f79';ctx.save();ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(z.x,z.y-8);ctx.lineTo(z.x+8,z.y);ctx.lineTo(z.x,z.y+8);ctx.lineTo(z.x-8,z.y);ctx.closePath();ctx.stroke();ctx.font='10px system-ui';ctx.textAlign='center';ctx.fillText(PART_NAMES[part]+' '+(hp?hp+'%':'破壊'),z.x,z.y+21);ctx.restore()}
@@ -280,21 +384,21 @@ function drawCockpitDepth(){if(!bridgeActive())return;const f=fighterPilot(),w=W
  ctx.save();for(const p of panels){const q=p.map(P),g=ctx.createLinearGradient(q[2][0],q[2][1],q[0][0],q[0][1]);g.addColorStop(0,'#314653');g.addColorStop(.15,'#172a37');g.addColorStop(1,'#070d14');ctx.fillStyle=g;ctx.strokeStyle='#617d8e';ctx.lineWidth=1.2;ctx.beginPath();q.forEach((v,i)=>i?ctx.lineTo(...v):ctx.moveTo(...v));ctx.closePath();ctx.fill();ctx.stroke();for(let i=0;i<5;i++){const a=lerp(q[0][0],q[1][0],(i+1)/7),b=lerp(q[0][1],q[1][1],(i+1)/7);ctx.fillStyle=i===4?'#e5b36a':'#74b6c8';ctx.fillRect(a,b-5,3,2)}}ctx.restore()
 }
 
-let visibleCapitalCount=0;function render(){camera();renderStars();visibleCapitalCount=ships.reduce((n,s)=>n+(s.alive&&!s.wing?1:0),0);polygons=[];if(fallback&&soft)soft.clearRect(0,0,W,H);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);for(const s of ships)if(s.alive){if(s===pilotShip&&fighterPilot()&&bridgeActive())continue;let q=project(s.p);if(!q||q.x<-s.size*q.k||q.x>W+s.size*q.k||q.y<-s.size*q.k||q.y>H+s.size*q.k)continue;drawShip(s);if(s.wing&&!(s===pilotShip&&fighterPilot())&&qualityName()!=='low'&&(!fallback||ships.length<45)){drawShip(s,add(s.p,V(-12,3,-9)),s.size*.8);drawShip(s,add(s.p,V(12,-3,-9)),s.size*.8)}}if(fallback&&soft){polygons.sort((a,b)=>b.z-a.z);for(const q of polygons){soft.fillStyle=q.col;soft.strokeStyle=q.col;soft.lineWidth=.35;soft.beginPath();soft.moveTo(q.pts[0].x,q.pts[0].y);for(let i=1;i<q.pts.length;i++)soft.lineTo(q.pts[i].x,q.pts[i].y);soft.closePath();soft.fill();soft.stroke()}}ctx.clearRect(0,0,W,H);if(mode==='tactical'&&!cinematic){ctx.save();ctx.globalAlpha=.10;for(let i=-1800;i<=1800;i+=300){let a=project(V(i,-40,-1800)),b=project(V(i,-40,1800));if(a&&b)line(a,b,'#52718e',.65);a=project(V(-1800,-40,i));b=project(V(1800,-40,i));if(a&&b)line(a,b,'#52718e',.65)}ctx.restore()}
+let visibleCapitalCount=0;function render(){camera();renderStars();visibleCapitalCount=ships.reduce((n,s)=>n+(s.alive&&!s.wing?1:0),0);polygons=[];if(fallback&&soft)soft.clearRect(0,0,W,H);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);for(const s of ships)if(s.alive){if(s===pilotShip&&fighterPilot()&&bridgeActive())continue;let q=project(s.p);if(!q||q.x<-s.size*q.k||q.x>W+s.size*q.k||q.y<-s.size*q.k||q.y>H+s.size*q.k)continue;drawShip(s);if(s.wing&&!(s===pilotShip&&fighterPilot())&&qualityName()!=='low'&&(!fallback||ships.length<45)){drawShip(s,add(s.p,V(-12,3,-9)),s.size*.8);drawShip(s,add(s.p,V(12,-3,-9)),s.size*.8)}}if(fallback&&soft){polygons.sort((a,b)=>b.z-a.z);for(const q of polygons){soft.fillStyle=q.col;soft.strokeStyle=q.col;soft.lineWidth=.35;soft.beginPath();soft.moveTo(q.pts[0].x,q.pts[0].y);for(let i=1;i<q.pts.length;i++)soft.lineTo(q.pts[i].x,q.pts[i].y);soft.closePath();soft.fill();soft.stroke()}}ctx.clearRect(0,0,W,H);drawFlightTrails();drawExplosionFlash();if(mode==='tactical'&&!cinematic){ctx.save();ctx.globalAlpha=.10;for(let i=-1800;i<=1800;i+=300){let a=project(V(i,-40,-1800)),b=project(V(i,-40,1800));if(a&&b)line(a,b,'#52718e',.65);a=project(V(-1800,-40,i));b=project(V(1800,-40,i));if(a&&b)line(a,b,'#52718e',.65)}ctx.restore()}
 function glow(x,y,r,c){if(r<.5)return;let g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c+'ee');g.addColorStop(.25,c+'88');g.addColorStop(1,c+'00');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()}
 for(const s of ships)if(s.alive){let f=V(Math.sin(s.yaw),0,Math.cos(s.yaw)),right=V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),rear=add(s.p,mul(f,-s.size*.53));if(s.type!=='station'&&dot(f,sub(cam.eye,s.p))<0){for(const off of s.wing?[0]:s.team?[-.1,.1]:[-.145,0,.145]){let q=project(add(rear,mul(right,off*s.size)));if(q&&q.x>=-35&&q.x<=W+35&&q.y>=-35&&q.y<=H+35){let r=clamp(q.k*s.size*(s.wing?.13:.09),1,34);glow(q.x,q.y,r*(1+.12*Math.sin(elapsed*9+s.id))*partMultiplier(s,'engine'),s.team?'#ff8b4c':'#50baff');let tail=project(add(rear,mul(f,-s.size*(s.wing?.9:.28))));if(tail&&qualityName()!=='low'){ctx.save();ctx.globalAlpha=.24*partMultiplier(s,'engine');line(q,tail,s.team?'#ff9459':'#61c9ff',Math.max(1,r*.42));ctx.restore()}}}}if(s.hp/s.maxHP<.35&&!s.wing){let q=project(add(s.p,V(0,s.size*.05,0)));if(q)glow(q.x,q.y,clamp(q.k*s.size*.15,2,28)*(1+.2*Math.sin(elapsed*14+s.id)),'#ff752c')}}
-for(const b of beams){let t=clamp(1-b.life/b.max,0,1),seg=clipSegmentNear(add(b.a,mul(sub(b.b,b.a),Math.max(0,t-.36))),add(b.a,mul(sub(b.b,b.a),Math.min(1,t+.28))),cam.eye,cam.f);if(!seg)continue;let [a,p]=seg.map(project);if(!a||!p)continue;ctx.save();ctx.globalAlpha=.9;ctx.shadowBlur=qualityName()==='low'?0:bridgeActive()?13:9;ctx.shadowColor=b.col;line(a,p,b.col,bridgeActive()?4.2:3.5);line(a,p,'#fff',1.25);ctx.restore()}
+for(const b of beams){let t=clamp(1-b.life/b.max,0,1),seg=clipSegmentNear(add(b.a,mul(sub(b.b,b.a),Math.max(0,t-.36))),add(b.a,mul(sub(b.b,b.a),Math.min(1,t+.28))),cam.eye,cam.f);if(!seg)continue;let [a,p]=seg.map(project);if(!a||!p)continue;ctx.save();ctx.globalAlpha=.9;ctx.shadowBlur=qualityName()==='low'?0:bridgeActive()?13:9;ctx.shadowColor=b.col;const size=b.heavy?4.6:3.0;line(a,p,b.col,size+(bridgeActive()?.5:0));line(a,p,'#fff',b.heavy?1.55:.98);ctx.restore()}
 for(const p of particles.slice(-quality().particles)){let q=project(p.p);if(!q||q.x<-30||q.x>W+30||q.y<-30||q.y>H+30)continue;let r=clamp(p.size*q.k,1,30);ctx.save();ctx.globalAlpha=clamp(p.life*1.2,0,1);let g=ctx.createRadialGradient(q.x,q.y,0,q.x,q.y,r);g.addColorStop(0,'#fff7c1');g.addColorStop(.25,'#ffb84d');g.addColorStop(1,'#ff541000');ctx.fillStyle=g;ctx.beginPath();ctx.arc(q.x,q.y,r,0,Math.PI*2);ctx.fill();ctx.restore()}
 for(const r of rings){let p=project(r.p);if(!p)continue;ctx.save();ctx.globalAlpha=clamp(r.life,0,1)*.8;ctx.strokeStyle=r.shield?'#78d8ff':r.boom?'#ffae53':'#70eaff';ctx.lineWidth=r.shield?2:1.5;ctx.beginPath();let size=r.shield?r.size*.55:r.boom?r.size*(1.5-r.life):30*(1.6-r.life);ctx.ellipse(p.x,p.y,Math.max(2,size*p.k),Math.max(2,size*p.k*(r.shield?.65:.55)),0,0,Math.PI*2);ctx.stroke();if(r.boom){const rr=clamp(r.size*p.k*(1.6-r.life),3,110);ctx.globalAlpha=Math.min(.65,r.life*.55);glow(p.x,p.y,rr,'#ff8a38');if(r.life>1.02){ctx.globalAlpha=.65;glow(p.x,p.y,rr*.55,'#fff0a5')}}ctx.restore()}
 const labels=[];const sorted=ships.filter(s=>s.alive).map(s=>({s,p:project(s.p)})).filter(a=>a.p).sort((a,b)=>b.p.z-a.p.z);for(const {s,p} of sorted){if(cinematic&&mode==='tactical')continue;if(p.x<-50||p.x>W+50||p.y<-50||p.y>H+50)continue;let sel=selected.has(s.id),lock=mode==='pilot'&&s===locked,c=s.team?'#ff777a':'#73e7ff',r=clamp(s.size*p.k*.43,5,90);if(mode==='pilot'&&s===pilotShip)continue;if(!s.wing&&!sel&&!lock&&s.size*p.k<17){ctx.fillStyle=c;ctx.globalAlpha=.85;ctx.fillRect(p.x-2,p.y-2,4,4);ctx.globalAlpha=1;continue}if(s.wing&&!sel&&!lock){ctx.fillStyle=c;ctx.globalAlpha=.7;ctx.fillRect(p.x-1.5,p.y-1.5,3,3);ctx.globalAlpha=1;continue}ctx.save();ctx.strokeStyle=c;ctx.lineWidth=sel||lock?1.7:1;ctx.globalAlpha=sel||lock?1:.7;const k=Math.min(r*.7,sel||lock?12:6);for(const [dx,dy] of [[-1,-1],[1,-1],[-1,1],[1,1]]){ctx.beginPath();ctx.moveTo(p.x+dx*(r-k),p.y+dy*r);ctx.lineTo(p.x+dx*r,p.y+dy*r);ctx.lineTo(p.x+dx*r,p.y+dy*(r-k));ctx.stroke()}ctx.globalAlpha=.9;let bw=clamp(r*1.4,18,65),yy=p.y-r-8;ctx.fillStyle='#101c29';ctx.fillRect(p.x-bw/2,yy,bw,3);ctx.fillStyle=c;ctx.fillRect(p.x-bw/2,yy,bw*s.hp/s.maxHP,3);ctx.fillStyle='#8cdfff';ctx.fillRect(p.x-bw/2,yy-3,bw*s.shield/s.maxShield,2);if(!s.wing){let label=s.name.split(' ').pop();ctx.font='600 11px system-ui';ctx.textAlign='center';let tw=ctx.measureText(label).width,box=[p.x-tw/2-3,yy-17,tw+6,13];if(sel||lock||!labels.some(a=>box[0]<a[0]+a[2]+3&&box[0]+box[2]+3>a[0]&&box[1]<a[1]+a[3]+3&&box[1]+box[3]+3>a[1])){labels.push(box);ctx.fillStyle='#08131cde';ctx.fillRect(...box);ctx.fillStyle=c;ctx.fillText(label,p.x,yy-7)}}ctx.restore()}
-drawCockpitDepth();drawSubsystemMarkers();drawPilotHUD();if(mode==='pilot'){let x=W/2,y=H/2;ctx.strokeStyle='#b7eaffb0';ctx.lineWidth=1;for(const [a,b] of [[[-19,0],[-7,0]],[[7,0],[19,0]],[[0,-19],[0,-7]],[[0,7],[0,19]]])line({x:x+a[0],y:y+a[1]},{x:x+b[0],y:y+b[1]},'#b7eaff',1);}
+drawCockpitDepth();drawPilotInstrumentation();drawSubsystemMarkers();drawPilotHUD();if(mode==='pilot'){let x=W/2,y=H/2;ctx.strokeStyle='#b7eaffb0';ctx.lineWidth=1;for(const [a,b] of [[[-19,0],[-7,0]],[[7,0],[19,0]],[[0,-19],[0,-7]],[[0,7],[0,19]]])line({x:x+a[0],y:y+a[1]},{x:x+b[0],y:y+b[1]},'#b7eaff',1);}
 }
 function escapeHTML(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function updateUI(){syncPilotView();syncFighterUI();updateBridgeTelemetry();updateObjectiveUI();const wings=remainingWings();for(const id of ['launchAll','pilotLaunchAll']){const el=$(id);el.disabled=!started||paused||finished||galaxyOpen||saveModal||wings===0;el.textContent=`全機発進 (${wings})`;}let prd=$('pilotReadout');prd.hidden=mode!=='pilot'||!pilotShip?.alive;if(!prd.hidden)prd.textContent=`船体 ${Math.round(pilotShip.hp/pilotShip.maxHP*100)}% / シールド ${Math.round(pilotShip.shield/pilotShip.maxShield*100)}%${locked?.alive?' / '+locked.name+' '+Math.round(dist(pilotShip.p,locked.p))+'m'+(bridgeActive()?(' / '+(Math.abs(angle(pilotShip.yaw,Math.atan2(locked.p[0]-pilotShip.p[0],locked.p[2]-pilotShip.p[2])))<.18?'正面':angle(pilotShip.yaw,Math.atan2(locked.p[0]-pilotShip.p[0],locked.p[2]-pilotShip.p[2]))>0?'右':'左')):''):''}`;for(const [id,t] of [['reserveFriendly',0],['reserveEnemy',1]])$(id).textContent=`${t?'敵':'味方'}予備 ${reserves[t]}艦`;let wait=Math.max(0,Math.ceil(reinforceReady[0]-elapsed));for(const id of ['reinforce','pilotReinforce']){$(id).disabled=!started||paused||finished||!reserves[0]||wait>0;$(id).textContent=wait&&reserves[0]?`増援 ${wait}秒`:`増援 ${reserves[0]}艦`;}let a=ships.filter(s=>s.alive&&!s.team),b=ships.filter(s=>s.alive&&s.team);$('friendlyCount').textContent=`味方 ${a.filter(s=>!s.wing).length}艦 / ${a.filter(s=>s.wing).length}小隊`;$('enemyCount').textContent=`敵 ${b.filter(s=>!s.wing).length}艦 / ${b.filter(s=>s.wing).length}小隊`;$('time').textContent=clock(elapsed);let f=$('fleet');const existing=new Map([...f.children].map(e=>[+e.dataset.id,e]));for(const s of ships.filter(s=>!s.team)){let e=existing.get(s.id);if(!e){e=document.createElement('button');e.className='unit';e.dataset.id=s.id;e.onclick=ev=>{if(!s.alive)return;if(mode==='pilot'){boardShip(s)}else select(s,ev.shiftKey||multiSelect)};f.append(e)}existing.delete(s.id);e.classList.toggle('active',selected.has(s.id));e.classList.toggle('dead',!s.alive);e.disabled=!s.alive;let markup=`<b>${escapeHTML(s.name)}</b><small>${s.alive?(s.order==='attack'?'攻撃':s.order==='move'?'移動':s.order==='hold'?'待機':'自律戦闘'):'撃沈'} · ${Math.round(s.hp/s.maxHP*100)}%</small><div class="bar"><i style="width:${Math.max(0,Math.round(s.shield/s.maxShield*100))}%"></i></div><div class="bar hp"><i style="width:${Math.max(0,Math.round(s.hp/s.maxHP*100))}%"></i></div>`;if(e._markup!==markup){e._markup=markup;e.innerHTML=markup}}for(const e of existing.values())e.remove();let sel=picked(),s=sel[0];$('detail').innerHTML=s?`<b>${sel.length>1?sel.length+'隻選択':escapeHTML(s.name)}</b><div class="statrow"><span>船体</span><span>${Math.round(s.hp)} / ${s.maxHP}</span></div><div class="statrow"><span>シールド</span><span>${Math.round(s.shield)} / ${s.maxShield}</span></div><div class="statrow"><span>発進残数</span><span>${s.capacity-s.launched}</span></div><div class="statrow"><span>目標</span><span>${s.target?.alive?escapeHTML(s.target.name.split(' ').pop()):'なし'}</span></div>`:'艦を選択してください';$('status').textContent=finished?'戦闘終了':paused?'一時停止中':`${mode==='pilot'?'直接操縦':'艦隊指揮'} | ${sel.length}隻選択 | ${started?'交戦中':'待機中'}`;mc.clearRect(0,0,196,116);mc.strokeStyle='#19354b';for(let x=0;x<196;x+=28){mc.beginPath();mc.moveTo(x,0);mc.lineTo(x,116);mc.stroke()}for(let y=0;y<116;y+=19){mc.beginPath();mc.moveTo(0,y);mc.lineTo(196,y);mc.stroke()}for(const s of ships)if(s.alive){mc.fillStyle=s.team?'#ff777a':'#73e7ff';mc.beginPath();mc.arc(98+s.p[0]*.039,58-s.p[2]*.022,s.wing?1.6:3.1,0,Math.PI*2);mc.fill();if(selected.has(s.id)){mc.strokeStyle='#fff';mc.strokeRect(93+s.p[0]*.039,53-s.p[2]*.022,10,10)}}}
 function all(){selected=new Set(ships.filter(s=>s.alive&&!s.team&&!s.wing).map(s=>s.id));updateUI();toast('全主力艦選択')}
 function cycleLock(){if(!pilotShip)return;let a=ships.filter(s=>s.alive&&s.team).sort((a,b)=>fighterPilot()?aimScore(pilotShip,b)-aimScore(pilotShip,a):dist(a.p,pilotShip.p)-dist(b.p,pilotShip.p));locked=a[(a.indexOf(locked)+1)%a.length]||null;if(locked)toast('目標：'+locked.name)}
 $('reinforce').onclick=$('pilotReinforce').onclick=()=>reinforce(0);$('cinema').onclick=()=>{cinematic=!cinematic;$('cinema').classList.toggle('active',cinematic);toast(cinematic?'映画視点：戦術表示 OFF':'戦術表示 ON')};$('tactical').onclick=()=>setMode('tactical');$('pilot').onclick=()=>setMode('pilot');$('pause').onclick=()=>{if(!started||finished)return;paused=!paused;$('pause').textContent=paused?'再開':'一時停止';updateUI()};$('reset').onclick=reset;$('all').onclick=$('allMobile').onclick=all;$('hold').onclick=()=>{for(const s of picked()){s.order='hold';s.dest=null}toast('現在位置を保持')};$('attack').onclick=()=>{for(const s of picked()){s.order='auto';s.target=nearest(s,true)}toast('選択艦：自律攻撃開始')};$('launch').onclick=$('pilotLaunch').onclick=launchSelected;$('launchAll').onclick=$('pilotLaunchAll').onclick=launchAll;$('form').onclick=()=>{let a=picked();if(!a.length)return;let p=a.reduce((v,s)=>add(v,s.p),V()).map(x=>x/a.length);orderMove(p)};$('zin').onclick=()=>radius=clamp(radius*.83,150,4200);$('zout').onclick=()=>radius=clamp(radius*1.2,150,4200);$('center').onclick=()=>{orbit=overviewOrbit();elev=.68;radius=overviewRadius(scenario);focus=V(0,0,30)};$('focusShip').onclick=()=>{let a=picked();if(!a.length){toast('艦船を選択してください');return}focus=a.reduce((v,s)=>add(v,s.p),V()).map(x=>x/a.length);radius=a.length===1?Math.max(175,a[0].size*2.55):Math.max(400,...a.map(s=>dist(s.p,focus)*2.5));toast('選択艦に視点を移動')};$('fighterEnter').onclick=$('pilotFighter').onclick=boardFighter;$('returnCapital').onclick=returnCapitalShip;$('pilotView').onclick=togglePilotView;$('lock').onclick=cycleLock;$('pilotAuto').onclick=()=>{manualAuto=!manualAuto;$('pilotAuto').textContent='自動射撃 '+(manualAuto?'ON':'OFF')};
 let ptr=null;const touchPoints=new Map();let pinchDistance=0,pinchBlocked=false;function touchSpan(){let a=[...touchPoints.values()];return a.length>=2?Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y):0}fx.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;touchPoints.set(e.pointerId,{x:e.clientX,y:e.clientY});if(touchPoints.size>=2){pinchBlocked=true;ptr=null;pinchDistance=touchSpan();fx.setPointerCapture(e.pointerId);e.stopImmediatePropagation()}},true);fx.addEventListener('pointermove',e=>{if(!touchPoints.has(e.pointerId))return;touchPoints.set(e.pointerId,{x:e.clientX,y:e.clientY});if(pinchBlocked){let n=touchSpan();if(mode==='tactical'&&n>0&&pinchDistance>0)radius=clamp(radius*pinchDistance/n,150,4200);pinchDistance=n;e.stopImmediatePropagation()}},true);function finishTouch(e){if(!touchPoints.has(e.pointerId))return;touchPoints.delete(e.pointerId);if(pinchBlocked){ptr=null;e.stopImmediatePropagation();if(!touchPoints.size){pinchBlocked=false;pinchDistance=0}}}for(const event of ['pointerup','pointercancel','lostpointercapture'])fx.addEventListener(event,finishTouch,true);function pos(e){let r=fx.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}fx.addEventListener('pointerdown',e=>{if(e.button!==0&&e.button!==2)return;ptr={...pos(e),x0:pos(e).x,y0:pos(e).y,moved:false,button:e.button,id:e.pointerId};fx.setPointerCapture(e.pointerId)});fx.addEventListener('pointermove',e=>{if(!ptr||ptr.id!==e.pointerId)return;let p=pos(e),dx=p.x-ptr.x,dy=p.y-ptr.y;if(Math.hypot(p.x-ptr.x0,p.y-ptr.y0)>5)ptr.moved=true;if(ptr.moved&&mode==='tactical'){if(ptr.button===2){focus=add(focus,mul(add(mul(cam.r,-dx),mul(V(cam.f[0],0,cam.f[2]),dy)),radius/H))}else{orbit-=dx*.006;elev=clamp(elev+dy*.006,.15,1.42)}}else if(ptr.moved&&fighterPilot()&&started&&!paused&&!finished&&!galaxyOpen&&!saveModal)dragFighter(pilotShip,dx,dy,W,H);ptr.x=p.x;ptr.y=p.y});fx.addEventListener('pointerup',e=>{if(!ptr||ptr.id!==e.pointerId)return;let p=pos(e);if(!ptr.moved&&ptr.button===0&&started&&!paused&&!finished&&!galaxyOpen&&!saveModal){let hit=null,d=Infinity;for(const s of ships)if(s.alive){let q=project(s.p);if(q){let dd=Math.hypot(q.x-p.x,q.y-p.y),r=clamp(s.size*q.k*.5,12,70);if(dd<r&&dd<d){d=dd;hit=s}}}if(mode==='pilot'){if(hit?.team)locked=hit;else if(locked)fire(pilotShip,locked)}else if(hit){if(hit.team)orderAttack(hit);else select(hit,e.shiftKey||multiSelect)}else{let q=ground(p.x,p.y);if(q)orderMove(q)}}ptr=null});fx.addEventListener('pointercancel',()=>ptr=null);fx.addEventListener('contextmenu',e=>e.preventDefault());fx.addEventListener('wheel',e=>{e.preventDefault();if(mode==='tactical')radius=clamp(radius*Math.exp(e.deltaY*.001),150,4200)},{passive:false});
-window.addEventListener('keydown',e=>{if(galaxyOpen||saveModal||e.target.closest?.('input,textarea,select,[contenteditable=true]'))return;let k=e.key.toLowerCase();if([' ','arrowup','arrowdown','arrowleft','arrowright'].includes(k)||(k==='tab'&&mode==='pilot'))e.preventDefault();if(!e.repeat&&k==='g'){boardFighter();return}if(!e.repeat&&k==='h'&&fighterPilot()){returnCapitalShip();return}if(!e.repeat&&k==='f'&&mode==='pilot'){togglePilotView();return}if(!e.repeat&&k==='v'){setMode(mode==='pilot'?'tactical':'pilot');return}if(k==='tab'&&mode==='pilot'){if(!e.repeat)cycleLock();return}if(k==='escape'&&!e.repeat){$('pause').click();return}keys.add(k)});window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',()=>{keys.clear();ptr=null;touchPoints.clear();pinchBlocked=false;pinchDistance=0});let visibilityPaused=false;document.addEventListener('visibilitychange',()=>{keys.clear();ptr=null;touchPoints.clear();pinchBlocked=false;pinchDistance=0;if(document.hidden&&!galaxyOpen&&started&&!finished&&!saveModal&&!paused){visibilityPaused=true;paused=true;$('pause').textContent='再開'}else if(!document.hidden){last=performance.now();if(visibilityPaused&&!galaxyOpen&&started&&!finished&&!saveModal){paused=false;$('pause').textContent='一時停止'}visibilityPaused=false;lastDraw=-Infinity}});for(const b of document.querySelectorAll('[data-key]')){b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)});for(const t of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(t,()=>keys.delete(b.dataset.key))}
+window.addEventListener('keydown',e=>{if(galaxyOpen||saveModal||e.target.closest?.('input,textarea,select,[contenteditable=true]'))return;let k=e.key.toLowerCase();if([' ','arrowup','arrowdown','arrowleft','arrowright'].includes(k)||(k==='tab'&&mode==='pilot'))e.preventDefault();if(!e.repeat&&k==='g'){boardFighter();return}if(!e.repeat&&k==='h'&&fighterPilot()){returnCapitalShip();return}if(!e.repeat&&k==='f'&&mode==='pilot'){togglePilotView();return}if(!e.repeat&&k==='v'){setMode(mode==='pilot'?'tactical':'pilot');return}if(k==='tab'&&mode==='pilot'){if(!e.repeat)cycleLock();return}if(k==='escape'&&!e.repeat){$('pause').click();return}keys.add(k)});window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));window.addEventListener('blur',()=>{keys.clear();clearFlightInput();ptr=null;touchPoints.clear();pinchBlocked=false;pinchDistance=0});let visibilityPaused=false;document.addEventListener('visibilitychange',()=>{keys.clear();clearFlightInput();ptr=null;touchPoints.clear();pinchBlocked=false;pinchDistance=0;if(document.hidden&&!galaxyOpen&&started&&!finished&&!saveModal&&!paused){visibilityPaused=true;paused=true;$('pause').textContent='再開'}else if(!document.hidden){last=performance.now();if(visibilityPaused&&!galaxyOpen&&started&&!finished&&!saveModal){paused=false;$('pause').textContent='一時停止'}visibilityPaused=false;lastDraw=-Infinity}});for(const b of document.querySelectorAll('[data-key]')){b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys.add(b.dataset.key)});for(const t of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(t,()=>keys.delete(b.dataset.key))}
 
 // Galactic campaign, independent of free-battle mode.
 const PLANETS=[['A','アストラ',12,52,'own',12,6,4],['B','ヴェガ',31,24,'own',6,4,5],['C','オリオン',32,76,'neutral',0,5,3],['D','ノヴァ',50,48,'enemy',5,7,4],['E','リゲル',57,15,'neutral',0,3,6],['F','ヘリオス',57,84,'enemy',4,6,3],['G','カリスト',76,34,'enemy',8,5,5],['H','エリス',78,70,'neutral',0,4,5],['I','ネメシス',91,50,'enemy',10,8,6]];
@@ -331,7 +435,7 @@ function settleDefense(c,hulls,b,win,retreat=false){let src=gp(c.source),dst=gp(
 function settleCampaign(win,retreat=false){let c=campaignBattle;if(!c)return;let src=gp(c.source),dst=gp(c.target),hulls=ships.filter(s=>s.alive&&!s.team&&!s.wing).map(s=>({type:s.type,hp:s.hp})),a=hulls.length,b=ships.filter(s=>s.alive&&s.team&&!s.wing).length;if(c.kind==='defense'){settleDefense(c,hulls,b,win&&a>0,retreat);return}src.roster.splice(0,c.friendly);src.fleet=src.roster.length;if(win&&a>0){dst.owner='own';setRoster(dst,hulls);gsel=dst.id;glog(`${dst.name}占領。味方生存 ${a}/${c.friendly}隻。`)}else{setRoster(src,[...src.roster,...hulls]);dst.fleet=b;glog(`${dst.name}${retreat?'から撤退':'攻略失敗'}。帰還 ${a}/${c.friendly}隻、敵残存 ${b}隻。`)}recordBattle(c,a,win&&a>0,retreat);campaignBattle=null;saveGalaxy()}
 $('defend').onclick=()=>{if(!galaxy.invasion?.friendly||campaignBattle)return;campaignBattle={...galaxy.invasion};closeGalaxy();setupCampaignBattle()};
 $('autoDefend').onclick=()=>{let c=galaxy.invasion;if(!c||campaignBattle)return;let dst=gp(c.target),power=dst.roster.reduce((a,h)=>a+h.hp/TYPES[h.type].hp,0),win=power>=c.enemy*1.1;let lost=win?Math.min(c.friendly-1,Math.floor(c.enemy*.65)):c.friendly;let hulls=dst.roster.slice(lost).map(h=>({...h,hp:Math.max(1,h.hp*.75)}));let b=win?0:Math.max(1,c.enemy-Math.floor(power*.8));settleDefense(c,hulls,b,win);renderGalaxy()};
-function retreatGalaxy(){if(campaignBattle){if(!confirm('戦闘から撤退しますか？防衛戦の場合は惑星を放棄し、隣接する帝国領に生存艦を撤収します。'))return;settleCampaign(false,true);finished=true;started=false;reset()}openGalaxy()}
+function retreatGalaxy(){if(brFlying||brGround){brLeave();return}if(campaignBattle){if(!confirm('戦闘から撤退しますか？防衛戦の場合は惑星を放棄し、隣接する帝国領に生存艦を撤収します。'))return;settleCampaign(false,true);finished=true;started=false;reset()}openGalaxy()}
 $('galaxyBtn').onclick=retreatGalaxy;$('reset').onclick=()=>{if(campaignBattle){if(!confirm('撤退して銀河マップへ戻りますか？損失は反映されます。'))return;settleCampaign(false,true);reset();openGalaxy()}else if(stationTarget())setupAssault();else reset()};$('gskirmish').onclick=()=>{closeGalaxy();reset()};$('gassault').onclick=setupAssault;$('partAim').onclick=cyclePartAim;$('soundToggle').onclick=toggleSound;$('gnew').onclick=()=>{if(!confirm('現在の銀河征服データを初期化しますか？'))return;galaxy=initialGalaxy();gsel=gsource='A';galaxyNotice='新規キャンペーンを開始。';saveGalaxy();renderGalaxy()};$('gsource').onclick=()=>{if(gp(gsel).owner==='own'){gsource=gsel;galaxyNotice='出撃元を設定しました。';renderGalaxy()}};$('gbuild').onclick=()=>{let p=gp(gsel);if(galaxy.invasion||endState()||p.owner!=='own'||p.fleet>=25||galaxy.metal<8||galaxy.energy<5)return;galaxy.metal-=8;galaxy.energy-=5;p.roster.push(freshHull());p.fleet++;glog(`${p.name}：主力艦1隻建造。`);saveGalaxy();renderGalaxy()};$('gmove').onclick=()=>deployCampaign(+$('gcount').value);
 // Rule-based enemy strategist: resources, reinforcement, territorial expansion and invasions.
 function neighbors(p){return galaxy.planets.filter(q=>linked(p.id,q.id))}
@@ -395,7 +499,7 @@ function migrateSlots(){try{const marker=SLOTKEY+'migrated';if(localStorage.getI
 function readSlot(i){let t=localStorage.getItem(SLOTKEY+i);if(t===null)return null;need(t.length<=MAXSAVE,'保存サイズが大きすぎます。');return validateSave(JSON.parse(t))}
 function saveStatus(t){$('saveStatus').textContent=t}
 function refreshSlots(){for(let i=1;i<=3;i++){let label=$('slotLabel'+i);try{let s=readSlot(i);label.textContent=s?`${new Date(s.savedAt).toLocaleString('ja-JP')} / T${s.galaxy.turn} / ${s.battle?'戦闘途中':'銀河マップ'}`:'空きスロット';$('slotLoad'+i).disabled=!s;$('slotDelete'+i).disabled=!s}catch(e){label.textContent='読み込み不可（破損または端末の保存制限）';$('slotLoad'+i).disabled=true;$('slotDelete'+i).disabled=false}}}
-function openSaves(){if(saveModal)return;beforeSavePause=paused;saveModal=true;paused=true;keys.clear();$('savePanel').hidden=false;refreshSlots();saveStatus('現在の状態を保存できます。戦闘中は一時停止します。');$('saveClose').focus()}
+function openSaves(){if(brFlying||brGround){toast('統合作戦は独立モードのため途中保存できません');return}if(saveModal)return;beforeSavePause=paused;saveModal=true;paused=true;keys.clear();$('savePanel').hidden=false;refreshSlots();saveStatus('現在の状態を保存できます。戦闘中は一時停止します。');$('saveClose').focus()}
 function closeSaves(loaded=false){saveModal=false;$('savePanel').hidden=true;keys.clear();if(!loaded)paused=beforeSavePause;if(!galaxyOpen)$('pause').textContent=paused?'再開':'一時停止';updateUI()}
 for(let i=1;i<=3;i++){let row=document.createElement('div');row.className='saveRow';row.innerHTML=`<b>スロット ${i}</b><div id="slotLabel${i}" class="saveMeta"></div><div class="saveButtons"><button id="slotWrite${i}">保存</button><button id="slotLoad${i}">読込</button><button id="slotDelete${i}">削除</button></div>`;$('saveSlots').append(row);$('slotWrite'+i).onclick=()=>{try{if(localStorage.getItem(SLOTKEY+i)!==null&&!confirm('この枠を上書きしますか？'))return;let s=validateSave(captureSave());localStorage.setItem(SLOTKEY+i,JSON.stringify(s));refreshSlots();saveStatus('スロット '+i+' に保存しました。')}catch(e){saveStatus('保存できません：'+e.message+'。JSON書き出しをお試しください。')}};$('slotLoad'+i).onclick=()=>{try{let s=readSlot(i);if(!s)return;if(!confirm('現在の進行状況を保存データで置き換えますか？'))return;restoreSave(s);closeSaves(true);toast('セーブを復元しました')}catch(e){saveStatus('読み込み失敗：'+e.message)}};$('slotDelete'+i).onclick=()=>{try{if(confirm('スロット '+i+' を削除しますか？')){localStorage.removeItem(SLOTKEY+i);refreshSlots();saveStatus('削除しました。')}}catch(e){saveStatus('削除できません：'+e.message)}}}
 $('saveOpen').onclick=$('gSaveOpen').onclick=openSaves;$('saveClose').onclick=()=>closeSaves();$('saveExport').onclick=()=>{try{let s=validateSave(captureSave()),url=URL.createObjectURL(new Blob([JSON.stringify(s,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='VOID_COMMAND_save_'+s.savedAt.replace(/[:.]/g,'-')+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);saveStatus('JSONバックアップの書き出しを開始しました。')}catch(e){saveStatus('書き出し失敗：'+e.message)}};
@@ -410,5 +514,650 @@ $('rendererSwitch').onclick=()=>{if(!fallback){switchRenderer('手動で互換�
 refreshRendererUI();
 let gpuCheckAt=0;function renderSafe(now){if(!fallback&&(nativeGL.isContextLost())){if(!switchRenderer('GPU接続喪失：互換描画へ'))throw Error('GPU context lost')}try{render();if(!fallback&&now-gpuCheckAt>1000){gpuCheckAt=now;const err=nativeGL.getError();if(err!==nativeGL.NO_ERROR)throw Error('GPU error '+err)}}catch(e){if(fallback||!switchRenderer('GPU描画エラー：戦闘を維持して互換描画へ'))throw e;render()}}
 
-let frameFailures=0;function frame(now){requestAnimationFrame(frame);if(!$('err').hidden){last=now;return}try{let dt=Math.max(0,Math.min(.10,(now-last)/1000||0));last=now;if(!galaxyOpen&&started&&!paused&&!finished&&!document.hidden){let steps=Math.max(1,Math.ceil(dt/.05));for(let i=0;i<steps&&!paused&&!finished;i++)update(dt/steps);}if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)$('toast').classList.remove('show')}uiClock+=dt;updateAudio();if(!galaxyOpen&&!document.hidden){if(uiClock>.25){updateUI();uiClock=0}if(now-lastDraw>=1000/quality().rate-1){renderSafe(now);lastDraw=now;drawCount++}if(!drawSince)drawSince=now;if(now-drawSince>=1000){shownFPS=Math.round(drawCount*1000/(now-drawSince));drawCount=0;drawSince=now;$('perfInfo').textContent=`${fallback?'Canvas 3D':'WebGL'} / ${shownFPS} FPS / ${qualityName()==='low'?'軽量':qualityName()==='balanced'?'標準':'高画質'}`}}else{drawCount=0;drawSince=0;lastDraw=-Infinity}frameFailures=0}catch(e){console.error('Battle loop error',e);if(++frameFailures>=2){paused=true;visibilityPaused=false;$('pause').textContent='再開';$('perfInfo').textContent='描画または戦闘処理エラー';$('err').hidden=false;$('err').textContent='戦闘処理でエラーが発生しました。'+String(e.message||e).slice(0,160);$('err').append(Object.assign(document.createElement('button'),{textContent:'軽量設定で再試行',onclick:()=>{qualityChoice='low';$('quality').value='low';$('err').hidden=true;frameFailures=0;last=performance.now();paused=false;lastDraw=-Infinity;resize();$('pause').textContent='一時停止'}}));frameFailures=0}}}migrateSlots();reset();updateStory();openGalaxy();requestAnimationFrame(frame);
+let frameFailures=0;function frame(now){requestAnimationFrame(frame);if(!$('err').hidden){last=now;return}try{let dt=Math.max(0,Math.min(.10,(now-last)/1000||0));last=now;if(!galaxyOpen&&started&&!paused&&!finished&&!document.hidden){let steps=Math.max(1,Math.ceil(dt/.05));for(let i=0;i<steps&&!paused&&!finished;i++)update(dt/steps);}if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)$('toast').classList.remove('show')}uiClock+=dt;updateAudio();if(!galaxyOpen&&!document.hidden&&!brGround){if(uiClock>.25){updateUI();uiClock=0}if(now-lastDraw>=1000/quality().rate-1){renderSafe(now);lastDraw=now;drawCount++}if(!drawSince)drawSince=now;if(now-drawSince>=1000){shownFPS=Math.round(drawCount*1000/(now-drawSince));drawCount=0;drawSince=now;$('perfInfo').textContent=`${fallback?'Canvas 3D':'WebGL'} / ${shownFPS} FPS / ${qualityName()==='low'?'軽量':qualityName()==='balanced'?'標準':'高画質'}`}}else{drawCount=0;drawSince=0;lastDraw=-Infinity}frameFailures=0}catch(e){console.error('Battle loop error',e);if(++frameFailures>=2){paused=true;visibilityPaused=false;$('pause').textContent='再開';$('perfInfo').textContent='描画または戦闘処理エラー';$('err').hidden=false;$('err').textContent='戦闘処理でエラーが発生しました。'+String(e.message||e).slice(0,160);$('err').append(Object.assign(document.createElement('button'),{textContent:'軽量設定で再試行',onclick:()=>{qualityChoice='low';$('quality').value='low';$('err').hidden=true;frameFailures=0;last=performance.now();paused=false;lastDraw=-Infinity;resize();$('pause').textContent='一時停止'}}));frameFailures=0}}}// Presentation/control transients are not required to read a version-1 save.
+let flightAux=new WeakMap(),flightView=null;
+function flightState(s){
+ let a=flightAux.get(s);
+ if(!a){a={turn:0,pull:0,bank:0,v:null,dragYaw:0,dragPitch:0,manualRoll:0,trail:[],trailTime:-Infinity,plan:0,side:s.id%2?-1:1};flightAux.set(s,a)}
+ return a;
+}
+const smoothResponse=(x,y,dt,hz)=>lerp(x,y,1-Math.exp(-Math.max(0,dt)*hz));
+const wrapAngle=x=>Math.atan2(Math.sin(x),Math.cos(x));
+function fighterBasis(s,bank=flightState(s).bank){
+ const f=fighterForward(s),r=V(Math.cos(s.yaw),0,-Math.sin(s.yaw)),u=cross(f,r),a=Math.cos(bank),b=Math.sin(bank);
+ return {f,r:add(mul(r,a),mul(u,b)),u:add(mul(u,a),mul(r,-b))};
+}
+function accumulateFlightDrag(s,dx,dy,w,h){
+ const a=flightState(s);
+ a.dragYaw=clamp(a.dragYaw+dx/Math.max(240,w)*2.4,-.49,.49);
+ a.dragPitch=clamp(a.dragPitch-dy/Math.max(165,h)*1.75,-.40,.40);
+}
+function updateFlight(s,dt,k,field){
+ const a=flightState(s),brake=k.has('s')||k.has('arrowdown'),thrust=k.has('w')||k.has('arrowup');
+ const yawKey=Number(k.has('d')||k.has('arrowright'))-Number(k.has('a')||k.has('arrowleft'));
+ const pitchKey=Number(k.has('q'))-Number(k.has('e'));
+ const yd=a.dragYaw*(1-Math.exp(-dt*14)),pd=a.dragPitch*(1-Math.exp(-dt*14));a.dragYaw-=yd;a.dragPitch-=pd;
+ a.turn=smoothResponse(a.turn,clamp(yawKey+(yd/Math.max(dt,1e-5))*.40,-1,1),dt,9);
+ a.pull=smoothResponse(a.pull,pitchKey,dt,10);
+ s.boost=clamp(Number.isFinite(s.boost)?s.boost:100,0,100);
+ s.evadeCool=Math.max(0,(s.evadeCool||0)-dt);s.evadeTime=Math.max(0,(s.evadeTime||0)-dt);
+ const boost=k.has('b')&&s.boost>1&&!brake;
+ s.boost=clamp(s.boost+dt*(boost?-32:18),0,100);
+ if(k.has('x')&&s.evadeCool<=0){s.evadeCool=2.4;s.evadeTime=.35;s.evadeDir=Math.abs(a.turn)>.16?Math.sign(a.turn):1}
+ const speed=approachSpeed(s.flightSpeed||s.speed*.82,s.speed*(boost?2.65:brake?.39:thrust?1.48:.82),dt);
+ s.flightSpeed=speed;
+ const agility=brake?2.30:boost?1.16:1.83;
+ s.yaw=wrapAngle(s.yaw+a.turn*dt*agility+yd*.48);
+ s.pitch=clamp((s.pitch||0)+a.pull*dt*(brake?1.43:1.1)+pd,-1.04,1.04);
+ const rollKey=Number(k.has('c'))-Number(k.has('z'));
+ if(rollKey)a.manualRoll=wrapAngle(a.manualRoll+rollKey*dt*2.5);
+ else a.manualRoll=smoothResponse(a.manualRoll,0,dt,2.6);
+ const rollTarget=wrapAngle(a.manualRoll-a.turn*(brake?.56:.74)-(s.evadeTime||0)*1.7*(s.evadeDir||1));
+ a.bank=wrapAngle(a.bank+wrapAngle(rollTarget-a.bank)*(1-Math.exp(-dt*9)));
+ const axes=fighterBasis(s,0),want=mul(axes.f,speed);
+ a.v=(a.v||want).map((v,i)=>smoothResponse(v,want[i],dt,brake?12:7.4));
+ const dodge=s.evadeTime>0?mul(axes.r,(s.evadeDir||1)*s.speed*2.5*Math.sin(Math.PI*s.evadeTime/.35)):V();
+ s.p=add(s.p,mul(add(a.v,dodge),dt));
+ for(let i=0;i<3;i++){
+  const f=i===1?380:field;
+  if(Math.abs(s.p[i])>f){s.p[i]=clamp(s.p[i],-f,f);if(Math.sign(a.v[i])===Math.sign(s.p[i]))a.v[i]=0}
+ }
+}
+function clearFlightInput(){if(!pilotShip?.wing)return;const a=flightState(pilotShip);a.dragYaw=0;a.dragPitch=0;a.turn=0;a.pull=0}
+function fighterEligibility(s,t){
+ if(!t?.alive||t.team===s.team)return false;
+ const d=sub(t.p,s.p),r=len(d);
+ if(!r||r>s.range*(t.wing?1.84:2.08))return false;
+ const cone=t.wing?.84:Math.max(.61,.88-Math.atan2(t.size*.56,r)*.9);
+ return dot(fighterForward(s),mul(d,1/r))>=cone;
+}
+// AI approaches an intercept forward instead of translating sideways or stopping in range.
+function flyNPC(s,dt){
+ const a=flightState(s),retarget=elapsed>=a.plan;
+ if(s.order==='hold'){s.flightSpeed=0;a.v=null;return}
+ if(retarget||!s.target?.alive){
+  a.plan=elapsed+.54+(s.id%6)*.083;
+  if(s.order!=='attack'||!s.target?.alive){
+   let best=null,score=Infinity;
+   for(const t of ships)if(t.alive&&t.team!==s.team){
+    const d=dist(s.p,t.p),priority=t.wing?((s.id%3===0)?65:-100):((s.id%3===0)?-115:25);
+    const v=d+priority-(s.target===t?70:0)+(t.hp/t.maxHP)*35;
+    if(v<score){score=v;best=t}
+   }s.target=best;
+  }
+ }
+ const t=s.target;
+ let goal=(s.order==='move'&&s.dest)?s.dest:null;
+ if(!goal&&t?.alive){
+  const d=dist(s.p,t.p),weak=s.hp/s.maxHP<.46&&s.shield<12;
+  if((weak||d<(t.wing?43:88))&&!(a.breakUntil>elapsed))a.breakUntil=elapsed+1.14+(s.id%4)*.11;
+  if(a.breakUntil>elapsed){
+   const xy=fighterBasis(s,0);
+   goal=add(s.p,add(mul(xy.f,139),add(mul(xy.r,a.side*104),V(0,s.p[1]>145?-72:72,0))));
+  }else{
+   const lead=t.wing?mul(fighterForward(t),Math.min(.52,d/560)*(t.flightSpeed||t.speed*.82)):V();
+   const side=t.wing?0:a.side*clamp(d*.15,0,69);
+   const ox=Math.cos(t.yaw)*side,oz=-Math.sin(t.yaw)*side;
+   goal=add(add(t.p,lead),V(ox,t.wing?0:((s.id%5)-2)*12,oz));
+  }
+ }
+ if(!goal)return;
+ const d=sub(goal,s.p),l=len(d);
+ if(s.order==='move'&&s.dest&&l<=20){s.dest=null;s.order='hold';return}
+ const wantY=Math.atan2(d[0],d[2]),err=wrapAngle(wantY-s.yaw);
+ const autoBoundary=270;
+ const wantP=Math.atan2(d[1],Math.max(1,Math.hypot(d[0],d[2])));
+ s.yaw=wrapAngle(s.yaw+clamp(err,-dt*2.05,dt*2.05));s.pitch=clamp((s.pitch||0)+clamp(wantP-(s.pitch||0),-dt*1.22,dt*1.22),-.96,.96);
+ const vGoal=s.speed*(a.breakUntil>elapsed?1.28:Math.abs(err)>1.04?.65:1.03);
+ s.flightSpeed=smoothResponse(s.flightSpeed||s.speed*.8,vGoal,dt,5.1);
+ a.bank=smoothResponse(a.bank,clamp(-err*.8,-.69,.69),dt,7);
+ s.p=add(s.p,mul(fighterForward(s),s.flightSpeed*dt));
+ s.p=s.p.map((v,i)=>clamp(v,-(i===1?autoBoundary:FIELD),i===1?autoBoundary:FIELD));
+ if(t&&fighterEligibility(s,t))fire(s,t);
+}
+// Spatially bin capital hulls; only local pairs can overlap. Buckets are built per simulation step.
+function separateCapitals(dt){
+ const hulls=ships.filter(s=>s.alive&&!s.wing),cell=384,grid=new Map();
+ const key=(x,y)=>x+','+y,coord=p=>Math.floor(p/cell);
+ for(const s of hulls){const k=key(coord(s.p[0]),coord(s.p[2]));if(!grid.has(k))grid.set(k,[]);grid.get(k).push(s)}
+ for(const s of hulls){
+  const ix=coord(s.p[0]),iy=coord(s.p[2]),near=[];
+  for(let x=ix-1;x<=ix+1;x++)for(let y=iy-1;y<=iy+1;y++)for(const t of grid.get(key(x,y))||[])if(t.id>s.id)near.push(t);
+  near.sort((a,b)=>a.id-b.id);
+  for(const t of near){
+   let d=sub(s.p,t.p),l=len(d),min=(s.size+t.size)*.67+32;
+   if(l<min&&l>.01){const off=mul(d,Math.min(45,(min-l)*1.3)*dt/l);if(s.type!=='station')s.p=add(s.p,off);if(t.type!=='station')t.p=sub(t.p,off)}
+  }
+ }
+}
+function sampleFlightTrails(){
+ for(const s of ships)if(s.alive&&s.wing){
+  const a=flightState(s);if(elapsed-a.trailTime<.053)continue;
+  a.trailTime=elapsed;const {f,u}=fighterBasis(s);
+  a.trail.push({p:add(add(s.p,mul(f,-s.size*.58)),mul(u,-s.size*.025)),t:elapsed});
+  while(a.trail.length>14||a.trail[0]?.t<elapsed-.74)a.trail.shift();
+ }
+}
+function drawFlightTrails(){
+ if(qualityName()==='low')return;
+ ctx.save();ctx.lineCap='round';
+ const limit=mobileDevice?23:54,active=ships.filter(s=>s.alive&&s.wing);
+ for(const s of active.slice(0,limit)){
+  if(s===pilotShip&&bridgeActive())continue;
+  const a=flightState(s),h=a.trail;if(h.length<2)continue;
+  let color=s.team?'#ff9966':'#63d3ff';
+  for(let i=1;i<h.length;i++){
+   const age=elapsed-h[i].t;
+   if(age>.70)continue;
+   const seg=clipSegmentNear(h[i-1].p,h[i].p,cam.eye,cam.f);if(!seg)continue;
+   const [x,y]=seg.map(project);if(!x||!y)continue;
+   if((x.x<-30&&y.x<-30)||(x.x>W+30&&y.x>W+30)||(x.y<-30&&y.y<-30)||(x.y>H+30&&y.y>H+30))continue;
+   const fade=clamp(1-age/.70,0,1),r=clamp(y.k*s.size*.20,1,12);
+   ctx.globalAlpha=fade*.16;line(x,y,color,r*1.5);ctx.globalAlpha=fade*.55;line(x,y,color,Math.max(1,r*.40))
+  }
+ }ctx.restore();
+}
+function drawPilotInstrumentation(){
+ if(!fighterPilot()||!started)return;
+ const s=pilotShip,a=flightState(s),depth=clamp(s.flightSpeed/Math.max(1,s.speed),0,3),{f}=fighterBasis(s,0);
+ const p=project(add(s.p,mul(f,320)));if(!p)return;
+ ctx.save();ctx.lineWidth=1;ctx.strokeStyle='#9bdff1';ctx.globalAlpha=.72;
+ for(const i of [-1,1]){line({x:p.x+i*13,y:p.y},{x:p.x+i*26,y:p.y},'#9bdff1');line({x:p.x,y:p.y+i*11},{x:p.x,y:p.y+i*19},'#9bdff1')}
+ if(locked?.alive){
+  const q=project(locked.p),hot=fighterEligibility(s,locked);
+  if(q&&q.x>14&&q.x<W-14&&q.y>14&&q.y<H-14){
+   ctx.strokeStyle=hot?'#fff2b7':'#e1ab93';ctx.globalAlpha=hot?.88:.44;
+   ctx.beginPath();ctx.arc(q.x,q.y,clamp(locked.size*q.k*.65,12,53),0,Math.PI*2);ctx.stroke();
+  }
+ }
+ if(depth>1.5&&!reduceBridgeMotion()){
+  ctx.globalAlpha=clamp((depth-1.50)*.14,0,.16);
+  for(let i=0;i<14;i++){const th=i*.449+elapsed*.06;const d=.76+((i*.29+elapsed*1.7)%1)*.54;const x=Math.cos(th)*W*.56,y=Math.sin(th)*H*.56;line({x:p.x+x*d,y:p.y+y*d},{x:p.x+x*(d+.12),y:p.y+y*(d+.12)},'#b0edff',i%3===0?1.3:.7)}
+ }
+ ctx.restore();
+}
+let explosionFlash=[];
+function addExplosionFlash(s){
+ const power=s.wing?.46:1;explosionFlash.push({p:[...s.p],age:0,power,size:s.size,id:s.id});
+ if(explosionFlash.length>24)explosionFlash.shift();
+}
+function updateExplosionFlash(dt){for(const f of explosionFlash)f.age+=dt;explosionFlash=explosionFlash.filter(f=>f.age<1.55)}
+function drawExplosionFlash(){
+ for(const f of explosionFlash){
+  const p=project(f.p);if(!p)continue;
+  if(p.x<-140||p.x>W+140||p.y<-140||p.y>H+140)continue;
+  const r=clamp(f.size*p.k*(.19+f.age*1.72),3,145),a=1-f.age/1.55;
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.globalAlpha=f.power*a*.66;
+  let g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r);
+  g.addColorStop(0,'#fff2c6');g.addColorStop(.19,'#ffc65e');g.addColorStop(.52,'#ef843d76');g.addColorStop(1,'#ee471500');
+  ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,r,0,2*Math.PI);ctx.fill();
+  if(qualityName()!=='low'){
+   const sparks=f.power>.7?10:5;
+   for(let i=0;i<sparks;i++){
+    const th=(f.id*.54+i*.61803)*2*Math.PI,factor=.67+(i%4)*.18,d=r*factor,p1={x:p.x+Math.cos(th)*d*.63,y:p.y+Math.sin(th)*d*.58},p2={x:p.x+Math.cos(th)*d,y:p.y+Math.sin(th)*d*.92};
+    ctx.globalAlpha=a*(.37-i%3*.07);line(p1,p2,i%3===0?'#ffeeac':'#ffae54',Math.max(.8,2.1-f.age));
+   }
+  }ctx.restore();
+ }
+}
+
+// Separate operation; existing version-1 campaign saves remain untouched.
+const brRoom=$('boardingRoom'), brView=$('boardingView'), brCtx=brView.getContext('2d');
+const brFlight=document.createElement('div');brFlight.id='boardingFlight';brFlight.hidden=true;
+brFlight.innerHTML='<p id="brFlightText" role="status"></p><button id="brDock" disabled>着艦して降りる</button> <button id="brAbort">作戦終了</button>';
+stage.append(brFlight);
+const brMark=document.createElement('div');brMark.id='boardingMark';brMark.hidden=true;brMark.textContent='◇';stage.append(brMark);
+const brStart=document.createElement('button');brStart.id='brStart';brStart.className='primary';brStart.textContent='NEXUS 統合作戦';
+$('gassault').after(brStart);
+const brQuick=document.createElement('button');brQuick.id='brQuick';brQuick.textContent='地上戦だけ試す';brStart.after(brQuick);
+const brBackdrop=document.createElement('span');brBackdrop.className='br-mode-hint';brBackdrop.textContent='シールドを突破し、着艦してA・B・Cを奪い合う';brQuick.after(brBackdrop);
+const brBay=V(0,0,715), brRelay=V(0,8,815), BR_RELAY_START=17;
+let brFlying=false, brGround=null, brPrev=0, brDrag=null,brBaseHull=null,brSavedView=null;
+const brKeys=new Set(),brPointers=new Map();
+const brDown=k=>brKeys.has(k)||[...brPointers.values()].includes(k);
+function brClear(){brKeys.clear();brPointers.clear();brDrag=null}
+function closeIntegratedMode(){
+ if(brSavedView!==null){bridgeView=brSavedView;brSavedView=null}
+ brFlying=false;brGround=null;brBaseHull=null;brClear();brRoom.hidden=true;brFlight.hidden=true;brMark.hidden=true;explosionFlash=[];
+}
+function brLeave(){reset();openGalaxy();brStart.focus()}
+function brLaunch(){
+ if(galaxy.invasion||saveModal)return;
+ setupAssault();
+ brFlying=true;partAim='shield';manualAuto=false;$('pilotAuto').textContent='自動射撃 OFF';brSavedView=bridgeView;bridgeView=false;
+ const base=brBaseHull=stationTarget();base.capacity=2;
+ // The assault team suppresses a localized shield relay, not the entire station's shield system.
+ base.parts.shield=BR_RELAY_START;base.shield=base.maxShield*BR_RELAY_START/100;
+ const carrier=ships.find(s=>!s.team&&s.type==='carrier');
+ carrier.p=V(0,0,-575);carrier.yaw=0;
+ launch(carrier);
+ const wing=ships.find(s=>!s.team&&s.wing);
+ wing.p=V(0,0,-505);wing.yaw=0;wing.pitch=0;
+ for(let i=0;i<2;i++){
+  const side=i?1:-1;
+  const escort=ships.filter(s=>!s.team&&s.type==='wedge')[i];
+  escort.p=V(side*230,side*29,350+i*35);escort.target=base;escort.order='attack';
+  launch(escort);
+  const support=ships.at(-1);support.p=V(side*180,side*27,284+i*60);
+  const u=spawn(1,'efighter',V(side*210,side*33,600+i*30),'迎撃隊 '+(i+1));
+  u.target=support;u.order='attack';
+ }
+ boardShip(wing);locked=base;
+ log('統合作戦：中継シールドを破壊して基地へ乗り込む。');brFlight.hidden=false;brTickFlight();
+}
+function brShieldDown(){return !!brBaseHull?.alive&&(brBaseHull.parts?.shield??100)<=0}
+function brCanDock(){return brFlying&&brBaseHull===stationTarget()&&brShieldDown()&&fighterPilot()&&!paused&&!finished&&!saveModal&&dist(pilotShip.p,brBay)<=165}
+function brTickFlight(){
+ if(!brFlying)return;
+ if(galaxyOpen||scenario!==5||stationTarget()!==brBaseHull){brFlying=false;brFlight.hidden=true;brMark.hidden=true;return}
+ const s=fighterPilot()?pilotShip:null,target=brShieldDown()?brBay:brRelay,d=s?dist(s.p,target):Infinity;
+ const ready=brCanDock(),q=project(target),inFrame=q&&q.x>0&&q.x<W&&q.y>0&&q.y<H;
+ brMark.hidden=!inFrame||saveModal||finished;
+ if(inFrame){brMark.style.left=q.x+'px';brMark.style.top=q.y+'px'}
+ $('brDock').disabled=!ready;
+ const p=Math.round(brBaseHull.parts?.shield??0);
+ $('brFlightText').textContent=finished?'作戦終了。再戦で最初から挑戦できます。':ready?'格納庫到達 ｜ 着艦して歩兵戦へ（J）':!s?'「戦闘機に搭乗」で作戦に戻る':brShieldDown()?`02 格納庫へ ◇ ${Math.round(d)} m ｜ 165 m 以内で着艦`:`01 中継シールド ${Math.round(p/BR_RELAY_START*100)}% ｜ 基地をロックして射撃`;
+}
+function brDock(){
+ if(!brCanDock())return;
+ brFlying=false;brFlight.hidden=true;brMark.hidden=true;paused=true;visibilityPaused=false;keys.clear(); brResetGround();
+}
+
+const BR_ROLES={
+ assault:{label:'突撃兵',hp:110,speed:5.7,dmg:31,cool:.22,range:20,note:'連射と機動のバランス型'},
+ heavy:{label:'重装兵',hp:170,speed:4.65,dmg:24,cool:.15,range:16,note:'耐久が高く近距離で強い'},
+ scout:{label:'偵察兵',hp:85,speed:6.25,dmg:67,cool:.62,range:30,note:'速く、長距離の一撃が強い'},
+};
+const BR_NAMES=['格納庫','中央連絡路','管制室'];
+const BR_COVER=[
+ {x:-3.8,z:9.5,w:2.0,d:1.7,h:1.23},{x:4.4,z:13,w:2.1,d:2.6,h:1.42},
+ {x:0,z:23,w:4.8,d:8,h:2.9},{x:-5.7,z:26.5,w:1.1,d:1.3,h:1.1},
+ {x:4.9,z:30.7,w:1.3,d:1.8,h:1.16},{x:-3.6,z:33.8,w:2.1,d:2.0,h:1.3},
+ {x:3.8,z:40,w:2.2,d:3.2,h:1.44},{x:-3.6,z:43.8,w:1.6,d:2,h:1.3},
+ {x:0,z:49.5,w:3.2,d:.85,h:1.7}
+];
+const BR_TICKETS=58, BR_TOTAL=180, BR_WAVE=6;
+const brDist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+const brBase=t=>t===0?{x:0,z:3,a:0}:{x:0,z:49,a:Math.PI};
+function brWidth(z){return z<17?7.3:z<34?8.0:7.3}
+function brFree(x,z,pad=.36){
+ return z>pad&&z<53-pad&&Math.abs(x)<brWidth(z)-pad&&!BR_COVER.some(c=>Math.abs(c.x-x)<c.w/2+pad&&Math.abs(c.z-z)<c.d/2+pad);
+}
+function brLOS(a,b,pad=0){
+ const d=brDist(a,b),n=Math.ceil(d/.43);
+ for(let i=1;i<n;i++)if(!brFree(a.x+(b.x-a.x)*i/n,a.z+(b.z-a.z)*i/n,pad))return false;
+ return brFree(b.x,b.z,pad);
+}
+const brNav=[
+ [0,3],[0,8],[0,12],[0,17],[-5.2,17],[5.2,17],[-4.5,21],[4.7,21],[-4.3,26.5],[4.4,26.4],
+ [-4.5,31.7],[3.5,32.3],[0,31],[0,28.6],[0,36.7],[-5.7,37],[5.65,37],[0,43],
+ [-1.8,47.2],[1.8,47.2],[-2.2,50.5],[2.2,50.5],[5.9,46],[-5.9,46],[-6.2,7],[6.2,8]
+ ].map(([x,z])=>({x,z})).filter(n=>brFree(n.x,n.z,.56));
+const brEdges=brNav.map((a,i)=>brNav.map((b,j)=>({j,d:brDist(a,b)})).filter(e=>e.j!==i&&e.d<14&&brLOS(a,brNav[e.j],.54)));
+function brPath(a,b){
+ if(!brFree(b.x,b.z,.4))return [];
+ if(brLOS(a,b,.44))return [b];
+ const n=brNav.length,dist=Array(n).fill(Infinity),from=Array(n).fill(-1),done=new Set();
+ for(let i=0;i<n;i++)if(brDist(a,brNav[i])<18&&brLOS(a,brNav[i],.43))dist[i]=brDist(a,brNav[i]);
+ let best=-1,bestCost=Infinity;
+ for(let step=0;step<n;step++){
+  let i=-1;for(let j=0;j<n;j++)if(!done.has(j)&&Number.isFinite(dist[j])&&(i<0||dist[j]<dist[i]))i=j;
+  if(i<0||dist[i]>=bestCost)break;
+  done.add(i);
+  if(brLOS(brNav[i],b,.43)&&dist[i]+brDist(brNav[i],b)<bestCost){best=i;bestCost=dist[i]+brDist(brNav[i],b)}
+  for(const {j,d} of brEdges[i])if(!done.has(j)&&dist[i]+d<dist[j]){dist[j]=dist[i]+d;from[j]=i}
+ }
+ if(best<0)return [];
+ let out=[b];for(let j=best;j>=0;j=from[j])out.unshift(brNav[j]);return out;
+}
+function brMove(p,dx,dz,r=.36){
+ const nx=p.x+dx,nz=p.z+dz;
+ if(brFree(nx,p.z,r))p.x=nx;
+ if(brFree(p.x,nz,r))p.z=nz;
+}
+let brRole='assault';
+function brResetGround(){
+ brClear();brRole='assault';
+ brGround={id:0,team:0,x:0,z:3,a:0,hp:0,max:110,t:0,fire:0,flash:0,hit:0,done:false,awaiting:true,
+  cover:BR_COVER,posts:[
+   {id:'A',x:0,z:11,r:3.65,own:0,p:100,c:[0,0],notice:0},
+   {id:'B',x:0,z:29.25,r:4.0,own:-1,p:0,c:[0,0],notice:0},
+   {id:'C',x:0,z:43,r:4.05,own:1,p:-100,c:[0,0],notice:0}
+  ],units:[],rays:[],tickets:[BR_TICKETS,BR_TICKETS],bleed:0,nextWave:BR_WAVE,stats:[0,0,0],msg:'',msgUntil:0,deadAt:0,hudAt:0};
+ for(let t=0;t<2;t++)for(let i=0;i<6;i++){const u={id:t*10+i+1,team:t,ally:t===0};brGround.units.push(u);brSpawnAI(u,i,true)}
+ brRoom.hidden=false;$('brMute').textContent=soundEnabled?'音 ON':'音 OFF';brOverlay('deploy');brHUD();
+}
+function brSpawnAt(team,p,i){
+ const off=[[-1.25,-.8],[1.25,-.8],[0,1.25],[-2.3,.4],[2.3,.4],[-.6,2.0],[.6,-2.0]];
+ for(let n=0;n<off.length;n++){
+  const [x,z]=off[(n+i)%off.length],q={x:p.x+x,z:p.z+z*(team===0?1:-1)};
+  if(brFree(q.x,q.z,.46))return q;
+ }
+ return brBase(team);
+}
+function brSpawnAI(u,i,fresh=false){
+ const s=brGround,own=s.posts.filter(p=>p.own===u.team&&p.c[1-u.team]===0);
+ const p=fresh?(u.team===0?s.posts[0]:s.posts[2]):own.sort((a,b)=>u.team===0?b.z-a.z:a.z-b.z)[0]||brBase(u.team);
+ Object.assign(u,brSpawnAt(u.team,p,i),{hp:i%4===2?126:92,max:i%4===2?126:92,a:u.team===0?0:Math.PI,
+  cd:.3+i*.09,route:[],plan:i*.09,goal:null,next:null,safe:s.t+1.0,hit:-1});
+}
+function brDeploy(p){
+ const s=brGround;
+ if(!s||s.done||!s.awaiting||s.t<s.deadAt||s.t>=BR_TOTAL)return;
+ if(p&&(!s.posts.includes(p)||p.own!==0||p.c[1]>0))return;
+ const role=BR_ROLES[brRole],origin=p||brBase(0);
+ Object.assign(s,brSpawnAt(0,origin,2),{hp:role.hp,max:role.hp,a:0,awaiting:false,fire:0,flash:0,hit:0,safe:s.t+1.25,msg:role.label+'で出撃',msgUntil:s.t+2.6});
+ $('brResult').hidden=true;brClear();brView.focus();brHUD();
+}
+function brKill(u,source){
+ const s=brGround;if(u.hp<=0||s.done)return;
+ u.hp=0;s.tickets[u.team]=Math.max(0,s.tickets[u.team]-1);
+ if(source===s)s.stats[0]++;
+ if(u===s){s.stats[1]++;s.awaiting=true;s.deadAt=Math.max(s.t+2.5,s.nextWave);brClear();brOverlay('respawn')}
+}
+function brDamage(u,amount,source){const s=brGround;if(u.hp<=0||s.t<(u.safe||0))return;u.hit=u===s?.20:s.t;if(u.hp<=amount)brKill(u,source);else u.hp-=amount}
+function brShoot(s,from,target){
+ const f=from.a||0,end=target||{x:from.x+Math.sin(f)*14,z:from.z+Math.cos(f)*14};
+ s.rays.push({x:from.x,z:from.z,tx:end.x,tz:end.z,t:.12,enemy:from.team===1,player:from===s});
+ if(from===s)audioEffect('shot',.42);else if(brDist(s,from)<14)audioEffect('shot',.10);
+}
+function brAnnounce(t){const s=brGround;s.msg=t;s.msgUntil=s.t+3.2}
+function brOverlay(kind){
+ const s=brGround,res=$('brResult');
+ res.hidden=false;
+ const end=kind==='win'||kind==='lose'||kind==='draw';
+ $('brEnd').textContent=end?(kind==='win'?'VICTORY':kind==='lose'?'DEFEAT':'DRAW'):(kind==='deploy'?'出撃準備':'再出撃');
+ $('brEndText').textContent=end?`制圧 ${s.stats[2]}回 ／ 撃破 ${s.stats[0]} ／ 戦闘不能 ${s.stats[1]} ｜ 残り増援 ${s.tickets[0]}対${s.tickets[1]}`:(kind==='deploy'?'兵科と出撃地点を選択。3拠点を奪い合うオフライン戦。':'再出撃の波を待っています。');
+ $('brRetry').hidden=!end;
+ const roles=$('brLoadout');roles.replaceChildren();$('brSpawn').replaceChildren();
+ if(!end){
+  for(const [key,r] of Object.entries(BR_ROLES)){
+   const b=document.createElement('button');b.textContent=r.label;b.title=r.note;b.classList.toggle('active',brRole===key);b.onclick=()=>{brRole=key;for(const el of roles.children)el.classList.toggle('active',el===b);brOverlayChoices(true)};roles.append(b)
+  }brOverlayChoices(true);
+ }
+}
+function brOverlayChoices(force=false){
+ const s=brGround;if(!s||s.done||!s.awaiting)return;
+ const delay=Math.ceil(Math.max(0,s.deadAt-s.t)),posts=s.posts.filter(p=>p.own===0&&p.c[1]===0);
+ const key=[delay,brRole,...posts.map(p=>p.id)].join(':');
+ if(!force&&s.spawnKey===key)return;s.spawnKey=key;
+ const target=$('brSpawn');target.replaceChildren();
+ const info=BR_ROLES[brRole];
+ $('brEndText').textContent=(delay?`次の増援まで ${delay}秒。 `:'出撃地点を選択。 ')+info.note+' / 耐久 '+info.hp;
+ for(const p of [null,...posts]){
+  const b=document.createElement('button');b.textContent=p?p.id+' '+BR_NAMES[s.posts.indexOf(p)]:'後方の着艦地点';b.disabled=delay>0;b.onclick=()=>brDeploy(p);target.append(b)
+ }
+}
+function brFinish(result){const s=brGround;if(s.done)return;s.done=true;brClear();brOverlay(result);$('brRetry').focus()}
+function brHUD(){
+ const s=brGround;if(!s||s.t<s.hudAt)return;s.hudAt=s.t+.10;
+ const time=Math.ceil(Math.max(0,BR_TOTAL-s.t));
+ $('brStatus').textContent=`増援 ${s.tickets[0]} : ${s.tickets[1]} ｜ ${Math.floor(time/60)}:${('0'+time%60).slice(-2)}`;
+ const p=s.posts.find(p=>s.hp>0&&brDist(s,p)<p.r);
+ $('brGoal').textContent=s.msgUntil>s.t?s.msg:p?(p.c[0]&&p.c[1]?`${p.id} 交戦中`:p.own===0?`${p.id} 防衛中`:`${p.id} 制圧中 ${Math.round(Math.max(0,p.p))}%`):s.awaiting?'出撃地点を選択':`${BR_ROLES[brRole].label} ｜ 耐久 ${Math.ceil(s.hp)}/${s.max}`;
+ $('brBar').style.width=Math.max(0,s.hp/s.max)*100+'%';
+ const chips=$('brPosts');const key=s.posts.map(p=>p.id+':'+p.own+':'+(p.c[0]&&p.c[1]?'!':'')).join(',');
+ if(chips.dataset.key!==key){chips.dataset.key=key;chips.replaceChildren();s.posts.forEach((q,i)=>{const b=document.createElement('span');b.className=q.own===0?'brBlue':q.own===1?'brRed':'';b.textContent=q.id+' '+BR_NAMES[i]+(q.c[0]&&q.c[1]?' !':'');chips.append(b)})}
+ brOverlayChoices();
+}
+function brAssign(u){
+ const s=brGround,t=u.team;
+ // Different roles within both AI teams: nearest pressured fort, center, or deep flank.
+ const i=(u.id-1)%10;
+ let post;
+ if(i===0||i===3){post=s.posts.filter(p=>p.own===t&&p.c[1-t]>0).sort((a,b)=>brDist(u,a)-brDist(u,b))[0]}
+ if(!post){
+  const order=i===4||i===5?(t===0?[2,1,0]:[0,1,2]):(t===0?[1,2,0]:[1,0,2]);
+  post=order.map(j=>s.posts[j]).find(p=>p.own!==t)||s.posts[1];
+ }
+ const side=(i%2?1:-1),flank=i===4||i===5;
+ let goal={x:post.x+side*(flank?2.65:.9+(i%3)*.27),z:post.z+(i%2?.85:-.55)};
+ if(!brFree(goal.x,goal.z,.48))goal={x:post.x,z:post.z};
+ if(!brFree(goal.x,goal.z,.48))goal={x:side*3.7,z:post.z};
+ const forceFlank=flank&&(t===0?u.z<21&&goal.z>27:u.z>34&&goal.z<27);
+ const via=forceFlank?{x:side*4.8,z:t===0?24:28}:goal;
+ u.route=brPath(u,via);u.goal=goal;if(forceFlank)u.route.push(...brPath(via,goal));
+}
+function brAI(u,dt){
+ if(u.hp<=0)return;
+ const s=brGround;
+ u.cd-=dt;u.plan-=dt;
+ if(u.plan<=0){u.plan=.6+(u.id%5)*.10;brAssign(u)}
+ const candidates=s.units.filter(t=>t.team!==u.team&&t.hp>0&&s.t>t.safe);
+ if(u.team===1&&s.hp>0&&s.t>=s.safe)candidates.push(s);
+ let target=null,best=13;
+ for(const v of candidates){const d=brDist(u,v);if(d<best&&brLOS(u,v)){target=v;best=d}}
+ if(target&&u.cd<=0){
+  const heavy=(u.id-1)%4===2;
+  u.a=Math.atan2(target.x-u.x,target.z-u.z);u.cd=(heavy?.43:.64)+(u.id%3)*.10;
+  brShoot(s,u,target);brDamage(target,heavy?10:16,u)
+ }
+ if(u.route.length){
+  const next=u.route[0],d=brDist(u,next);
+  if(d<.43){u.route.shift();return}
+  if(!target)u.a=Math.atan2(next.x-u.x,next.z-u.z);
+  let move=Math.min(d,(target?2.1:3.45)*dt);
+  const ax=(next.x-u.x)/d,az=(next.z-u.z)/d;
+  let sx=0,sz=0;
+  for(const friend of s.units){
+   if(friend===u||friend.hp<=0||friend.team!==u.team)continue;
+   const gap=brDist(u,friend);
+   if(gap<.92){const spread=(.92-gap)*.52;if(gap<.03){sx+=(u.id<friend.id?-.7:.7)*spread;sz+=.32*spread}else{sx+=(u.x-friend.x)/gap*spread;sz+=(u.z-friend.z)/gap*spread}}
+  }
+  brMove(u,ax*move+sx*dt,az*move+sz*dt);
+ }
+}
+function brTakePosts(s,dt){
+ const alive=s.units.filter(u=>u.hp>0);if(s.hp>0)alive.push(s);
+ let n0=0,n1=0;
+ for(const p of s.posts){
+  p.c=[0,0];for(const u of alive)if(brDist(p,u)<p.r&&brLOS(p,u))p.c[u.team]++;
+  const [a,b]=p.c,old=p.own;
+  if(a>0&&b===0){
+   p.p=Math.min(100,p.p+(19+Math.min(a-1,3)*5)*dt);
+   if(p.p>=0&&p.own===1)p.own=-1;
+   if(p.p>=100)p.own=0;
+  }else if(b>0&&a===0){
+   p.p=Math.max(-100,p.p-(19+Math.min(b-1,3)*5)*dt);
+   if(p.p<=0&&p.own===0)p.own=-1;
+   if(p.p<=-100)p.own=1;
+  }
+  if(old!==p.own){if(p.own===0)audioEffect('alert',.30);if(p.own===0&&s.hp>0&&brDist(s,p)<p.r)s.stats[2]++;
+   brAnnounce(p.id+' '+(p.own===0?'を確保':p.own===1?'を敵が確保':'が中立化'))}
+  if(p.own===0)n0++;if(p.own===1)n1++;
+ }
+ const lead=n0-n1;s.bleed+=dt;
+ while(s.bleed>=2.8){s.bleed-=2.8;if(lead)s.tickets[lead>0?1:0]=Math.max(0,s.tickets[lead>0?1:0]-(Math.abs(lead)>1?2:1))}
+}
+function brStep(dt){
+ const s=brGround;if(!s||s.done)return;
+ // Do not start the battle clock until the opening class/spawn selection.
+ if(s.awaiting&&s.t===0&&s.stats[1]===0)return;
+ s.t+=dt;s.fire-=dt;s.flash-=dt;s.hit-=dt;s.rays=s.rays.filter(r=>(r.t-=dt)>0);
+ if(s.hp>0){
+  s.a+=((brDown('e')||brDown('arrowright')?1:0)-(brDown('q')||brDown('arrowleft')?1:0))*dt*1.95;
+  let f=(brDown('w')||brDown('arrowup')?1:0)-(brDown('s')||brDown('arrowdown')?1:0),
+  j=(brDown('d')?1:0)-(brDown('a')?1:0);
+  const role=BR_ROLES[brRole],v=role.speed*dt/(f&&j?Math.SQRT2:1),sin=Math.sin(s.a),cos=Math.cos(s.a);
+  brMove(s,(f*sin+j*cos)*v,(f*cos-j*sin)*v);
+  if(brDown(' ')&&s.fire<=0){
+   s.fire=role.cool;s.flash=.10;
+   const hits=s.units.filter(u=>u.team===1&&u.hp>0).map(u=>{const x=u.x-s.x,z=u.z-s.z;return {u,angle:Math.abs(Math.atan2(x*cos-z*sin,x*sin+z*cos)),d:brDist(s,u)}})
+    .filter(x=>x.d<role.range&&x.angle<(brRole==='scout'?.073:.125)+Math.min(.40,1.05/Math.max(.1,x.d))&&brLOS(s,x.u))
+    .sort((a,b)=>a.angle-b.angle||a.d-b.d);
+   const target=hits[0]?.u;if(target)brDamage(target,role.dmg,s);brShoot(s,s,target);
+  }
+ }
+ for(const u of s.units)brAI(u,dt);
+ brTakePosts(s,dt);
+ if(!s.tickets[0]||!s.tickets[1]||s.t>=BR_TOTAL){
+  const d=s.tickets[0]-s.tickets[1];brFinish(d>0?'win':d<0?'lose':'draw');brHUD();return;
+ }
+ if(s.t>=s.nextWave){
+  s.nextWave+=BR_WAVE;
+  for(const u of s.units)if(u.hp<=0)brSpawnAI(u,(u.id-1)%10);
+ }
+ brHUD();
+}
+
+function brDraw(){
+ const s=brGround;if(!s||!brCtx)return;
+ const w=brView.clientWidth,h=brView.clientHeight,dpr=Math.min(devicePixelRatio||1,mobileDevice?1.25:1.65),c=brCtx;
+ if(!w||!h)return;
+ if(brView.width!==Math.round(w*dpr)||brView.height!==Math.round(h*dpr)){brView.width=Math.round(w*dpr);brView.height=Math.round(h*dpr)}
+ c.setTransform(dpr,0,0,dpr,0,0);
+ const horizon=h*.42,fl=Math.min(w*.99,h*.95),sin=Math.sin(s.a),cos=Math.cos(s.a),ex=s.x-sin*3.8,ez=s.z-cos*3.8,ey=2.5;
+ const cameraP=([x,y,z])=>[(x-ex)*cos-(z-ez)*sin,y-ey,(x-ex)*sin+(z-ez)*cos];
+ const toScreen=([x,y,z])=>[w/2+x*fl/z,horizon-y*fl/z];
+ const point=p=>{const a=cameraP(p);return a[2]>.22?toScreen(a):null};
+ let g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#030712');g.addColorStop(.50,'#132842');g.addColorStop(1,'#101922');c.fillStyle=g;c.fillRect(0,0,w,h);
+ // The hangar window is formed by leaving the upper half of the right bay wall open.
+ for(let i=0;i<90;i++){const x=(i*79.826+(sin+1)*109)%w,y=(i*41.317)%Math.max(1,h*.72);c.fillStyle=i%5?'#8fb2c578':'#e0f7ff';c.fillRect(x,y,i%5?1:2,1)}
+ for(let i=0;i<7;i++){
+  let x=((s.t*(12+i*3)+w*(.40+i*.097)-(sin+1)*80)%(w+190))-45,y=h*(.27+i*.031),k=9+i*2.5;
+  c.fillStyle=i%2?'#688da8':'#a2c7d8';c.beginPath();c.moveTo(x+k,y);c.lineTo(x-k*1.75,y-k*.31);c.lineTo(x-k*1.2,y+k*.33);c.closePath();c.fill();
+  c.strokeStyle=i%2?'#ef7f6a':'#77d8fa';c.beginPath();c.moveTo(x+k*2+(s.t*88)%60,y+4);c.lineTo(x+k*3+(s.t*88)%60,y+3);c.stroke();
+ }
+ const polys=[];
+ function face(verts,color,stroke){
+  const vp=verts.map(cameraP),clip=[];
+  for(let i=0;i<vp.length;i++){let a=vp[i],b=vp[(i+1)%vp.length],pa=a[2]>.23,pb=b[2]>.23;if(pa)clip.push(a);if(pa!==pb){let t=(.23-a[2])/(b[2]-a[2]);clip.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,.23])}}
+  if(clip.length<3)return;
+  polys.push({p:clip.map(toScreen),color,stroke,depth:vp.reduce((n,v)=>n+v[2],0)/vp.length});
+ }
+ function block(x,z,ww,dd,lo,hi,color){
+  const a=x-ww/2,b=x+ww/2,f=z-dd/2,k=z+dd/2;
+  face([[a,hi,f],[b,hi,f],[b,hi,k],[a,hi,k]],color[0],'#9ab6cc55');
+  face([[a,lo,f],[b,lo,f],[b,hi,f],[a,hi,f]],color[1],'#9ab6cc55');
+  face([[a,lo,k],[b,lo,k],[b,hi,k],[a,hi,k]],color[1]);
+  for(const p of [a,b])face([[p,lo,f],[p,lo,k],[p,hi,k],[p,hi,f]],color[2]);
+ }
+ function body(u,x,y,z,sx,sy,sz,palette,bevel=.18){
+  const a=u.player?s.a:u.a||0,ss=Math.sin(a),cc=Math.cos(a);
+  const p=(v,h,d)=>[u.x+(v+x)*cc+(d+z)*ss,y+h,u.z-(v+x)*ss+(d+z)*cc];
+  const ring=(r,h)=>[[-1+bevel,-1],[1-bevel,-1],[1,-1+bevel],[1,1-bevel],[1-bevel,1],[-1+bevel,1],[-1,1-bevel],[-1,-1+bevel]].map(([x,z])=>p(x*sx*r*.5,h,z*sz*r*.5));
+  const lo=ring(1,0),hi=ring(1,sy*.76),top=ring(.78,sy);
+  face(top,palette[0]);for(let i=0;i<8;i++){const j=(i+1)%8,ink=i%2===0?palette[1]:palette[2];face([lo[i],lo[j],hi[j],hi[i]],ink);face([hi[i],hi[j],top[j],top[i]],i%2?palette[1]:palette[0])}
+ }
+ for(let z=0;z<53;z++){
+  const b=brWidth(z+.5),k=z+1,wall=z<17?5:z<34?3.7:4.50;
+  face([[-b,0,z],[b,0,z],[b,0,k],[-b,0,k]],z<17?(z%2?'#304752':'#3b5460'):z<34?(z%2?'#233548':'#2a4051'):(z%2?'#3c4c53':'#465b5e'),'#8bb4c119');
+  for(const x of [-b+.32,b-.32])face([[x,0.019,z],[x+.07,0.019,z],[x+.07,.019,k],[x,.019,k]],z%4===0?'#d2a25e':'#705036');
+  face([[-b,0,z],[-b,wall,z],[-b,wall,k],[-b,0,k]],z%4===0?'#3e5666':'#273d4d','#7d99ae30');
+  const window=z>3&&z<14,sideTop=window?1.02:wall;
+  face([[b,0,z],[b,sideTop,z],[b,sideTop,k],[b,0,k]],z%4===0?'#426276':'#2b4658','#7d99ae30');
+  if(window)face([[b,3.75,z],[b,wall,z],[b,wall,k],[b,3.75,k]],'#2b4658');
+  face([[-b,wall,z],[b,wall,z],[b,wall,k],[-b,wall,k]],z%4?'#172c3a':'#334e61');
+  if(z%4===0)for(const side of [-1,1]){
+    const x=side*(b-.035),mark=z<17?'#6bdef0':z<34?'#f0b874':'#bed8e1';
+    face([[x,1.31,z+.08],[x,1.57,z+.08],[x,1.57,z+.54],[x,1.31,z+.54]],mark);
+  }
+  if(z%4===1)face([[-2,wall-.035,z],[2,wall-.035,z],[2,wall-.035,z+.23],[-2,wall-.035,z+.23]],'#99e4fd');
+ }
+ for(const [z,tint] of [[17,'#566d7d'],[34,'#4e6d7e']]){
+  for(const side of [-1,1])block(side*(brWidth(z)-.46),z,.78,1.0,0,3.85,[tint,'#324a5e','#263949']);
+  block(0,z,brWidth(z)*2,1.1,3.52,3.91,[tint,'#243c4c','#293e4e']);
+ }
+ face([[-8,0,53],[8,0,53],[8,5,53],[-8,5,53]],'#294454');
+ face([[-8,0,0],[8,0,0],[8,5,0],[-8,5,0]],'#1d3346');
+ for(const b of s.cover){
+  const reactor=b.h>2.5;
+  block(b.x,b.z,b.w,b.d,0,b.h,reactor?['#3b7e8d','#244657','#20394a']:['#6b8090','#425563','#354653']);
+  if(reactor){
+   for(const sign of [-1,1]){
+     const x=b.x+sign*(b.w/2+.016);
+     for(let k=0;k<4;k++)face([[x,1.08,b.z-3+k*1.7],[x,1.68,b.z-3+k*1.7],[x,1.68,b.z-2.65+k*1.7],[x,1.08,b.z-2.65+k*1.7]],'#70e2fd');
+   }
+  }
+ }
+ for(const p of s.posts){
+  const color=p.own===0?'#79dcff':p.own===1?'#f59c81':'#d4d1aa',fill=p.own===0?'#287f9a85':p.own===1?'#ae5e5477':'#b6b38b44';
+  face(Array.from({length:24},(_,i)=>[p.x+Math.cos(i/24*Math.PI*2)*p.r,.034,p.z+Math.sin(i/24*Math.PI*2)*p.r]),fill,color);
+  const strength=Math.abs(p.p)/100;
+  for(let i=0;i<24*strength;i++){
+   const a=i/24*Math.PI*2,b=(i+.72)/24*Math.PI*2,pt=(v,r)=>[p.x+Math.cos(v)*r,.05,p.z+Math.sin(v)*r];
+   face([pt(a,p.r-.10),pt(a,p.r-.25),pt(b,p.r-.25),pt(b,p.r-.10)],color);
+  }
+ }
+ for(const u of [...s.units,{x:s.x,z:s.z,hp:s.hp,ally:true,player:true,hit:-1}]){
+  if(u.hp<=0)continue;
+  const role=u.player?brRole:((u.id-1)%4===2?'heavy':'assault');
+  const ally=u.ally?(role==='scout'?['#c1ddf7','#527084','#3f4965']:['#b7e4f4','#538ca3','#30556c']):['#ffc5aa','#a56054','#643d39'];
+  const moving=u.player?(brDown('w')||brDown('s')||brDown('a')||brDown('d')):!!u.route?.length;
+  const phase=s.t*(role==='heavy'?12:14)+(u.id||0),step=moving?Math.sin(phase)*.14:0,bob=Math.abs(step)*.23;
+  const size=role==='heavy'?1.18:role==='scout'?.92:1;
+  body(u,-.145,.04,step,.19,.63,.25,ally,.40);body(u,.145,.04,-step,.19,.63,.25,ally,.40);
+  body(u,0,.55,0,.50*size,.72+bob,.38,ally,.35);
+  for(const side of [-1,1])body(u,side*.32*size,.75,side*step*.45,.17*size,.46+bob,.29,ally,.36);
+  body(u,0,1.23+bob,0,.36,.36,.36,ally,.49);
+  body(u,0,1.34+bob,.172,.25,.078,.057,u.ally?['#6de6fc','#162f42','#35647c']:['#ffad87','#382c34','#633c3f']);
+  body(u,.29,.82+bob,.21,.14,.17,role==='scout'?.93:.67,['#687c8e','#2b3c49','#172530'],.16);
+  if(u.player||role==='heavy')body(u,-.065,.69,-.25,.31,.42,.165,['#688c9c','#2c4353','#293d4c'],.22);
+
+ }
+ polys.sort((a,b)=>b.depth-a.depth);
+ for(const {p,color,stroke} of polys){c.beginPath();c.moveTo(...p[0]);for(let i=1;i<p.length;i++)c.lineTo(...p[i]);c.closePath();c.fillStyle=color;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=1;c.stroke()}}
+ for(const r of s.rays){
+  const a=point([r.x,1.08,r.z]),b=point([r.tx,1.03,r.tz]);if(!a||!b)continue;
+  c.strokeStyle=r.enemy?'#ff7c61':'#79e7ff';c.shadowColor=c.strokeStyle;c.shadowBlur=8;c.lineWidth=r.player?2.6:1.65;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();c.shadowBlur=0;
+ }
+ for(const p of s.posts){
+  const slot=point([p.x,2.7,p.z]);if(!slot||slot[0]<0||slot[0]>w||slot[1]<30||slot[1]>h-30)continue;
+  const d=Math.floor(brDist(s,p)),live=d<50,ink=p.own===0?'#a7efff':p.own===1?'#ffc5ad':'#f6edbb',sz=Math.min(14,Math.max(10,16-d/5));
+  if(!live)continue;c.textAlign='center';c.font='700 '+sz+'px system-ui';c.fillStyle='#071623df';c.fillRect(slot[0]-35,slot[1]-14,70,20);c.strokeStyle=ink;c.strokeRect(slot[0]-35,slot[1]-14,70,20);c.fillStyle=ink;c.fillText(p.id+' · '+d+' m',slot[0],slot[1]);
+ }
+
+ // Crosshair is projected onto the same horizontal line used for aim.
+ const aim=point([s.x+sin*10,1.03,s.z+cos*10]);
+ if(aim&&s.hp>0){const [x,y]=aim;c.strokeStyle=s.flash>0?'#f6f2c7':'#d4efff';c.lineWidth=1.5;c.beginPath();c.moveTo(x-8,y);c.lineTo(x+8,y);c.moveTo(x,y-8);c.lineTo(x,y+8);c.stroke()}
+ if(s.hit>0){c.strokeStyle='#fc6859aa';c.lineWidth=7;c.strokeRect(0,0,w,h)}
+ brDrawRadar(s);
+}
+function brDrawRadar(s){
+ const c=$('brRadar').getContext('2d'),w=152,h=106;
+ const sx=x=>w/2+x*5.2,sy=z=>h-5-z*1.82;
+ c.clearRect(0,0,w,h);c.fillStyle='#102638';c.fillRect(0,0,w,h);
+ c.fillStyle='#243f50';c.fillRect(sx(-7.5),5,78,96);
+ for(const b of BR_COVER){c.fillStyle='#5c7181';c.fillRect(sx(b.x-b.w/2),sy(b.z+b.d/2),b.w*5.2,b.d*1.82)}
+ for(const p of s.posts){
+  const ink=p.own===0?'#81e3ff':p.own===1?'#ff9c7d':'#f6e8a0',x=sx(p.x),y=sy(p.z);
+  c.strokeStyle=ink;c.beginPath();c.arc(x,y,8,0,Math.PI*2);c.stroke();
+  c.font='bold 10px system-ui';c.textAlign='center';c.fillStyle=ink;c.fillText(p.id,x,y+3);
+ }
+ for(const u of s.units)if(u.hp>0){c.fillStyle=u.ally?'#86ddff':'#f5a187';c.fillRect(sx(u.x)-1,sy(u.z)-1,2,2)}
+ if(s.hp>0){c.fillStyle='#fff';c.beginPath();c.arc(sx(s.x),sy(s.z),2.8,0,Math.PI*2);c.fill();c.strokeStyle='#fff';c.beginPath();c.moveTo(sx(s.x),sy(s.z));c.lineTo(sx(s.x+Math.sin(s.a)*1.1),sy(s.z+Math.cos(s.a)*2.4));c.stroke()}
+}
+let brPaintTime=-Infinity;
+function brFrame(t){requestAnimationFrame(brFrame);
+ const dt=Math.min(.055,(t-brPrev)/1000||0);brPrev=t;
+ if(document.hidden)return;
+ if(brFlying)brTickFlight();
+ if(brGround&&!brRoom.hidden){brStep(dt);if(t-brPaintTime>=(mobileDevice?28:15)){brDraw();brPaintTime=t}}
+}
+const brOriginalReset=$('reset').onclick, brOriginalAssault=$('gassault').onclick;
+$('reset').onclick=()=>{if(brFlying){brLaunch();return}brOriginalReset()};
+$('gassault').onclick=()=>{brFlying=false;brFlight.hidden=true;brMark.hidden=true;brOriginalAssault()};
+brStart.onclick=brLaunch;
+brQuick.onclick=()=>{if(saveModal)return;brFlying=false;brFlight.hidden=true;brMark.hidden=true;paused=true;keys.clear();brResetGround()};
+$('brMute').onclick=async()=>{await toggleSound();$('brMute').textContent=soundEnabled?'音 ON':'音 OFF'};
+$('brDock').onclick=brDock;$('brAbort').onclick=brLeave;$('boardingExit').onclick=brLeave;$('brGalaxy').onclick=brLeave;$('brRetry').onclick=brResetGround;
+for(const b of brRoom.querySelectorAll('[data-br]')){
+ b.onpointerdown=e=>{e.preventDefault();brPointers.set(e.pointerId,b.dataset.br);b.setPointerCapture(e.pointerId)};
+ b.onpointerup=b.onpointercancel=b.onlostpointercapture=e=>brPointers.delete(e.pointerId);
+}
+brView.onpointerdown=e=>{if(brDrag||e.button!==0)return;brDrag={id:e.pointerId,x:e.clientX};brView.setPointerCapture(e.pointerId)};
+brView.onpointermove=e=>{if(brGround?.hp>0&&brDrag?.id===e.pointerId){brGround.a+=(e.clientX-brDrag.x)*.009;brDrag.x=e.clientX}};
+brView.onpointerup=brView.onpointercancel=brView.onlostpointercapture=e=>{if(brDrag?.id===e.pointerId)brDrag=null};
+const brControl=new Set(['w','a','s','d','q','e',' ','arrowleft','arrowright','arrowup','arrowdown']);
+window.addEventListener('keydown',e=>{const k=e.key.toLowerCase();
+ if(brFlying&&k==='j'&&!e.repeat){e.preventDefault();e.stopImmediatePropagation();brDock();return}
+ if(!brGround||brRoom.hidden)return;
+ if(k==='escape'){e.preventDefault();e.stopImmediatePropagation();brLeave();return}
+ if(!brGround.done&&!brGround.awaiting&&brControl.has(k)&&!(e.key===' '&&e.target.matches?.('#boardingExit'))){e.preventDefault();e.stopImmediatePropagation();brKeys.add(k)}
+},true);
+window.addEventListener('keyup',e=>{if(!brGround)return;const k=e.key.toLowerCase();brKeys.delete(k);if(brControl.has(k)&&!brGround.done&&!brGround.awaiting)e.stopImmediatePropagation()},true);
+window.addEventListener('blur',brClear);document.addEventListener('visibilitychange',brClear);
+requestAnimationFrame(brFrame);
+
+migrateSlots();reset();updateStory();openGalaxy();requestAnimationFrame(frame);
 </script></body></html>

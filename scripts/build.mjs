@@ -1,0 +1,20 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const read=(path)=>readFileSync(resolve(root,path),'utf8');
+const assert=(ok,msg)=>{if(!ok)throw Error(msg)};
+const shell=read('src/shell.html'),frontline=read('src/frontline.html');
+const [style,markup]=frontline.split('</style>');
+assert(style.startsWith('<style>')&&markup,'Missing Frontline shell');
+const source=read('src/legacy.js');
+const mark='/* INTEGRATED_RUNTIME */';
+assert(source.split(mark).length===2,'Expected one integration marker');
+const runtime=['flight','frontline-entry','frontline-sim','frontline-render'].map(name=>read(`src/${name}.js`)).join('\n');
+const js=source.replace(mark,()=>runtime);
+assert(!js.includes('</script>'),'Unexpected closing tag in script');
+const out='<!-- Generated with node scripts/build.mjs. Edit src/, not this file. -->\n'
+ +shell.replace('</style></head>',style.slice(7)+'\n</style></head>')+markup+'<script>'+js+'</script></body></html>\n';
+const index=resolve(root,'index.html');
+if(process.argv.includes('--check'))assert(readFileSync(index,'utf8')===out,'index.html is stale; run node scripts/build.mjs');
+else writeFileSync(index,out);
